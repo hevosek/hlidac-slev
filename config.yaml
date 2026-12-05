@@ -47,7 +47,7 @@ vyloucit_slova:
   - ubrousek
   - obal na
 
-# Seznam přání (konkrétní produkty) je v samostatném souboru seznam_prani.yaml.
+# Seznam přání je přímo na stránce a ukládá se jen v prohlížeči (nic z něj není v repozitáři).
 
 # Upozornění (Telegram / e-mail). Kanály se zapínají tajnými hodnotami v GitHubu, viz README.
 upozorneni:
