@@ -27,6 +27,7 @@ header{position:relative;padding:32px 0 20px}
 h1{margin:22px 0 14px;font:800 clamp(44px,8vw,96px)/.92 var(--sans);letter-spacing:-.02em;text-transform:uppercase}
 .chip{display:inline-block;background:var(--lime);color:var(--ink);font:700 clamp(15px,2vw,20px) var(--mono);letter-spacing:.04em;padding:10px 16px;text-transform:uppercase}
 .sub{font:13px/1.6 var(--mono);color:var(--wl);margin-top:18px;max-width:640px}
+@media (min-width:901px){.sub,.status{max-width:min(760px,calc(100% - 270px))}}
 .status{font:12px/1.7 var(--mono);color:var(--wl);margin-top:8px;max-width:760px}.status b{color:#fff;font-weight:600}.status .err{color:var(--lime)}
 .rack{position:absolute;right:0;top:24px;width:230px;height:300px;opacity:.95}
 .rack *{fill:none;stroke:#fff;stroke-width:2}.rack .f{stroke-opacity:.45}.rack .d{fill:#fff;stroke:none;opacity:.8}.rack .m{stroke:var(--lime);stroke-width:1.5}.rack text{fill:var(--lime);stroke:none;font:12px var(--mono)}
@@ -201,7 +202,7 @@ function cardPrani(d, i) {
   if (d.nenalezeno) return `<article class="card">${del}<div class="pic">${PH}</div>
     <a class="name" href="${esc(d.url)}" target="_blank" rel="noopener" style="overflow-wrap:anywhere">${esc(d.url)}</a>
     <div class="tags"><span class="tag warn">hlídač tento produkt nevidí</span></div>
-    <div class="desc">Produkt není v žádném z procházených výpisů (akce a kategorie 10 obchodů), nebo je z obchodu, který hlídač neprochází. Jakmile se v nich objeví, ukáže se tu i s cenou.</div></article>`;
+    <div class="desc">Produkt není v žádném z procházených výpisů (akce a kategorie hlídaných obchodů), nebo je z obchodu, který hlídač neprochází. Jakmile se v nich objeví, ukáže se tu i s cenou.</div></article>`;
   BY["p" + i] = {...d, cilova_cena: d.cil};
   const hot = d.prani_duvody.length;
   return `<article class="card">${del}${pic(d, hot ? "SLEVA" : "")}
@@ -221,7 +222,7 @@ function cardBazar(d) {
 }
 const HELP_PRANI = `<div class="help"><h2>Seznam přání</h2>
   <p>Vlož adresu produktu z některého z hlídaných obchodů. Seznam se ukládá <b>jen v tomto prohlížeči na tvém počítači</b>, nikam se neodesílá a nikdo jiný ho nevidí. Na jiném zařízení ho přeneseš přes Export / Import.</p>
-  <form id="wForm"><input type="url" id="wUrl" placeholder="https://www.obchod.cz/produkt" required aria-label="Adresa produktu"><input type="number" id="wCil" placeholder="Cílová cena Kč (nepovinné)" min="0" step="100" style="width:230px" aria-label="Cílová cena"><button class="btn" type="submit">Přidat</button></form>
+  <form id="wForm"><input type="url" id="wUrl" placeholder="https://www.obchod.cz/produkt" required aria-label="Adresa produktu"><input type="number" id="wCil" placeholder="Cílová cena Kč" min="0" step="1" style="width:230px" aria-label="Cílová cena"><button class="btn" type="submit">Přidat</button></form>
   <div class="row"><button class="btn" type="button" id="wExp">Export</button><button class="btn" type="button" id="wImp">Import</button></div></div>`;
 const HELP_BAZAR = `<div class="help"><h2>Bazar</h2><p>Inzeráty z rubriky Fitness na Bazoši, jen vybavení do posilovny, odděleně od e-shopů. Sbazar automatické procházení zakazuje, proto tu není.</p></div>`;
 function render() {
