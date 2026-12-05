@@ -136,7 +136,7 @@ def extract_photos(html: str, url: str, main_img: str | None = None) -> list[str
 
 def filtr(fotky: list[str] | None) -> list[str]:
     """Pojistka i pro starší uložená data: vyhodí loga, platební karty apod."""
-    return [u for u in (fotky or []) if not _SKIP.search(u)]
+    return list(dict.fromkeys(u for u in (fotky or []) if not _SKIP.search(u)))
 
 
 def doplnit(hist: dict, deals: list[dict], fetcher, cfg: dict, today: str) -> int:
