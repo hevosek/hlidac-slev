@@ -1,3 +1,4 @@
+from __future__ import annotations
 """Zařazení produktu do kategorie podle názvu a značka "2. jakost / vrácené"."""
 import re
 
@@ -25,3 +26,12 @@ def kategorie(nazev: str) -> str:
 
 def druha_jakost(nazev: str, url: str = "") -> bool:
     return bool(_JAKOST.search(nazev or "") or _JAKOST.search(url or ""))
+
+
+_NENI = re.compile(r"není skladem|vyprodán|nedostupn|neprodává|backorder|out\s*of\s*stock|soldout|"
+                   r"dostupné od|dorazí|brzy skladem|na objednávku|nelze objednat|momentálně nemáme", re.I)
+
+
+def skladem(dostupnost: str | None) -> bool:
+    """False, když obchod píše, že zboží není skladem. Neznámá dostupnost (prázdná) = bereme jako skladem."""
+    return not _NENI.search(dostupnost or "")

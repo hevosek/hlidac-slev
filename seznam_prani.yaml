@@ -1,9 +1,0 @@
-# Seznam přání – produkty, u kterých chceš vědět, až budou ve slevě.
-# Přidej adresu produktu z libovolného obchodu. cilova_cena a poznamka jsou nepovinné.
-# Hlídač ohlásí: slevu (přeškrtnutá cena), každé zlevnění a pokles pod cílovou cenu.
-#
-# Příklad:
-#   - url: https://www.fitham.cz/stojanova-konstrukce-trinfit-rack-hx5_z13146/
-#     cilova_cena: 3000
-#     poznamka: rack do garáže
-produkty: []

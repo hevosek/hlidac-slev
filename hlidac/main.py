@@ -20,7 +20,7 @@ import yaml
 
 from . import bazar as bz
 from . import upozorneni
-from .kategorie import druha_jakost, kategorie
+from .kategorie import druha_jakost, kategorie, skladem
 from .parsers import PARSERS
 from .prani import load_wishlist, parse_product
 from .site import build_site
@@ -164,10 +164,11 @@ def evaluate(hist: dict, cfg: dict, today: str) -> list[dict]:
             "url": url, "nazev": name, "obchod": h.get("obchod_nazev"), "obrazek": h.get("obrazek"),
             "dostupnost": h.get("dostupnost"), "cena": price, "puvodni_cena": old,
             "sleva_obchodu": shop_pct, "pokles_vs_historie": hist_pct, "median30": median30,
-            "duvody": reasons, "vyhodna": bool(reasons), "podezrela_sleva": suspicious,
+            "duvody": reasons, "vyhodna": bool(reasons) and skladem(h.get("dostupnost")), "podezrela_sleva": suspicious,
             "sledovany": bool(t), "poprve_videno": first_seen, "nove": first_seen == today,
             "historie": h["ceny"][-90:], "skore": max(shop_pct, hist_pct) + (10 if t and reasons else 0),
             "kategorie": kategorie(name), "druha_jakost": druha_jakost(name, url),
+            "skladem": skladem(h.get("dostupnost")),
         })
     deals.sort(key=lambda d: (not d["vyhodna"], -d["skore"], d["cena"]))
     return deals

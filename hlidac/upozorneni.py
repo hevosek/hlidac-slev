@@ -56,7 +56,7 @@ def odeslat(zpravy, site_url=""):
         return []
     texty = [z[2] for z in zpravy]
     n = sum(1 for z in zpravy if z[0])
-    hlavicka = f"Hlídač slev: {n} nových nabídek" + (f"\n{site_url}" if site_url else "")
+    hlavicka = f"Garáž Gym: {n} nových nabídek" + (f"\n{site_url}" if site_url else "")
     sent = []
     tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if tok and chat:
@@ -71,7 +71,7 @@ def odeslat(zpravy, site_url=""):
     user, pwd, to = os.environ.get("SMTP_USER"), os.environ.get("SMTP_PASSWORD"), os.environ.get("MAIL_TO")
     if user and pwd and to:
         msg = MIMEText(hlavicka + "\n\n" + "\n\n".join(texty), "plain", "utf-8")
-        msg["Subject"] = f"Hlídač slev: {n} nových nabídek"
+        msg["Subject"] = f"Garáž Gym: {n} nových nabídek"
         msg["From"], msg["To"] = user, to
         with smtplib.SMTP_SSL(os.environ.get("SMTP_HOST", "smtp.gmail.com"), 465, timeout=30) as s:
             s.login(user, pwd)
@@ -118,7 +118,7 @@ def test() -> int:
     if not (tok and chat):
         print("Chybí secret TELEGRAM_BOT_TOKEN nebo TELEGRAM_CHAT_ID.", file=sys.stderr)
         return 1
-    ok = _tg(tok, chat, "Hlídač slev: zkušební zpráva. Upozornění na slevy budou chodit sem.")
+    ok = _tg(tok, chat, "Garáž Gym – hlídač slev: zkušební zpráva. Upozornění na slevy budou chodit sem.")
     print("Zkušební zpráva odeslána." if ok else "Zkušební zprávu se nepodařilo odeslat.")
     return 0 if ok else 1
 

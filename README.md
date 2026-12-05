@@ -1,4 +1,4 @@
-# Hlídač slev – domácí posilovna
+# Garáž Gym – hlídač slev
 
 Dvakrát denně projde akce, výprodeje a kategorie českých e-shopů specializovaných na fitness vybavení,
 uloží si ceny do historie (`data/history.json`) a vytvoří přehledovou stránku (`site/index.html`)
@@ -13,6 +13,8 @@ Stačí jedno z pravidel v `config.yaml`:
 - cena je aspoň o 15 % pod mediánem posledních 30 dní,
 - cena je nejnižší za posledních 90 dní.
 
+Zboží, které obchod hlásí jako nedostupné (není skladem, vyprodáno, dostupné od…), se nezobrazuje.
+
 Když obchod hlásí slevu, ale v historii už byl stejně levný nebo levnější, karta dostane štítek **„dřív bylo levněji“**.
 
 ## Filtry a graf
@@ -21,14 +23,11 @@ obchodu, ceny a jakosti (**jen nové / jen 2. jakost, vrácené, rozbalené, vys
 Kliknutím na malý graf u produktu se otevře velký graf vývoje ceny.
 
 ## Seznam přání
-Do `seznam_prani.yaml` vlož adresu produktu (z kteréhokoli z obchodů výše) a volitelně cílovou cenu:
-```yaml
-produkty:
-  - url: https://www.obchod.cz/nejaky-produkt
-    cilova_cena: 8000        # nepovinné
-    poznamka: stojan do garáže
-```
-Hlídač ho kontroluje při každém běhu a ohlásí, když je ve slevě, zlevní nebo klesne pod cílovou cenu.
+Na stránce v záložce **Seznam přání** vložíš adresu produktu (a případně cílovou cenu).
+Seznam se ukládá jen v prohlížeči na tvém počítači (localStorage), do repozitáře se nic nezapisuje.
+Stránka produkt najde v datech z hlídaných obchodů a ukáže cenu, graf a jestli je ve slevě.
+Omezení: na položky ze seznamu přání nechodí upozornění do Telegramu a produkt musí být v některém
+z procházených výpisů (akce a kategorie v `config.yaml`). Přenos na jiné zařízení: Export / Import.
 
 ## Bazar
 Samostatná záložka s inzeráty z Bazoše (sport.bazos.cz → Fitness), vyfiltrovanými na posilovací vybavení
@@ -38,7 +37,7 @@ Sbazar není zapojený, jeho robots.txt automatické procházení zakazuje.
 
 ## Upozornění
 Po každém běhu pošle zprávu jen s novinkami (každou položku jen jednou, znovu až když dál zlevní):
-položky ze seznamu přání, slevy od 30 % (`upozorneni.min_sleva_pct`) a hledané věci z bazaru.
+slevy od 30 % (`upozorneni.min_sleva_pct`) a hledané věci z bazaru.
 Údaje patří **jen do GitHub Secrets** (Settings → Secrets and variables → Actions), nikdy do souborů:
 
 **Telegram**

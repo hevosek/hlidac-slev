@@ -9,6 +9,15 @@ pravidla:
 
 # Produkty, které se nemají ukazovat (podle názvu, bez ohledu na velikost písmen)
 vyloucit_slova:
+  - lahev
+  - láhev
+  - lahve
+  - láhve
+  - lahvi
+  - bidon
+  - reflexní
+  - rukavice
+  - rukavic
   - protein
   - kreatin
   - tyčinka
