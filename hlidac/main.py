@@ -20,7 +20,8 @@ import yaml
 
 from . import bazar as bz
 from . import upozorneni
-from .kategorie import druha_jakost, kategorie, skladem
+from . import fotky
+from .kategorie import druha_jakost, kategorie, kategorie_vypisu, neni_vybaveni, skladem
 from .parsers import PARSERS
 from .prani import load_wishlist, parse_product
 from .site import build_site
@@ -108,7 +109,11 @@ def scrape(cfg: dict) -> tuple[list[dict], dict]:
                     if it["cena"]:
                         it["obchod"] = shop_id
                         it["obchod_nazev"] = shop["nazev"]
-                        found.setdefault(it["url"], it)
+                        it["vypis"] = start
+                        prev = found.setdefault(it["url"], it)
+                        # výpis kategorie má přednost před výpisem akcí (říká, co je to za zboží)
+                        if prev is not it and kategorie_vypisu(start) and not kategorie_vypisu(prev.get("vypis")):
+                            prev["vypis"] = start
                 page += 1
         status[shop_id] = {"nazev": shop["nazev"], "produktu": len(found) - n_before, "chyb": errors}
     return list(found.values()), status
@@ -119,6 +124,8 @@ def update_history(hist: dict, items: list[dict], today: str) -> None:
         h = hist.setdefault(it["url"], {"ceny": []})
         for k in ("nazev", "obchod", "obchod_nazev", "obrazek", "dostupnost", "puvodni_cena"):
             h[k] = it.get(k)
+        if it.get("vypis") and (kategorie_vypisu(it["vypis"]) or not kategorie_vypisu(h.get("vypis"))):
+            h["vypis"] = it["vypis"]
         h["naposledy"] = today
         if h["ceny"] and h["ceny"][-1][0] == today:
             h["ceny"][-1][1] = min(h["ceny"][-1][1], it["cena"])
@@ -137,8 +144,14 @@ def evaluate(hist: dict, cfg: dict, today: str) -> list[dict]:
         if h.get("naposledy") != today or not h["ceny"]:
             continue  # produkt už není v akci / ve výpisu
         name = h.get("nazev") or ""
-        if url not in targets and any(w in name.lower() for w in exclude):
+        if url not in targets and (any(w in name.lower() for w in exclude) or neni_vybaveni(name)):
             continue
+        kat = kategorie(name)
+        if kat == "Ostatní":
+            # přísný filtr: bez rozpoznané kategorie jen zboží z výpisu kategorie posilovacího vybavení
+            kat = kategorie_vypisu(h.get("vypis"))
+            if not kat and url not in targets:
+                continue
         price = h["ceny"][-1][1]
         past = [(date.fromisoformat(d), p) for d, p in h["ceny"][:-1]]
         last30 = [p for d, p in past if d >= d_today - timedelta(days=30)]
@@ -167,8 +180,9 @@ def evaluate(hist: dict, cfg: dict, today: str) -> list[dict]:
             "duvody": reasons, "vyhodna": bool(reasons) and skladem(h.get("dostupnost")), "podezrela_sleva": suspicious,
             "sledovany": bool(t), "poprve_videno": first_seen, "nove": first_seen == today,
             "historie": h["ceny"][-90:], "skore": max(shop_pct, hist_pct) + (10 if t and reasons else 0),
-            "kategorie": kategorie(name), "druha_jakost": druha_jakost(name, url),
+            "kategorie": kat or "Ostatní vybavení", "druha_jakost": druha_jakost(name, url),
             "skladem": skladem(h.get("dostupnost")),
+            "fotky": h.get("fotky") or ([h["obrazek"]] if h.get("obrazek") else []),
         })
     deals.sort(key=lambda d: (not d["vyhodna"], -d["skore"], d["cena"]))
     return deals
@@ -254,6 +268,12 @@ def main(argv=None) -> int:
     else:
         today = max((h.get("naposledy") or "") for h in hist.values()) if hist else today
     deals = evaluate(hist, cfg, today)
+    if not args.offline:
+        n = fotky.doplnit(hist, deals, Fetcher(), cfg, today)
+        if n:
+            save_history(hist)
+            deals = evaluate(hist, cfg, today)
+            print(f"Fotky: staženo {n} stránek produktů")
     prani = evaluate_wishlist(whist, wish, today)
     bazar = bz.bazar_list(bstore, max((v.get("naposledy") or "") for v in bstore.values()) if bstore else today,
                           (cfg.get("bazar") or {}).get("upozornit_na") or [])

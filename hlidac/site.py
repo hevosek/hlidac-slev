@@ -27,10 +27,7 @@ header{position:relative;padding:32px 0 20px}
 h1{margin:22px 0 14px;font:800 clamp(44px,8vw,96px)/.92 var(--sans);letter-spacing:-.02em;text-transform:uppercase}
 .chip{display:inline-block;background:var(--lime);color:var(--ink);font:700 clamp(15px,2vw,20px) var(--mono);letter-spacing:.04em;padding:10px 16px;text-transform:uppercase}
 .sub{font:13px/1.6 var(--mono);color:var(--wl);margin-top:18px;max-width:640px}
-@media (min-width:901px){.sub,.status{max-width:min(760px,calc(100% - 270px))}}
 .status{font:12px/1.7 var(--mono);color:var(--wl);margin-top:8px;max-width:760px}.status b{color:#fff;font-weight:600}.status .err{color:var(--lime)}
-.rack{position:absolute;right:0;top:24px;width:230px;height:300px;opacity:.95}
-.rack *{fill:none;stroke:#fff;stroke-width:2}.rack .f{stroke-opacity:.45}.rack .d{fill:#fff;stroke:none;opacity:.8}.rack .m{stroke:var(--lime);stroke-width:1.5}.rack text{fill:var(--lime);stroke:none;font:12px var(--mono)}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .tabs button{font:600 13px var(--mono);letter-spacing:.12em;text-transform:uppercase;border:2px solid #fff;background:transparent;color:#fff;padding:10px 16px;cursor:pointer;min-height:44px}
 .tabs button:hover{background:rgb(255 255 255 / .1)}
@@ -45,11 +42,23 @@ button.btn{background:var(--lime);font-weight:700;text-transform:uppercase;lette
 button.btn:hover{filter:brightness(1.05)}
 :focus-visible{outline:3px solid var(--lime);outline-offset:2px}
 .count{font:12px var(--mono);color:var(--wl);margin-left:auto;text-transform:uppercase;letter-spacing:.1em}
-main{padding-top:22px;padding-bottom:48px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+main{padding-top:22px;padding-bottom:48px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
 .card{background:var(--paper);color:var(--ink);border:2px solid var(--ink);display:flex;flex-direction:column;gap:8px;padding:0 0 14px;position:relative}
 .card>*:not(.pic){margin:0 14px}
-.pic{position:relative;background:#fff;border-bottom:2px solid var(--ink);height:170px;display:grid;place-items:center;overflow:hidden}
-.pic img{max-width:100%;max-height:100%;object-fit:contain}
+.pic{position:relative;background:#fff;border-bottom:2px solid var(--ink);height:270px;display:grid;place-items:center;overflow:hidden}
+.pic img{max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in;padding:8px}
+.pic .nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:52px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font:700 22px var(--mono);cursor:pointer;opacity:.85}
+.pic .nav:hover{opacity:1;background:var(--lime)}.pic .prev{left:8px}.pic .next{right:8px}
+.pic .cnt{position:absolute;left:10px;bottom:8px;font:700 11px var(--mono);background:var(--ink);color:#fff;padding:3px 7px;letter-spacing:.08em}
+#gal{width:min(1100px,96vw);background:#fff}
+.gbig{position:relative;height:min(72vh,720px);display:grid;place-items:center;background:#fff}
+.gbig img{max-width:100%;max-height:100%;object-fit:contain}
+.gbig .nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:72px;border:2px solid var(--ink);background:var(--paper);font:700 28px var(--mono);cursor:pointer}
+.gbig .nav:hover{background:var(--lime)}.gbig .prev{left:0}.gbig .next{right:0}
+.thumbs{display:flex;gap:8px;overflow-x:auto;padding:12px 0 2px}
+.thumbs button{flex:none;width:72px;height:72px;border:2px solid var(--line);background:#fff;padding:3px;cursor:pointer}
+.thumbs button[aria-current=true]{border-color:var(--blue);box-shadow:0 0 0 2px var(--lime)}
+.thumbs img{width:100%;height:100%;object-fit:contain}
 .pic .ph{width:70px;opacity:.25}
 .stamp{position:absolute;right:10px;top:12px;transform:rotate(-6deg);background:var(--lime);color:var(--ink);font:800 20px var(--mono);padding:4px 10px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
 .shop{font:11px var(--mono);color:var(--muted);display:flex;justify-content:space-between;gap:6px;text-transform:uppercase;letter-spacing:.08em;margin-top:6px!important}
@@ -82,7 +91,6 @@ dialog::backdrop{background:rgb(10 30 70 / .6)}
 .facts{display:flex;flex-wrap:wrap;gap:22px;margin-top:12px;font:11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
 .facts b{display:block;font:800 24px var(--sans);letter-spacing:-.01em;color:var(--ink);text-transform:none;white-space:nowrap}
 footer{font:12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--wl);padding:20px 0 36px;border-top:2px solid rgb(255 255 255 / .4)}
-@media (max-width:900px){.rack{display:none}}
 @media (max-width:600px){.bar{position:static}main{grid-template-columns:minmax(0,1fr)}.wrap{padding:0 14px}}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -93,18 +101,9 @@ footer{font:12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color
   <div class="brand"><svg viewBox="0 0 120 48" aria-hidden="true" fill="#fff"><rect x="0" y="20" width="8" height="8"/><rect x="12" y="10" width="9" height="28"/><rect x="24" y="2" width="9" height="44"/><rect x="87" y="2" width="9" height="44"/><rect x="99" y="10" width="9" height="28"/><rect x="112" y="20" width="8" height="8"/><path d="M33 22 Q60 12 87 22 v4 Q60 18 33 26z"/><rect x="45" y="30" width="30" height="16"/></svg><span>Hlídač slev / domácí posilovna</span></div>
   <h1>Garáž Gym</h1>
   <div class="chip">Hlídač slev</div>
-  <div class="sub">Aktualizováno <span id="upd"></span>. Ceny se kontrolují 2× denně a ukládají do historie, takže je vidět i falešná sleva. Zboží, které není skladem, se nezobrazuje. Klikni na křivku u produktu pro graf ceny.</div>
+  <div class="sub">Aktualizováno <span id="upd"></span>. Ceny se kontrolují 2× denně a ukládají do historie, takže je vidět i falešná sleva. Klikni na křivku u produktu pro graf ceny.</div>
   <div class="status" id="status"></div>
   __NOTE__
-  <svg class="rack" viewBox="0 0 230 300" aria-hidden="true">
-    <rect x="20" y="10" width="22" height="250"/><rect x="170" y="10" width="22" height="250"/><line x1="20" y1="22" x2="192" y2="22"/>
-    <rect class="f" x="50" y="22" width="10" height="236"/><rect class="f" x="152" y="22" width="10" height="236"/>
-    <path d="M42 100 h14 v-10 M170 100 h-14 v-10"/><rect x="4" y="130" width="206" height="10"/><line class="f" x1="42" y1="160" x2="170" y2="160"/>
-    <rect x="0" y="260" width="212" height="14"/>
-    <g class="d"><circle cx="31" cy="40" r="2"/><circle cx="181" cy="40" r="2"/><circle cx="31" cy="54" r="2"/><circle cx="181" cy="54" r="2"/><circle cx="31" cy="68" r="2"/><circle cx="181" cy="68" r="2"/><circle cx="31" cy="82" r="2"/><circle cx="181" cy="82" r="2"/><circle cx="31" cy="96" r="2"/><circle cx="181" cy="96" r="2"/><circle cx="31" cy="110" r="2"/><circle cx="181" cy="110" r="2"/><circle cx="31" cy="124" r="2"/><circle cx="181" cy="124" r="2"/><circle cx="31" cy="138" r="2"/><circle cx="181" cy="138" r="2"/><circle cx="31" cy="152" r="2"/><circle cx="181" cy="152" r="2"/><circle cx="31" cy="166" r="2"/><circle cx="181" cy="166" r="2"/><circle cx="31" cy="180" r="2"/><circle cx="181" cy="180" r="2"/><circle cx="31" cy="194" r="2"/><circle cx="181" cy="194" r="2"/><circle cx="31" cy="208" r="2"/><circle cx="181" cy="208" r="2"/><circle cx="31" cy="222" r="2"/><circle cx="181" cy="222" r="2"/><circle cx="31" cy="236" r="2"/><circle cx="181" cy="236" r="2"/></g>
-    <line class="m" x1="215" y1="10" x2="215" y2="260"/><line class="m" x1="209" y1="10" x2="221" y2="10"/><line class="m" x1="209" y1="260" x2="221" y2="260"/>
-    <text x="40" y="294">↔ 1 220 mm</text>
-  </svg>
   <nav class="tabs" role="tablist">
     <button role="tab" data-tab="eshop" aria-selected="true">Slevy v e-shopech</button>
     <button role="tab" data-tab="prani" aria-selected="false">Seznam přání <span id="nPrani"></span></button>
@@ -132,6 +131,7 @@ footer{font:12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color
 </div></div>
 <main class="wrap" id="list"></main>
 <footer class="wrap">Garáž Gym · hlídač slev · <span id="yr"></span></footer>
+<dialog id="gal"><div class="dlg"><button class="x" id="galX" aria-label="Zavřít">×</button><h2 id="gTitle"></h2><div class="shop" id="gShop"></div><div class="gbig"><img id="gImg" alt=""><button class="nav prev" id="gPrev" aria-label="Předchozí fotka">‹</button><button class="nav next" id="gNext" aria-label="Další fotka">›</button></div><div class="thumbs" id="gThumbs"></div></div></dialog>
 <dialog id="dlg"><div class="dlg"><button class="x" id="dlgX" aria-label="Zavřít">×</button><h2 id="dTitle"></h2><div class="shop" id="dShop"></div><div class="facts" id="dFacts"></div><div class="fig"><svg id="dChart" role="img" aria-label="Vývoj ceny"></svg></div><p class="desc" id="dNote"></p></div></dialog>
 <script>
 {
@@ -185,7 +185,31 @@ function spark(id, h) {
   return `<button class="spark" data-id="${id}" aria-label="Graf vývoje ceny"><svg class="spark" viewBox="0 0 100 32" preserveAspectRatio="none"><path d="M${pts.join(" L")}"/></svg></button>`;
 }
 const PH = `<svg class="ph" viewBox="0 0 120 48" fill="#121212"><rect x="0" y="20" width="8" height="8"/><rect x="12" y="10" width="9" height="28"/><rect x="24" y="2" width="9" height="44"/><rect x="87" y="2" width="9" height="44"/><rect x="99" y="10" width="9" height="28"/><rect x="112" y="20" width="8" height="8"/><rect x="33" y="21" width="54" height="6"/></svg>`;
-const pic = (d, stamp) => `<div class="pic">${d.obrazek ? `<img loading="lazy" src="${esc(d.obrazek)}" alt="" onerror="this.outerHTML=PH_HTML">` : PH}${stamp ? `<span class="stamp">${stamp}</span>` : ""}</div>`;
+let GID = 0; const GAL = {};
+function pic(d, stamp) {
+  const f = (d.fotky && d.fotky.length ? d.fotky : (d.obrazek ? [d.obrazek] : [])).slice(0, 8);
+  if (!f.length) return `<div class="pic">${PH}${stamp ? `<span class="stamp">${stamp}</span>` : ""}</div>`;
+  const g = "g" + (GID++); GAL[g] = {d, f, i: 0};
+  const nav = f.length > 1 ? `<button class="nav prev" data-g="${g}" data-step="-1" aria-label="Předchozí fotka">‹</button><button class="nav next" data-g="${g}" data-step="1" aria-label="Další fotka">›</button><span class="cnt" id="${g}c">1 / ${f.length}</span>` : "";
+  return `<div class="pic"><img loading="lazy" id="${g}" data-g="${g}" src="${esc(f[0])}" alt="${esc(d.nazev || "")}" onerror="this.outerHTML=PH_HTML">${nav}${stamp ? `<span class="stamp">${stamp}</span>` : ""}</div>`;
+}
+function stepCard(g, k) {
+  const G = GAL[g], img = document.getElementById(g); if (!G || !img) return;
+  G.i = (G.i + k + G.f.length) % G.f.length; img.src = G.f[G.i]; document.getElementById(g + "c").textContent = `${G.i + 1} / ${G.f.length}`;
+}
+let CUR = null;
+function showGal(i) {
+  CUR.i = (i + CUR.f.length) % CUR.f.length;
+  $("#gImg").src = CUR.f[CUR.i];
+  $("#gThumbs").querySelectorAll("button").forEach((b, j) => b.setAttribute("aria-current", j === CUR.i));
+  $("#gPrev").hidden = $("#gNext").hidden = CUR.f.length < 2;
+}
+function openGal(g) {
+  CUR = GAL[g]; if (!CUR) return;
+  $("#gTitle").textContent = CUR.d.nazev || ""; $("#gShop").textContent = [CUR.d.obchod, fmt(CUR.d.cena)].filter(Boolean).join(" · ");
+  $("#gThumbs").innerHTML = CUR.f.length > 1 ? CUR.f.map((u, j) => `<button data-j="${j}" aria-label="Fotka ${j + 1}"><img src="${esc(u)}" alt="" loading="lazy" onerror="this.parentNode.remove()"></button>`).join("") : "";
+  showGal(CUR.i); $("#gal").showModal();
+}
 window.PH_HTML = PH;
 const oldp = d => d.puvodni_cena && d.puvodni_cena > d.cena ? `<span class="old">${fmt(d.puvodni_cena)}</span>` : "";
 function cardEshop(d, i) {
@@ -226,6 +250,7 @@ const HELP_PRANI = `<div class="help"><h2>Seznam přání</h2>
   <div class="row"><button class="btn" type="button" id="wExp">Export</button><button class="btn" type="button" id="wImp">Import</button></div></div>`;
 const HELP_BAZAR = `<div class="help"><h2>Bazar</h2><p>Inzeráty z rubriky Fitness na Bazoši, jen vybavení do posilovny, odděleně od e-shopů. Sbazar automatické procházení zakazuje, proto tu není.</p></div>`;
 function render() {
+  GID = 0; for (const k in GAL) delete GAL[k];
   document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
   document.querySelectorAll("[data-only]").forEach(e => e.style.display = e.dataset.only === tab ? "" : "none");
   const max = +$("#max").value || Infinity, q = $("#q").value.trim().toLowerCase(), sort = $("#sort").value;
@@ -274,6 +299,8 @@ function openDlg(d) {
   $("#dlg").showModal(); requestAnimationFrame(() => chart(d));
 }
 $("#list").addEventListener("click", e => {
+  const nv = e.target.closest(".pic .nav"); if (nv) return stepCard(nv.dataset.g, +nv.dataset.step);
+  const im = e.target.closest(".pic img[data-g]"); if (im) return openGal(im.dataset.g);
   const b = e.target.closest("button.spark"); if (b && BY[b.dataset.id]) return openDlg(BY[b.dataset.id]);
   const del = e.target.closest("[data-del]");
   if (del) { saveW(loadW().filter(w => w.url !== del.dataset.del)); updWishBadge(); render(); return }
@@ -295,6 +322,12 @@ $("#list").addEventListener("submit", e => {
   const w = loadW().filter(x => norm(x.url) !== norm(url)); w.unshift({url, cil}); saveW(w); updWishBadge(); render();
 });
 $("#dlgX").addEventListener("click", () => $("#dlg").close());
+$("#galX").addEventListener("click", () => $("#gal").close());
+$("#gal").addEventListener("click", e => { if (e.target === $("#gal")) $("#gal").close() });
+$("#gPrev").addEventListener("click", () => showGal(CUR.i - 1));
+$("#gNext").addEventListener("click", () => showGal(CUR.i + 1));
+$("#gThumbs").addEventListener("click", e => { const b = e.target.closest("button[data-j]"); if (b) showGal(+b.dataset.j) });
+$("#gal").addEventListener("keydown", e => { if (e.key === "ArrowLeft") showGal(CUR.i - 1); if (e.key === "ArrowRight") showGal(CUR.i + 1) });
 $("#dlg").addEventListener("click", e => { if (e.target === $("#dlg")) $("#dlg").close() });
 document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => { tab = b.dataset.tab; try { sessionStorage.setItem("tab", tab) } catch (e) {} render() }));
 ["#q", "#shop", "#kat", "#sort", "#only", "#max", "#jakost"].forEach(s => $(s).addEventListener("input", render));
@@ -310,7 +343,7 @@ def build_site(out_dir: Path, deals: list[dict], status: dict, updated: str,
                prani: list[dict] | None = None, bazar: list[dict] | None = None, note: str = "") -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     payload = {"aktualizovano": updated, "stav": status, "nabidky": deals, "prani": prani or [],
-               "bazar": bazar or [], "kategorie": [k for k, _ in KATEGORIE] + ["Ostatní"]}
+               "bazar": bazar or [], "kategorie": [k for k, _ in KATEGORIE] + ["Ostatní vybavení"]}
     data = json.dumps(payload, ensure_ascii=False)
     (out_dir / "nabidky.json").write_text(data, encoding="utf-8")
     html = TEMPLATE.replace("__DATA__", data.replace("</", "<\\/")).replace("__NOTE__", note)

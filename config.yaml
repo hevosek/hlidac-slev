@@ -56,6 +56,10 @@ upozorneni:
   odkaz_na_stranku: "https://hevosek.github.io/hlidac-slev/"     # adresa přehledové stránky, doplní se po zapnutí GitHub Pages
 
 # Bazar (Bazoš, rubrika Fitness) – samostatný seznam, nemíchá se s e-shopy.
+# Galerie fotek: u výhodných nabídek se jednou stáhne stránka produktu (max. tolik stránek za běh).
+fotky:
+  max_stranek_za_beh: 150
+
 bazar:
   zapnuto: true
   url: https://sport.bazos.cz/fitness/

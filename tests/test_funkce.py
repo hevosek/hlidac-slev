@@ -67,3 +67,24 @@ def test_notifications_only_new_or_cheaper():
     deals[0]["cena"] = 900
     assert len(upozorneni.vyber(deals, [], [], cfg, {"a": 1000})) == 1
     assert upozorneni.odeslat([("a", 1, "x")]) == []  # bez nastaveného kanálu nic neposílá
+
+
+def test_fotky_a_prisny_filtr():
+    from hlidac import fotky
+    from hlidac.kategorie import kategorie_vypisu, neni_vybaveni
+    html = """<html><head><meta property="og:image" content="https://img.shop.cz/p/1/123/a-big.jpg">
+    <script type="application/ld+json">{"@type":"BreadcrumbList"}</script></head><body>
+    <div class="product-gallery"><a href="https://img.shop.cz/p/1/123/a-big.jpg"><img src="x"></a>
+    <a href="https://img.shop.cz/p/1/123/b-big.jpg"><img src="y"></a>
+    <a href="https://img.shop.cz/p/1/123/logo.png"><img src="z"></a></div>
+    <div class="related-slider"><img src="https://img.shop.cz/p/1/999/c-big.jpg"></div>
+    <div class="category-image"><img src="https://img.shop.cz/c/kat.jpg"></div></body></html>"""
+    f = fotky.extract_photos(html, "https://www.shop.cz/produkt")
+    assert f == ["https://img.shop.cz/p/1/123/a-big.jpg", "https://img.shop.cz/p/1/123/b-big.jpg"]
+    ld = '<script type="application/ld+json">{"@type":"Product","image":["/i/1.jpg","/i/2.jpg"]}</script>'
+    assert fotky.extract_photos(ld, "https://www.shop.cz/p") == ["https://www.shop.cz/i/1.jpg", "https://www.shop.cz/i/2.jpg"]
+    assert neni_vybaveni("Pánské tričko Gorilla Sports") and neni_vybaveni("Kniha Bez frází 5")
+    assert not neni_vybaveni("Olympijská osa SZ tricepsová") and not neni_vybaveni("Činky 2x15 kg + rukavice")
+    assert not neni_vybaveni("Elektrický běžecký pás HS-1000LB")
+    assert kategorie_vypisu("https://www.alfit.cz/posilovaci-lavice/36/") == "Lavice"
+    assert kategorie_vypisu("https://www.fubo.cz/vyprodej-skladu/") is None
