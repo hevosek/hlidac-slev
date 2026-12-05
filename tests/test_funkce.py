@@ -88,3 +88,14 @@ def test_fotky_a_prisny_filtr():
     assert not neni_vybaveni("Elektrický běžecký pás HS-1000LB")
     assert kategorie_vypisu("https://www.alfit.cz/posilovaci-lavice/36/") == "Lavice"
     assert kategorie_vypisu("https://www.fubo.cz/vyprodej-skladu/") is None
+
+
+def test_fotky_bez_cizich_obrazku():
+    from hlidac import fotky
+    html = """<div class="category-thumb"><img src="https://cdn.x.cz/user/categories/thumb/1.png"><img src="https://cdn.x.cz/user/categories/thumb/2.jpg"></div>
+    <div class="swiper-slide"><img data-src="https://cdn.x.cz/product/640x640/ceo200_big.jpg"></div>
+    <div class="swiper-slide"><img data-src="https://cdn.x.cz/product/640x640/ceo200space_big.jpg"></div>
+    <div class="swiper-slide"><img data-src="https://cdn.x.cz/product/640x640/whey_protein.jpg"></div>"""
+    f = fotky.extract_photos(html, "https://www.x.cz/2166/posilovac-trupu-ceo200/cerna")
+    assert f == ["https://cdn.x.cz/product/640x640/ceo200_big.jpg", "https://cdn.x.cz/product/640x640/ceo200space_big.jpg"]
+    assert fotky.filtr(["https://cdn.x.cz/user/categories/thumb/1.png"]) == []

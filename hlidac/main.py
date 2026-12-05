@@ -182,7 +182,7 @@ def evaluate(hist: dict, cfg: dict, today: str) -> list[dict]:
             "historie": h["ceny"][-90:], "skore": max(shop_pct, hist_pct) + (10 if t and reasons else 0),
             "kategorie": kat or "Ostatní vybavení", "druha_jakost": druha_jakost(name, url),
             "skladem": skladem(h.get("dostupnost")),
-            "fotky": h.get("fotky") or ([h["obrazek"]] if h.get("obrazek") else []),
+            "fotky": fotky.filtr(h.get("fotky")) or ([h["obrazek"]] if h.get("obrazek") else []),
         })
     deals.sort(key=lambda d: (not d["vyhodna"], -d["skore"], d["cena"]))
     return deals

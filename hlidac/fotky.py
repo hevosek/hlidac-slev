@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 MAX_FOTEK = 8
 _IMG_EXT = re.compile(r"\.(jpe?g|png|webp|avif)(\?|$)", re.I)
 _GAL = re.compile(r"galer|gallery|thumb|photo|foto|image|img|slider|swiper|carousel|lightbox|fotorama|zoom|media|preview", re.I)
-_SKIP = re.compile(r"logo|icon|ikon|placeholder|banner|sprite|flag|vlajk|rating|hvezd|star|avatar|payment|platb|doprav|certif|heureka|loader|blank|/svg|\.svg|\.gif", re.I)
+_SKIP = re.compile(r"categor|kategor|/related/|logo|icon|ikon|placeholder|banner|sprite|flag|vlajk|rating|hvezd|star|avatar|payment|platb|mastercard|maestro|visa\b|visa\.|credit|splatk|paypal|gopay|essox|cofidis|apple.?pay|google.?pay|twisto|skip.?pay|doprav|certif|heureka|loader|blank|/svg|\.svg|\.gif", re.I)
 _SIZE_IN_URL = re.compile(r"(?<=/)(?:\d{2,4}x\d{2,4}|small|thumb\w*|mini|preview|list|detail_small)(?=/)", re.I)
 
 
@@ -123,11 +123,20 @@ def extract_photos(html: str, url: str, main_img: str | None = None) -> list[str
         return None if len(d.rstrip("/").rsplit("/", 1)[-1]) <= 2 else d
     # jen fotky ze stejné složky (jinak se přimíchají fotky jiných produktů a kategorií)
     rest = [u for u in gal if u not in first and first and _dir(first[0]) and _dir(u) == _dir(first[0])]
-    if not rest and gal and _dir(gal[0]):
-        rest = [u for u in gal if _dir(u) == _dir(gal[0])]
-        if len(rest) >= 2:
-            first = []
+    if not rest and gal:
+        # záložní cesta: jen fotky, jejichž název souvisí s adresou produktu
+        tokens = {t for t in re.findall(r"[a-z0-9]{4,}", urlparse(url).path.lower()) if not t.isdigit() or len(t) >= 5}
+        own = [u for u in gal if any(t in urlparse(u).path.rsplit("/", 1)[-1].lower() for t in tokens)]
+        if own and _dir(own[0]):
+            rest = [u for u in own if _dir(u) == _dir(own[0])]
+            if len(rest) >= 2:
+                first = []
     return (first[:1] + rest)[:MAX_FOTEK]
+
+
+def filtr(fotky: list[str] | None) -> list[str]:
+    """Pojistka i pro starší uložená data: vyhodí loga, platební karty apod."""
+    return [u for u in (fotky or []) if not _SKIP.search(u)]
 
 
 def doplnit(hist: dict, deals: list[dict], fetcher, cfg: dict, today: str) -> int:

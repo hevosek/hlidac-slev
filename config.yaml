@@ -58,7 +58,7 @@ upozorneni:
 # Bazar (Bazoš, rubrika Fitness) – samostatný seznam, nemíchá se s e-shopy.
 # Galerie fotek: u výhodných nabídek se jednou stáhne stránka produktu (max. tolik stránek za běh).
 fotky:
-  max_stranek_za_beh: 150
+  max_stranek_za_beh: 300
 
 bazar:
   zapnuto: true
