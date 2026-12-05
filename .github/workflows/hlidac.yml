@@ -1,0 +1,72 @@
+name: Hlídač slev
+
+on:
+  schedule:
+    - cron: "17 5,16 * * *"   # 2× denně (6:17 a 17:17 SEČ)
+  workflow_dispatch:           # ruční spuštění z GitHubu
+    inputs:
+      test:
+        description: "Jen poslat zkušební zprávu do Telegramu"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: hlidac
+  cancel-in-progress: false
+
+jobs:
+  test:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.test }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Zkušební zpráva
+        run: python -m hlidac.upozorneni --test
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+
+  run:
+    if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.test) }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+        continue-on-error: true
+      - name: Stáhnout ceny a vytvořit přehled
+        run: python -m hlidac.main
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+      - name: Uložit historii cen
+        run: |
+          git config user.name "hlidac-bot"
+          git config user.email "hlidac-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Ceny $(date -u +%F)"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

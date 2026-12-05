@@ -1,0 +1,197 @@
+# Nastavení hlídače slev na vybavení do domácí posilovny.
+# Upravuj klidně ručně – po uložení se změna projeví při dalším běhu.
+
+# Kdy je nabídka "výhodná" (stačí splnit jedno pravidlo):
+pravidla:
+  min_sleva_obchodu_pct: 20      # obchod sám uvádí slevu aspoň X %
+  min_pokles_vs_historie_pct: 15 # cena je o X % pod mediánem posledních 30 dní
+  historicke_minimum_dni: 90     # nejnižší cena za posledních N dní (a zároveň nižší než dřív)
+
+# Produkty, které se nemají ukazovat (podle názvu, bez ohledu na velikost písmen)
+vyloucit_slova:
+  - protein
+  - kreatin
+  - tyčinka
+  - koloběžka
+  - longboard
+  - brýle
+  - podkolenky
+  - masážní
+  - led panel
+  - doplněk stravy
+  - hodinky
+  - dres
+  - přívěsek
+  - přenosný monitor
+  - multifunkční stativ
+  - shaker
+  - mikina
+  - ortéza
+  - popruh
+  - hrudní pás
+  - taška
+  - usb klíč
+  - kulečník
+  - houpačka
+  - stolní fotbal
+  - maska na spaní
+  - ubrousek
+  - obal na
+
+# Seznam přání (konkrétní produkty) je v samostatném souboru seznam_prani.yaml.
+
+# Upozornění (Telegram / e-mail). Kanály se zapínají tajnými hodnotami v GitHubu, viz README.
+upozorneni:
+  min_sleva_pct: 30        # z e-shopů hlásit jen nabídky se slevou aspoň X %
+  max_polozek: 15          # nejvíc položek z e-shopů v jedné zprávě
+  odkaz_na_stranku: "https://hevosek.github.io/hlidac-slev/"     # adresa přehledové stránky, doplní se po zapnutí GitHub Pages
+
+# Bazar (Bazoš, rubrika Fitness) – samostatný seznam, nemíchá se s e-shopy.
+bazar:
+  zapnuto: true
+  url: https://sport.bazos.cz/fitness/
+  max_stran: 8             # 8 stránek = nejnovějších 320 inzerátů
+  slova:                   # inzerát se zobrazí, jen když název obsahuje některé z těchto slov
+    - posil
+    - čink
+    - cink
+    - kotou
+    - lavic
+    - bench
+    - rack
+    - klec
+    - stojan
+    - osa
+    - hřídel
+    - kettlebell
+    - věž
+    - multipres
+    - smith
+    - kladk
+    - hrazd
+    - bradl
+    - závaží
+    - olymp
+    - bumper
+    - trenažér
+    - veslov
+    - rotoped
+    - běžecký pás
+    - eliptic
+  upozornit_na: []         # např. [rack, bumper] – nový inzerát s tímto slovem pošle upozornění
+
+obchody:
+  gorillasports:
+    nazev: Gorilla Sports
+    parser: gorillasports
+    max_stran: 10
+    stranky:
+      - https://www.gorillasports.cz/vyprodej-C24392/
+      - https://www.gorillasports.cz/top-nabidky/bomba-akce-C24519/
+  insportline:
+    nazev: inSPORTline
+    parser: insportline
+    max_stran: 10
+    stranky:
+      - https://www.insportline.cz/fitness/akce
+      - https://www.insportline.cz/profesionalni-posilovna/akce
+      - https://www.insportline.cz/outlet
+  trinfit:
+    nazev: Trinfit
+    parser: trinfit
+    max_stran: 1
+    stranky:
+      - https://www.trinfit.cz/posilovaci-lavice
+      - https://www.trinfit.cz/posilovaci-stojany-klece
+      - https://www.trinfit.cz/posilovaci-veze
+      - https://www.trinfit.cz/stojany-na-cinky
+      - https://www.trinfit.cz/kotouce-na-cinky
+      - https://www.trinfit.cz/osy-na-cinky-a-uzavery
+      - https://www.trinfit.cz/jednorucni-cinky-nakladaci
+      - https://www.trinfit.cz/jednorucni-cinky-pevne
+  hopsport:
+    nazev: Hop-Sport
+    parser: auto
+    max_stran: 5
+    stranky:
+      - https://hop-sport.cz/akce
+  duvlan:
+    nazev: Duvlan
+    parser: auto
+    max_stran: 6
+    stranky:
+      - https://www.duvlan.cz/vyprodej-2/
+      - https://www.duvlan.cz/black-week/
+      - https://www.duvlan.cz/posilovaci-lavice/
+      - https://www.duvlan.cz/cinky/
+      - https://www.duvlan.cz/kotouce-30-mm/
+      - https://www.duvlan.cz/stojany-na-tyce-a-kotouce/
+  fitham:
+    nazev: FITHAM
+    parser: auto
+    max_stran: 8
+    stranky:
+      - https://www.fitham.cz/posilovaci-lavice/
+      - https://www.fitham.cz/posilovaci-veze/
+      - https://www.fitham.cz/kladkove-konstrukce/
+      - https://www.fitham.cz/multipress/
+      - https://www.fitham.cz/klece-crossfit/
+      - https://www.fitham.cz/cinky-kotouce/
+      - https://www.fitham.cz/nastavitelne-cinky/
+      - https://www.fitham.cz/olympijske-kotouce-a-hridele/
+      - https://www.fitham.cz/hrazdy-bradla/
+      - https://www.fitham.cz/kettlebell/
+  fitsport:
+    nazev: FitSport
+    parser: auto
+    max_stran: 6
+    stranky:
+      - https://www.fitsport.cz/posilovaci-lavice
+      - https://www.fitsport.cz/posilovaci-veze
+      - https://www.fitsport.cz/posilovaci-stroje
+      - https://www.fitsport.cz/stojany-na-cinky
+      - https://www.fitsport.cz/cinky-zavazi
+      - https://www.fitsport.cz/ribstole-hrazdy-bradla
+  domacifitness:
+    nazev: Domácí Fitness
+    parser: auto
+    max_stran: 6
+    stranky:
+      - https://www.domaci-fitness.cz/stojany-na-cinky
+      - https://www.domaci-fitness.cz/zateze-male-cinky
+      - https://www.domaci-fitness.cz/posilovaci-stroje-a-lavice-bazar
+  truesteel:
+    nazev: Truesteel
+    parser: auto
+    max_stran: 6
+    stranky:
+      - https://www.truesteel.cz/akce
+  globalfitness360:
+    nazev: 360globalfitness
+    parser: auto
+    max_stran: 6
+    stranky:
+      - https://www.360globalfitness.cz/akce
+      - https://www.360globalfitness.cz/vyprodej
+  fubo:
+    nazev: FUBO
+    parser: auto
+    max_stran: 6
+    stranky:
+      - https://www.fubo.cz/vyprodej-skladu/
+      - https://www.fubo.cz/stojany-a-klece/
+      - https://www.fubo.cz/cinky-a-zavazi/
+      - https://www.fubo.cz/kotouce/
+      - https://www.fubo.cz/olympijske-a-specialni-osy/
+      - https://www.fubo.cz/kettlebell/
+  alfit:
+    nazev: Alfit
+    parser: auto
+    max_stran: 4
+    stranky:
+      - https://www.alfit.cz/posilovaci-lavice/36/
+      - https://www.alfit.cz/posilovaci-veze/41/
+      - https://www.alfit.cz/posilovaci-stroje/68/
+      - https://www.alfit.cz/cinky-a-kotouce/43/
+      - https://www.alfit.cz/stojany-na-cinky/39/
+      - https://www.alfit.cz/hrazdy-a-bradla/38/
