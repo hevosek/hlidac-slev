@@ -261,6 +261,7 @@ def main(argv=None) -> int:
     status = {}
     if not args.offline:
         items, status = scrape(cfg)
+        (ROOT / "data" / "stav.json").write_text(json.dumps(status, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"Nalezeno {len(items)} produktů")
         update_history(hist, items, today)
         save_history(hist)
@@ -270,6 +271,8 @@ def main(argv=None) -> int:
             bz.update_bazar(bstore, scrape_bazar(cfg), today)
             save_history(bstore, BAZAR)
     else:
+        f = ROOT / "data" / "stav.json"
+        status = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
         today = max((h.get("naposledy") or "") for h in hist.values()) if hist else today
     deals = evaluate(hist, cfg, today)
     if not args.offline:
