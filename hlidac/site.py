@@ -118,15 +118,25 @@ footer{font:12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color
     <option value="skore">Nejvýhodnější</option>
     <option value="sleva">Největší sleva</option>
     <option value="cena">Nejlevnější</option>
+    <option value="draha">Nejdražší</option>
     <option value="nove">Nejnovější</option>
   </select>
-  <input type="number" id="max" placeholder="Cena do Kč" min="0" step="500" style="width:150px" aria-label="Maximální cena">
+  <input type="number" id="min" placeholder="Cena od Kč" min="0" step="1" style="width:130px" aria-label="Minimální cena">
+  <input type="number" id="max" placeholder="Cena do Kč" min="0" step="1" style="width:130px" aria-label="Maximální cena">
+  <select id="preset" aria-label="Cenový rozsah">
+    <option value="">Jakákoli cena</option>
+    <option value="0-1000">do 1 000 Kč</option>
+    <option value="0-5000">do 5 000 Kč</option>
+    <option value="5000-20000">5 000 – 20 000 Kč</option>
+    <option value="20000-">nad 20 000 Kč</option>
+  </select>
   <select id="jakost" data-only="eshop" aria-label="Jakost">
     <option value="">Nové i 2. jakost</option>
     <option value="bez">Jen nové zboží</option>
     <option value="jen">Jen 2. jakost / vrácené</option>
   </select>
   <label data-only="eshop"><input type="checkbox" id="only" checked> jen výhodné</label>
+  <label data-only="eshop" id="newLbl" hidden><input type="checkbox" id="onlyNew"> jen nové od minula <span id="nNew"></span></label>
   <span class="count" id="count"></span>
 </div></div>
 <main class="wrap" id="list"></main>
@@ -178,6 +188,26 @@ function updWishBadge() {
 updWishBadge();
 
 const BY = {};
+// štítek podle historie cen: nejnižší cena za sledované období, nebo připomínka, že už bylo levněji
+function lowTag(d) {
+  if (d.min90 == null) return "";
+  if (d.cena <= d.min90 && d.min_dni >= 7) return `<span class="tag star">nejnižší cena za ${d.min_dni} dní</span>`;
+  if (d.cena > d.min90 * 1.03) return `<span class="tag warn">za ${d.min_dni >= 90 ? "90" : d.min_dni} dní i za ${fmt(d.min90)}</span>`;
+  return "";
+}
+// „nové od minula“: seznam výhodných nabídek z minulé návštěvy si pamatuje jen tento prohlížeč
+const SEENKEY = "garazgym.videno";
+let NEW = new Set();
+try {
+  const prev = JSON.parse(localStorage.getItem(SEENKEY) || "null");
+  const cur = SKLADEM.filter(d => d.vyhodna).map(d => d.url);
+  if (prev && prev.upd !== DATA.aktualizovano) {
+    const old = new Set(prev.urls); NEW = new Set(cur.filter(u => !old.has(u)));
+    localStorage.setItem(SEENKEY, JSON.stringify({upd: DATA.aktualizovano, urls: cur, nove: [...NEW]}));
+  } else if (prev) { NEW = new Set(prev.nove || []) }
+  else localStorage.setItem(SEENKEY, JSON.stringify({upd: DATA.aktualizovano, urls: cur, nove: []}));
+} catch (e) {}
+if (NEW.size) { $("#newLbl").hidden = false; $("#nNew").textContent = `(${NEW.size})` }
 function spark(id, h) {
   if (!h || h.length < 2) return `<button class="spark" data-id="${id}" aria-label="Vývoj ceny"><svg class="spark" viewBox="0 0 200 32"><text x="0" y="20" font-size="11">graf ceny: historie se sbírá</text></svg></button>`;
   const ps = h.map(x => x[1]), mn = Math.min(...ps), mx = Math.max(...ps), r = (mx - mn) || 1;
@@ -218,7 +248,7 @@ function cardEshop(d, i) {
     <div class="shop"><span>${esc(d.obchod)}</span><span>${esc(d.kategorie)}</span></div>
     <a class="name" href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.nazev)}</a>
     <div class="price"><span class="now">${fmt(d.cena)}</span>${oldp(d)}</div>
-    <div class="tags">${d.duvody.map(r => `<span class="tag">${esc(r)}</span>`).join("")}${d.druha_jakost ? `<span class="tag warn">2. jakost / vrácené</span>` : ""}${d.podezrela_sleva ? `<span class="tag warn">dřív bylo levněji</span>` : ""}${d.nove ? `<span class="tag">nové</span>` : ""}</div>
+    <div class="tags">${NEW.has(d.url) ? `<span class="tag star">nové od minula</span>` : ""}${d.duvody.filter(r => !r.startsWith("nejnižší")).map(r => `<span class="tag">${esc(r)}</span>`).join("")}${lowTag(d)}${d.druha_jakost ? `<span class="tag warn">2. jakost / vrácené</span>` : ""}${d.podezrela_sleva ? `<span class="tag warn">dřív bylo levněji</span>` : ""}</div>
     ${spark("e" + i, d.historie)}<div class="avail">${esc(d.dostupnost)}</div></article>`;
 }
 function cardPrani(d, i) {
@@ -253,22 +283,24 @@ function render() {
   GID = 0; for (const k in GAL) delete GAL[k];
   document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
   document.querySelectorAll("[data-only]").forEach(e => e.style.display = e.dataset.only === tab ? "" : "none");
-  const max = +$("#max").value || Infinity, q = $("#q").value.trim().toLowerCase(), sort = $("#sort").value;
+  const max = +$("#max").value || Infinity, min = +$("#min").value || 0, q = $("#q").value.trim().toLowerCase(), sort = $("#sort").value;
   const textOk = d => !q || (d.nazev || d.url || "").toLowerCase().includes(q);
   const cheap = (a, b) => (a.cena ?? 1e12) - (b.cena ?? 1e12);
   let xs, html;
   if (tab === "eshop") {
     const shop = $("#shop").value, kat = $("#kat").value, only = $("#only").checked, jak = $("#jakost").value;
-    xs = SKLADEM.filter(d => (!only || d.vyhodna) && (!shop || d.obchod === shop) && (!kat || d.kategorie === kat) && textOk(d) && d.cena <= max && (!jak || (jak === "jen") === !!d.druha_jakost));
-    xs.sort({skore: (a, b) => b.skore - a.skore, sleva: (a, b) => b.sleva_obchodu - a.sleva_obchodu, cena: cheap, nove: (a, b) => b.poprve_videno.localeCompare(a.poprve_videno)}[sort]);
+    xs = SKLADEM.filter(d => (!only || d.vyhodna) && (!shop || d.obchod === shop) && (!kat || d.kategorie === kat) && textOk(d) && d.cena <= max && d.cena >= min && (!$("#onlyNew").checked || NEW.has(d.url)) && (!jak || (jak === "jen") === !!d.druha_jakost));
+    xs.sort({skore: (a, b) => b.skore - a.skore, sleva: (a, b) => b.sleva_obchodu - a.sleva_obchodu, cena: cheap, draha: (a, b) => cheap(b, a), nove: (a, b) => (NEW.has(b.url) - NEW.has(a.url)) || b.poprve_videno.localeCompare(a.poprve_videno)}[sort]);
     html = xs.map(cardEshop).join("");
   } else if (tab === "prani") {
-    xs = wishItems().filter(d => textOk(d) && (d.cena ?? 0) <= max);
-    if (sort === "cena") xs.sort(cheap); else xs.sort((a, b) => (b.prani_duvody?.length || 0) - (a.prani_duvody?.length || 0));
+    xs = wishItems().filter(d => textOk(d) && (d.cena ?? 0) <= max && (d.cena ?? 0) >= min);
+    if (sort === "cena") xs.sort(cheap); else if (sort === "draha") xs.sort((a, b) => cheap(b, a)); else xs.sort((a, b) => (b.prani_duvody?.length || 0) - (a.prani_duvody?.length || 0));
     html = HELP_PRANI + xs.map(cardPrani).join("");
   } else {
-    xs = DATA.bazar.filter(d => textOk(d) && (d.cena ?? 0) <= max);
+    xs = DATA.bazar.filter(d => textOk(d) && (d.cena ?? 0) <= max && (d.cena ?? Infinity) >= min);
     if (sort === "cena") xs.sort(cheap);
+    if (sort === "draha") xs.sort((a, b) => cheap(b, a));
+    if (sort === "nove") xs.sort((a, b) => (b.vlozeno || "").localeCompare(a.vlozeno || ""));
     if (sort === "sleva") xs.sort((a, b) => b.zlevneno - a.zlevneno);
     html = HELP_BAZAR + xs.map(cardBazar).join("");
   }
@@ -330,7 +362,8 @@ $("#gThumbs").addEventListener("click", e => { const b = e.target.closest("butto
 $("#gal").addEventListener("keydown", e => { if (e.key === "ArrowLeft") showGal(CUR.i - 1); if (e.key === "ArrowRight") showGal(CUR.i + 1) });
 $("#dlg").addEventListener("click", e => { if (e.target === $("#dlg")) $("#dlg").close() });
 document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => { tab = b.dataset.tab; try { sessionStorage.setItem("tab", tab) } catch (e) {} render() }));
-["#q", "#shop", "#kat", "#sort", "#only", "#max", "#jakost"].forEach(s => $(s).addEventListener("input", render));
+["#q", "#shop", "#kat", "#sort", "#only", "#onlyNew", "#min", "#max", "#jakost"].forEach(s => $(s).addEventListener("input", () => { if (s === "#min" || s === "#max") $("#preset").value = ""; render() }));
+$("#preset").addEventListener("input", () => { const [a, b] = ($("#preset").value || "-").split("-"); $("#min").value = a || ""; $("#max").value = b || ""; render() });
 render();
 }
 </script>

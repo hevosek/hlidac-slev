@@ -165,8 +165,11 @@ def evaluate(hist: dict, cfg: dict, today: str) -> list[dict]:
             reasons.append(f"sleva obchodu {shop_pct} %")
         if hist_pct >= rules["min_pokles_vs_historie_pct"]:
             reasons.append(f"o {hist_pct} % levnější než obvykle")
-        if lastN and price < min(lastN):
-            reasons.append(f"nejnižší cena za {rules['historicke_minimum_dni']} dní")
+        span = (d_today - date.fromisoformat(h["ceny"][0][0])).days  # jak dlouho produkt sledujeme
+        min_dni = min(span, rules["historicke_minimum_dni"])
+        min90 = min(lastN + [price])
+        if lastN and price < min(lastN) and span >= 7:
+            reasons.append(f"nejnižší cena za {min_dni} dní")
         t = targets.get(url)
         if t and price <= t["cilova_cena"]:
             reasons.append(f"pod cílovou cenou {t['cilova_cena']:.0f} Kč")
@@ -182,6 +185,7 @@ def evaluate(hist: dict, cfg: dict, today: str) -> list[dict]:
             "historie": h["ceny"][-90:], "skore": max(shop_pct, hist_pct) + (10 if t and reasons else 0),
             "kategorie": kat or "Ostatní vybavení", "druha_jakost": druha_jakost(name, url),
             "skladem": skladem(h.get("dostupnost")),
+            "min90": min90, "min_dni": min_dni,
             "fotky": fotky.filtr(h.get("fotky")) or ([h["obrazek"]] if h.get("obrazek") else []),
         })
     deals.sort(key=lambda d: (not d["vyhodna"], -d["skore"], d["cena"]))
