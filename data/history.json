@@ -8191,7 +8191,7 @@
     4490.0
    ]
   ],
-  "dostupnost": "Skladem",
+  "dostupnost": "3 ks a méně",
   "naposledy": "2026-12-06",
   "nazev": "Urethanový kotouč IRONLIFE Bumper Competition 20 kg, modrý",
   "obchod": "globalfitness360",
@@ -14266,6 +14266,33 @@
   "obrazek": "https://www.domaci-fitness.cz/User_Files/photos/thumbs/tm220-180_64e5ec5e160b8nastavitelny.kettlebell.strengthsystem.1232kg.uvodni.foto.jpg",
   "puvodni_cena": null,
   "vypis": "https://www.domaci-fitness.cz/zateze-male-cinky"
+ },
+ "https://www.cinky-zavazi.cz/odkladaci-stojan-na-kotouce-bumper-plate-tunturi": {
+  "ceny": [
+   [
+    "2026-12-06",
+    4650.0
+   ]
+  ],
+  "dostupnost": "",
+  "fotky": [
+   "https://www.cinky-zavazi.cz/User_Files/photos/5b6ae4c8d413bstojan.png",
+   "https://www.cinky-zavazi.cz/User_Files/photos/5b605f870530c14tuscf062bumperplatecarryrack02.jpeg",
+   "https://www.cinky-zavazi.cz/User_Files/photos/5b605f870885614tuscf062bumperplatecarryrack03.jpeg",
+   "https://www.cinky-zavazi.cz/User_Files/photos/5b8f9cc9e2f86odkladaci.stojan.na.kotouce.bumper.plate.tunturi.bok.2.jpg",
+   "https://www.cinky-zavazi.cz/User_Files/photos/5b8f9cca14058odkladaci.stojan.na.kotouce.bumper.plate.tunturi.bok.jpg",
+   "https://www.cinky-zavazi.cz/User_Files/photos/5b8f9cca14634odkladaci.stojan.na.kotouce.bumper.plate.tunturi.nakladaci.trn.jpg",
+   "https://www.cinky-zavazi.cz/User_Files/photos/5b8f9cca18de7odkladaci.stojan.na.kotouce.bumper.plate.tunturi.s.kotouci.2.jpg",
+   "https://www.cinky-zavazi.cz/User_Files/photos/5b8f9cca19217odkladaci.stojan.na.kotouce.bumper.plate.tunturi.s.kotouci.3.jpg"
+  ],
+  "fotky_datum": "2026-12-06",
+  "naposledy": "2026-12-06",
+  "nazev": "Posilovací stojan Odkládací stojan na kotouče BUMPER Plate TUNTURI",
+  "obchod": "domacifitness",
+  "obchod_nazev": "Domácí Fitness",
+  "obrazek": "https://www.domaci-fitness.cz/User_Files/photos/thumbs/tm220-180_5b6ae4c8d413bstojan.png",
+  "puvodni_cena": 6990.0,
+  "vypis": "https://www.domaci-fitness.cz/stojany-na-cinky"
  },
  "https://www.cinky-zavazi.cz/odkladaci-stojan-tunturi-mx-select-dumbbells-stand": {
   "ceny": [
@@ -43407,6 +43434,33 @@
   "puvodni_cena": 389.0,
   "vypis": "https://www.fitsport.cz/cinky-zavazi"
  },
+ "https://www.fitsport.cz/odkladaci-stojan-na-kotouce-bumper-plate-tunturi": {
+  "ceny": [
+   [
+    "2026-12-06",
+    4650.0
+   ]
+  ],
+  "dostupnost": "",
+  "fotky": [
+   "https://www.fitsport.cz/User_Files/photos/5b6ae4c8d413bstojan.png",
+   "https://www.fitsport.cz/User_Files/photos/5b605f870530c14tuscf062bumperplatecarryrack02.jpeg",
+   "https://www.fitsport.cz/User_Files/photos/5b605f870885614tuscf062bumperplatecarryrack03.jpeg",
+   "https://www.fitsport.cz/User_Files/photos/5b8f9cc9e2f86odkladaci.stojan.na.kotouce.bumper.plate.tunturi.bok.2.jpg",
+   "https://www.fitsport.cz/User_Files/photos/5b8f9cca14058odkladaci.stojan.na.kotouce.bumper.plate.tunturi.bok.jpg",
+   "https://www.fitsport.cz/User_Files/photos/5b8f9cca14634odkladaci.stojan.na.kotouce.bumper.plate.tunturi.nakladaci.trn.jpg",
+   "https://www.fitsport.cz/User_Files/photos/5b8f9cca18de7odkladaci.stojan.na.kotouce.bumper.plate.tunturi.s.kotouci.2.jpg",
+   "https://www.fitsport.cz/User_Files/photos/5b8f9cca19217odkladaci.stojan.na.kotouce.bumper.plate.tunturi.s.kotouci.3.jpg"
+  ],
+  "fotky_datum": "2026-12-06",
+  "naposledy": "2026-12-06",
+  "nazev": "Posilovací stojan Odkládací stojan na kotouče BUMPER Plate TUNTURI",
+  "obchod": "fitsport",
+  "obchod_nazev": "FitSport",
+  "obrazek": "https://www.fitsport.cz/User_Files/photos/thumbs/tm220-180_5b6ae4c8d413bstojan.png",
+  "puvodni_cena": 6990.0,
+  "vypis": "https://www.fitsport.cz/stojany-na-cinky"
+ },
  "https://www.fitsport.cz/odkladaci-stojan-tunturi-mx-select-dumbbells-stand": {
   "ceny": [
    [
@@ -44860,6 +44914,33 @@
   "obrazek": "https://www.fitsport.cz/User_Files/photos/thumbs/tm220-180_673b4907dd8ffsane.xebex.xt3.plus.sled.v2.jpg",
   "puvodni_cena": 42990.0,
   "vypis": "https://www.fitsport.cz/posilovaci-lavice"
+ },
+ "https://www.fitsport.cz/sane-xebex-xt4-sled": {
+  "ceny": [
+   [
+    "2026-12-06",
+    38750.0
+   ]
+  ],
+  "dostupnost": "",
+  "fotky": [
+   "https://www.fitsport.cz/User_Files/photos/67d14d34ca141sane.xebex.xt4.sled.nalozeny.2.jpg",
+   "https://www.fitsport.cz/User_Files/photos/67d14d3496b64sane.xebex.xt4.sled.jpg",
+   "https://www.fitsport.cz/User_Files/photos/67d14d34cadf1sane.xebex.xt4.sled.nalozeny.jpg",
+   "https://www.fitsport.cz/User_Files/photos/67d14d34c8912sane.xebex.xt4.sled.kolecka.jpg",
+   "https://www.fitsport.cz/User_Files/photos/67d14d34ccda8sane.xebex.xt4.sled.otocna.kolecka.jpg",
+   "https://www.fitsport.cz/User_Files/photos/67d15221b882bsane.xebex.xt4.sled.odpor.jpg",
+   "https://www.fitsport.cz/User_Files/photos/67d14d34c9078sane.xebex.xt4.sled.lano.jpg",
+   "https://www.fitsport.cz/User_Files/photos/67d14d34cd499sane.xebex.xt4.sled.otocny.displej.jpg"
+  ],
+  "fotky_datum": "2026-12-06",
+  "naposledy": "2026-12-06",
+  "nazev": "Saně XEBEX XT4 Sled",
+  "obchod": "fitsport",
+  "obchod_nazev": "FitSport",
+  "obrazek": "https://www.fitsport.cz/User_Files/photos/thumbs/tm220-180_67d14d34ca141sane.xebex.xt4.sled.nalozeny.2.jpg",
+  "puvodni_cena": 48990.0,
+  "vypis": "https://www.fitsport.cz/posilovaci-stroje"
  },
  "https://www.fitsport.cz/set-cinek-premium-kovovy-50-kg": {
   "ceny": [
@@ -57945,7 +58026,7 @@
     1210.0
    ]
   ],
-  "dostupnost": "skladem",
+  "dostupnost": "skladem\n                        8 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/49/76733/1779107702-229456-big.png",
    "https://img.gorillasports.cz/p/49/76733/1779107702-465128-big.png",
@@ -58505,7 +58586,7 @@
     1446.0
    ]
   ],
-  "dostupnost": "skladem\n                        9 ks",
+  "dostupnost": "skladem\n                        8 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/1618477862-443985-big.jpg"
   ],
@@ -58891,7 +58972,7 @@
     333.0
    ]
   ],
-  "dostupnost": "skladem",
+  "dostupnost": "skladem\n                        9 ks",
   "naposledy": "2026-12-06",
   "nazev": "MOVIT Neoprenové reflexní zátěžové manžety, 2x1 kg, oranžové",
   "obchod": "gorillasports",
