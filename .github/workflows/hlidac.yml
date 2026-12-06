@@ -9,6 +9,10 @@ on:
         description: "Jen poslat zkušební zprávu do Telegramu"
         type: boolean
         default: false
+      jen_web:
+        description: "Jen přegenerovat stránku z uložených dat (nestahovat ceny)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -51,7 +55,7 @@ jobs:
       - run: python -m pytest -q
         continue-on-error: true
       - name: Stáhnout ceny a vytvořit přehled
-        run: python -m hlidac.main
+        run: python -m hlidac.main ${{ inputs.jen_web && '--offline' || '' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

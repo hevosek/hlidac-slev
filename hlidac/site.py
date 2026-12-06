@@ -98,7 +98,7 @@ footer{font:12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color
 </head>
 <body>
 <header class="wrap">
-  <div class="brand"><svg viewBox="0 0 120 48" aria-hidden="true" fill="#fff"><rect x="0" y="20" width="8" height="8"/><rect x="12" y="10" width="9" height="28"/><rect x="24" y="2" width="9" height="44"/><rect x="87" y="2" width="9" height="44"/><rect x="99" y="10" width="9" height="28"/><rect x="112" y="20" width="8" height="8"/><path d="M33 22 Q60 12 87 22 v4 Q60 18 33 26z"/><rect x="45" y="30" width="30" height="16"/></svg><span>Hlídač slev / domácí posilovna</span></div>
+  <div class="brand"><svg viewBox="0 0 120 48" aria-hidden="true" fill="#fff"><rect x="0" y="20" width="8" height="8"/><rect x="12" y="10" width="9" height="28"/><rect x="24" y="2" width="9" height="44"/><rect x="87" y="2" width="9" height="44"/><rect x="99" y="10" width="9" height="28"/><rect x="112" y="20" width="8" height="8"/><path d="M33 22 Q60 12 87 22 v4 Q60 18 33 26z"/><rect x="45" y="30" width="30" height="16"/></svg></div>
   <h1>Garáž Gym</h1>
   <div class="chip">Hlídač slev</div>
   <div class="sub">Aktualizováno <span id="upd"></span>. Ceny se kontrolují 2× denně a ukládají do historie, takže je vidět i falešná sleva. Klikni na křivku u produktu pro graf ceny.</div>
