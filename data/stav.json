@@ -6,7 +6,7 @@
  },
  "insportline": {
   "nazev": "inSPORTline",
-  "produktu": 67,
+  "produktu": 65,
   "chyb": 0
  },
  "trinfit": {
@@ -21,8 +21,8 @@
  },
  "duvlan": {
   "nazev": "Duvlan",
-  "produktu": 0,
-  "chyb": 6
+  "produktu": 225,
+  "chyb": 0
  },
  "fitham": {
   "nazev": "FITHAM",
@@ -31,7 +31,7 @@
  },
  "fitsport": {
   "nazev": "FitSport",
-  "produktu": 545,
+  "produktu": 544,
   "chyb": 0
  },
  "domacifitness": {
@@ -51,8 +51,8 @@
  },
  "fubo": {
   "nazev": "FUBO",
-  "produktu": 0,
-  "chyb": 6
+  "produktu": 350,
+  "chyb": 0
  },
  "alfit": {
   "nazev": "Alfit",
