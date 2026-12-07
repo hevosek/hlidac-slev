@@ -16,13 +16,13 @@
  },
  "hopsport": {
   "nazev": "Hop-Sport",
-  "produktu": 233,
+  "produktu": 232,
   "chyb": 0
  },
  "duvlan": {
   "nazev": "Duvlan",
-  "produktu": 225,
-  "chyb": 0
+  "produktu": 0,
+  "chyb": 6
  },
  "fitham": {
   "nazev": "FITHAM",
@@ -31,7 +31,7 @@
  },
  "fitsport": {
   "nazev": "FitSport",
-  "produktu": 544,
+  "produktu": 545,
   "chyb": 0
  },
  "domacifitness": {
@@ -41,18 +41,18 @@
  },
  "truesteel": {
   "nazev": "Truesteel",
-  "produktu": 58,
-  "chyb": 0
+  "produktu": 48,
+  "chyb": 1
  },
  "globalfitness360": {
   "nazev": "360globalfitness",
-  "produktu": 156,
-  "chyb": 0
+  "produktu": 144,
+  "chyb": 1
  },
  "fubo": {
   "nazev": "FUBO",
-  "produktu": 350,
-  "chyb": 0
+  "produktu": 0,
+  "chyb": 6
  },
  "alfit": {
   "nazev": "Alfit",
