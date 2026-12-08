@@ -1,12 +1,12 @@
 {
  "gorillasports": {
   "nazev": "Gorilla Sports",
-  "produktu": 125,
+  "produktu": 123,
   "chyb": 0
  },
  "insportline": {
   "nazev": "inSPORTline",
-  "produktu": 65,
+  "produktu": 67,
   "chyb": 0
  },
  "trinfit": {
@@ -16,18 +16,18 @@
  },
  "hopsport": {
   "nazev": "Hop-Sport",
-  "produktu": 232,
+  "produktu": 229,
   "chyb": 0
  },
  "duvlan": {
   "nazev": "Duvlan",
-  "produktu": 0,
-  "chyb": 6
+  "produktu": 175,
+  "chyb": 1
  },
  "fitham": {
   "nazev": "FITHAM",
-  "produktu": 657,
-  "chyb": 0
+  "produktu": 622,
+  "chyb": 1
  },
  "fitsport": {
   "nazev": "FitSport",
@@ -41,18 +41,18 @@
  },
  "truesteel": {
   "nazev": "Truesteel",
-  "produktu": 48,
-  "chyb": 1
+  "produktu": 59,
+  "chyb": 0
  },
  "globalfitness360": {
   "nazev": "360globalfitness",
-  "produktu": 144,
-  "chyb": 1
+  "produktu": 156,
+  "chyb": 0
  },
  "fubo": {
   "nazev": "FUBO",
-  "produktu": 0,
-  "chyb": 6
+  "produktu": 350,
+  "chyb": 0
  },
  "alfit": {
   "nazev": "Alfit",
