@@ -2276,6 +2276,10 @@
    [
     "2026-12-07",
     599.0
+   ],
+   [
+    "2026-12-08",
+    599.0
    ]
   ],
   "dostupnost": "",
@@ -2283,7 +2287,7 @@
    "https://img.hop-sport.cz/09a263a1-a670-45ef-864e-4176ea1f4b00/thumb"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Skládací měkká gymnastická žíněnka 4cm HS-064FM růžová",
   "obchod": "hopsport",
   "obchod_nazev": "Hop-Sport",
@@ -3697,6 +3701,22 @@
   "obchod_nazev": "Hop-Sport",
   "obrazek": "https://img.hop-sport.cz/f5d47317-1420-47b6-ee1a-958436742a00/deskthumb",
   "puvodni_cena": 340.0,
+  "vypis": "https://hop-sport.cz/akce"
+ },
+ "https://hop-sport.cz/masazni-koule/silikonova-masazni-koule-63mm-jednotliva-cerna/5902308217089": {
+  "ceny": [
+   [
+    "2026-12-08",
+    119.0
+   ]
+  ],
+  "dostupnost": "",
+  "naposledy": "2026-12-08",
+  "nazev": "Silikonová masážní koule 63mm jednotlivá - černá",
+  "obchod": "hopsport",
+  "obchod_nazev": "Hop-Sport",
+  "obrazek": "https://img.hop-sport.cz/82920ee5-acb9-48df-075b-5bbdba5a6800/deskthumb",
+  "puvodni_cena": 240.0,
   "vypis": "https://hop-sport.cz/akce"
  },
  "https://hop-sport.cz/masazni-koule/silikonova-masazni-koule-63mm-jednotliva-cervena/5902308217072": {
@@ -7235,7 +7255,7 @@
     68990.0
    ]
   ],
-  "dostupnost": "3 ks a méně",
+  "dostupnost": "Není skladem",
   "naposledy": "2026-12-08",
   "nazev": "Běžecký pás IRONLIFE T300-TFT dotykový displej 18,5\"",
   "obchod": "globalfitness360",
@@ -12733,7 +12753,7 @@
     19999.0
    ]
   ],
-  "dostupnost": "Dočasně vyprodáno HMS Tytan 10 Posilovací věž Tytan 10 HMS j",
+  "dostupnost": "Skladem",
   "naposledy": "2026-12-08",
   "nazev": "HMS Tytan 10",
   "obchod": "alfit",
@@ -18879,7 +18899,7 @@
    ],
    [
     "2026-12-08",
-    1095.0
+    962.0
    ]
   ],
   "dostupnost": "",
@@ -20031,7 +20051,7 @@
    ],
    [
     "2026-12-08",
-    6043.0
+    5726.0
    ]
   ],
   "dostupnost": "",
@@ -22235,6 +22255,22 @@
   "puvodni_cena": 11390.0,
   "vypis": "https://www.domaci-fitness.cz/stojany-na-cinky"
  },
+ "https://www.domaci-fitness.cz/stojan-na-fitness-mice-a-vaky-hms-str41": {
+  "ceny": [
+   [
+    "2026-12-08",
+    6799.0
+   ]
+  ],
+  "dostupnost": "",
+  "naposledy": "2026-12-08",
+  "nazev": "Stojan na fitness míče a vaky HMS STR41",
+  "obchod": "domacifitness",
+  "obchod_nazev": "Domácí Fitness",
+  "obrazek": "https://www.domaci-fitness.cz/User_Files/photos/thumbs/tm220-180_67ea476b301c4stojan.na.fitness.mice.a.vaky.hms.str41.jpg",
+  "puvodni_cena": null,
+  "vypis": "https://www.domaci-fitness.cz/zateze-male-cinky"
+ },
  "https://www.domaci-fitness.cz/stojan-na-hexagonalni-cinky-1-10kg-strengthsystem": {
   "ceny": [
    [
@@ -22371,7 +22407,7 @@
    ],
    [
     "2026-12-08",
-    5926.0
+    5643.0
    ]
   ],
   "dostupnost": "",
@@ -23372,7 +23408,7 @@
    ],
    [
     "2026-12-08",
-    3678.0
+    3485.0
    ]
   ],
   "dostupnost": "",
@@ -23381,7 +23417,7 @@
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
   "obrazek": "https://www.domaci-fitness.cz/User_Files/photos/thumbs/tm220-180_5b964e0eb7616zatezova.vesta.dbx.bushido.130.kg.1.jpg",
-  "puvodni_cena": null,
+  "puvodni_cena": 3499.0,
   "vypis": "https://www.domaci-fitness.cz/zateze-male-cinky"
  },
  "https://www.domaci-fitness.cz/zatezova-vesta-dbx-bushido-1-36-kg": {
@@ -23400,7 +23436,7 @@
    ],
    [
     "2026-12-08",
-    3817.0
+    3618.0
    ]
   ],
   "dostupnost": "",
@@ -23409,7 +23445,7 @@
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
   "obrazek": "https://www.domaci-fitness.cz/User_Files/photos/thumbs/tm220-180_5ba13fd54b4a9zatezova.vesta.dbx.bushido.136.kg.jpg",
-  "puvodni_cena": null,
+  "puvodni_cena": 3790.0,
   "vypis": "https://www.domaci-fitness.cz/zateze-male-cinky"
  },
  "https://www.domaci-fitness.cz/zatezova-vesta-dbx-bushido-1-40-kg": {
@@ -23428,7 +23464,7 @@
    ],
    [
     "2026-12-08",
-    4641.0
+    4398.0
    ]
   ],
   "dostupnost": "",
@@ -23901,7 +23937,7 @@
    ],
    [
     "2026-12-08",
-    2639.0
+    2573.0
    ]
   ],
   "dostupnost": "",
@@ -25999,6 +26035,22 @@
   "puvodni_cena": null,
   "vypis": "https://www.duvlan.cz/posilovaci-lavice/"
  },
+ "https://www.duvlan.cz/infracerveny-ohrivac-heidenfeld-hf-hp100-3-s-termostatem/": {
+  "ceny": [
+   [
+    "2026-12-08",
+    2790.0
+   ]
+  ],
+  "dostupnost": "Skladem",
+  "naposledy": "2026-12-08",
+  "nazev": "Infračervený ohřívač Heidenfeld HF-HP100-3 s termostatem",
+  "obchod": "duvlan",
+  "obchod_nazev": "Duvlan",
+  "obrazek": "https://cdn.myshoptet.com/usr/www.duvlan.cz/user/shop/detail/33519_heidenfeld-hfhp100-3-stermostatom.jpg?ff=1&x=423&y=318&q=85&ts=634e633b&sg=2175fb9d",
+  "puvodni_cena": 4990.0,
+  "vypis": "https://www.duvlan.cz/vyprodej-2/"
+ },
  "https://www.duvlan.cz/infracerveny-ohrivac-heidenfeld-hf-hp105-s-termostatem-800-watt/": {
   "ceny": [
    [
@@ -26530,6 +26582,22 @@
   "obrazek": "https://cdn.myshoptet.com/usr/www.duvlan.cz/user/shop/detail/19821-1_img--2.jpg?ff=1&x=423&y=318&q=85&ts=59df3024&sg=2175fb9d",
   "puvodni_cena": null,
   "vypis": "https://www.duvlan.cz/cinky/"
+ },
+ "https://www.duvlan.cz/magneticky-rotoped-hms-m8750/": {
+  "ceny": [
+   [
+    "2026-12-08",
+    2990.0
+   ]
+  ],
+  "dostupnost": "Skladem",
+  "naposledy": "2026-12-08",
+  "nazev": "Magnetický rotoped HMS M8750",
+  "obchod": "duvlan",
+  "obchod_nazev": "Duvlan",
+  "obrazek": "https://cdn.myshoptet.com/usr/www.duvlan.cz/user/shop/detail/35851-16_magneticky-rotoped-hms-m8750.jpg?ff=1&x=423&y=318&q=85&ts=671b50b4&sg=2175fb9d",
+  "puvodni_cena": 3160.0,
+  "vypis": "https://www.duvlan.cz/vyprodej-2/"
  },
  "https://www.duvlan.cz/magneticky-rotoped-one-fitness-rm8740-bily/": {
   "ceny": [
@@ -30106,10 +30174,14 @@
    [
     "2026-12-07",
     2080.0
+   ],
+   [
+    "2026-12-08",
+    2080.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Aerobic Body Pump Set SBP20 HMS",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -30130,6 +30202,10 @@
    [
     "2026-12-07",
     1887.0
+   ],
+   [
+    "2026-12-08",
+    1887.0
    ]
   ],
   "dostupnost": "skladem",
@@ -30141,7 +30217,7 @@
    "https://data.fitham.cz/photo/product_large/382747/aerobic-pump-set-20-kg-tunturi.desktop?1787033844"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Aerobic Pump set 20 kg TUNTURI",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -30559,10 +30635,14 @@
    [
     "2026-12-07",
     1103.0
+   ],
+   [
+    "2026-12-08",
+    1103.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Chromované jednoruční činky HMS Premium HH",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -30611,10 +30691,14 @@
    [
     "2026-12-07",
     1150.0
+   ],
+   [
+    "2026-12-08",
+    1150.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Činka vinyl TUNTURI",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -30635,10 +30719,14 @@
    [
     "2026-12-07",
     1990.0
+   ],
+   [
+    "2026-12-08",
+    1990.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Činková osa EZ lomená 30 mm FITHAM CS na kličku",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -30659,10 +30747,14 @@
    [
     "2026-12-07",
     2090.0
+   ],
+   [
+    "2026-12-08",
+    2090.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Činková osa SZ triceps 30 mm FITHAM CS na kličku",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -30683,6 +30775,10 @@
    [
     "2026-12-07",
     1765.0
+   ],
+   [
+    "2026-12-08",
+    1765.0
    ]
   ],
   "dostupnost": "skladem",
@@ -30690,7 +30786,7 @@
    "https://data.fitham.cz/photo/product_large/382868/cinkovy-set-neopren-ve-stojanu-tunturi.desktop?1787033860"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Činkový set neopren ve stojanu TUNTURI",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -30711,10 +30807,14 @@
    [
     "2026-12-07",
     759.0
+   ],
+   [
+    "2026-12-08",
+    759.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Činky jednoručky Nakládací činky HMS SGP15, 15 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -30903,10 +31003,14 @@
    [
     "2026-12-07",
     96990.0
+   ],
+   [
+    "2026-12-08",
+    96990.0
    ]
   ],
   "dostupnost": "BackOrder",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "FINNLO MAXIMUM FT1",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -30927,10 +31031,14 @@
    [
     "2026-12-07",
     149990.0
+   ],
+   [
+    "2026-12-08",
+    149990.0
    ]
   ],
   "dostupnost": "BackOrder",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "FINNLO MAXIMUM FT2",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -31007,10 +31115,14 @@
    [
     "2026-12-07",
     189990.0
+   ],
+   [
+    "2026-12-08",
+    189990.0
    ]
   ],
   "dostupnost": "BackOrder",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "FINNLO MAXIMUM SCS Smith Cage System",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -31865,10 +31977,14 @@
    [
     "2026-12-07",
     2469.0
+   ],
+   [
+    "2026-12-08",
+    2469.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Frakční kotouče HMS CBRS",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -31889,10 +32005,14 @@
    [
     "2026-12-07",
     381.0
+   ],
+   [
+    "2026-12-08",
+    381.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Gripy na posilovací tyč Max Gripz",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -32003,7 +32123,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/281646/photo.desktop?1786983943",
   "puvodni_cena": 5090.0,
-  "vypis": "https://www.fitham.cz/cinky-kotouce/"
+  "vypis": "https://www.fitham.cz/olympijske-kotouce-a-hridele/"
  },
  "https://www.fitham.cz/hex-trap-bar-trinfit-1800-mm_z39616/": {
   "ceny": [
@@ -32031,7 +32151,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/281648/photo.desktop?1786983943",
   "puvodni_cena": 7190.0,
-  "vypis": "https://www.fitham.cz/cinky-kotouce/"
+  "vypis": "https://www.fitham.cz/olympijske-kotouce-a-hridele/"
  },
  "https://www.fitham.cz/hex-trap-bar-trinfit-2380-mm_z39623/": {
   "ceny": [
@@ -32070,7 +32190,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/281574/photo.desktop?1786983930",
   "puvodni_cena": 8090.0,
-  "vypis": "https://www.fitham.cz/cinky-kotouce/"
+  "vypis": "https://www.fitham.cz/olympijske-kotouce-a-hridele/"
  },
  "https://www.fitham.cz/hex-trap-heavy-duty-1600-strengthsystem_z17235/": {
   "ceny": [
@@ -32130,7 +32250,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/366286/photo.desktop?1787030533",
   "puvodni_cena": null,
-  "vypis": "https://www.fitham.cz/cinky-kotouce/"
+  "vypis": "https://www.fitham.cz/olympijske-kotouce-a-hridele/"
  },
  "https://www.fitham.cz/hms-hg-pro-1-az-70-kg_z19369/": {
   "ceny": [
@@ -32156,7 +32276,7 @@
   "nazev": "HMS HG Pro 1 až 70 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": null,
+  "obrazek": "https://data.fitham.cz/photo/product_detail/366097/photo.desktop?1787030493",
   "puvodni_cena": null,
   "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
@@ -32186,7 +32306,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/366296/photo.desktop?1787030534",
   "puvodni_cena": null,
-  "vypis": "https://www.fitham.cz/cinky-kotouce/"
+  "vypis": "https://www.fitham.cz/olympijske-kotouce-a-hridele/"
  },
  "https://www.fitham.cz/hms-vario-sr80_z16429/": {
   "ceny": [
@@ -32214,7 +32334,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/374241/photo.desktop?1787032055",
   "puvodni_cena": null,
-  "vypis": "https://www.fitham.cz/cinky-kotouce/"
+  "vypis": "https://www.fitham.cz/nastavitelne-cinky/"
  },
  "https://www.fitham.cz/horni-a-spodni-kladka-bh-fitness-l550-lat-pully_z20188/": {
   "ceny": [
@@ -32515,7 +32635,7 @@
     474.0
    ]
   ],
-  "dostupnost": "BackOrder",
+  "dostupnost": "skladem",
   "naposledy": "2026-12-08",
   "nazev": "Hrazda do dveří s vodováhou HMS DD301",
   "obchod": "fitham",
@@ -32840,6 +32960,10 @@
    [
     "2026-12-07",
     2710.0
+   ],
+   [
+    "2026-12-08",
+    2710.0
    ]
   ],
   "dostupnost": "skladem",
@@ -32854,7 +32978,7 @@
    "https://data.fitham.cz/photo/product_large/375936/hrazda-na-zed-rovna-cross-fit-tunturi-pro.desktop?1787032260"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Hrazda na zeď rovná Cross Fit TUNTURI Pro",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -33050,7 +33174,7 @@
    ],
    [
     "2026-12-08",
-    217.0
+    207.0
    ]
   ],
   "dostupnost": "",
@@ -33273,7 +33397,7 @@
    ],
    [
     "2026-12-08",
-    797.0
+    767.0
    ]
   ],
   "dostupnost": "",
@@ -33734,7 +33858,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/347532/photo.desktop?1786996374",
   "puvodni_cena": null,
-  "vypis": "https://www.fitham.cz/cinky-kotouce/"
+  "vypis": "https://www.fitham.cz/nastavitelne-cinky/"
  },
  "https://www.fitham.cz/jednorucni-nakladaci-cinka-36-kg-strengthsystem_z23887/": {
   "ceny": [
@@ -33860,9 +33984,9 @@
   "nazev": "Kettlebell HMS KN 4 - 20 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_catalog/340852/photo.desktop?1786995684",
+  "obrazek": "https://data.fitham.cz/photo/product_detail/340852/photo.desktop?1786995684",
   "puvodni_cena": null,
-  "vypis": "https://www.fitham.cz/kettlebell/"
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/kettlebell-litinovy-s-oznacenim-vahy_z12961/": {
   "ceny": [
@@ -34072,9 +34196,9 @@
   "nazev": "Kettlebell PVC TUNTURI",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_catalog/377488/photo.desktop?1787032464",
-  "puvodni_cena": 239.0,
-  "vypis": "https://www.fitham.cz/kettlebell/"
+  "obrazek": "https://data.fitham.cz/photo/product_detail/377488/photo.desktop?1787032464",
+  "puvodni_cena": null,
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/kettlebell-rack-stojan-na-kettlebell-tunturi_z13421/": {
   "ceny": [
@@ -34480,9 +34604,9 @@
   "nazev": "Kettlebell VIRTUFIT Pro pogumovaný",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_catalog/319177/photo.desktop?1786991047",
-  "puvodni_cena": 739.0,
-  "vypis": "https://www.fitham.cz/kettlebell/"
+  "obrazek": "https://data.fitham.cz/photo/product_detail/319177/photo.desktop?1786991047",
+  "puvodni_cena": null,
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/kettlebell-virtufit-pvc-cerny_z31548/": {
   "ceny": [
@@ -35543,10 +35667,14 @@
    [
     "2026-12-07",
     460.0
+   ],
+   [
+    "2026-12-08",
+    460.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Kotouč na činky TUNTURI litina 30 mm",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -35595,10 +35723,14 @@
    [
     "2026-12-07",
     980.0
+   ],
+   [
+    "2026-12-08",
+    980.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Kotouč pogumovaný Aerobic TUNTURI",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -35800,7 +35932,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/279085/photo.desktop?1786970392",
   "puvodni_cena": null,
-  "vypis": "https://www.fitham.cz/olympijske-kotouce-a-hridele/"
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/kotouce-trinfit-tri-grip-pogumovane-30-mm_z40524/": {
   "ceny": [
@@ -35857,7 +35989,7 @@
    ],
    [
     "2026-12-08",
-    1687.0
+    1487.0
    ]
   ],
   "dostupnost": "",
@@ -35966,10 +36098,14 @@
    [
     "2026-12-07",
     5699.0
+   ],
+   [
+    "2026-12-08",
+    5699.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Lomená EZ obouruční činka HMS Premium GSL",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -36053,10 +36189,14 @@
    [
     "2026-12-07",
     233.0
+   ],
+   [
+    "2026-12-08",
+    233.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Magnézium sportovní - prášek 500 g POWER SYSTEM",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -36077,10 +36217,14 @@
    [
     "2026-12-07",
     2999.0
+   ],
+   [
+    "2026-12-08",
+    2999.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "MARBO MH-U101 2.0",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -36190,6 +36334,10 @@
    [
     "2026-12-07",
     890.0
+   ],
+   [
+    "2026-12-08",
+    890.0
    ]
   ],
   "dostupnost": "skladem",
@@ -36203,7 +36351,7 @@
    "https://data.fitham.cz/photo/product_large/320061/multifunkcni-hrazda-do-dveri-virtufit-pull-up-bar-deluxe.desktop?1786991142"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Multifunkční hrazda do dveří VIRTUFIT Pull Up Bar Deluxe",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -36224,6 +36372,10 @@
    [
     "2026-12-07",
     590.0
+   ],
+   [
+    "2026-12-08",
+    590.0
    ]
   ],
   "dostupnost": "skladem",
@@ -36236,7 +36388,7 @@
    "https://data.fitham.cz/photo/product_large/320054/multifunkcni-hrazda-do-dveri-virtufit-pull-up-bar.desktop?1786991141"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Multifunkční hrazda do dveří VIRTUFIT Pull Up Bar",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -36257,6 +36409,10 @@
    [
     "2026-12-07",
     1290.0
+   ],
+   [
+    "2026-12-08",
+    1290.0
    ]
   ],
   "dostupnost": "skladem",
@@ -36270,7 +36426,7 @@
    "https://data.fitham.cz/photo/product_large/277409/multifunkcni-hrazda-virtufit-do-zdi-cerna.desktop?1786970155"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Multifunkční hrazda VIRTUFIT do zdi Černá",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -36481,10 +36637,14 @@
    [
     "2026-12-07",
     72410.0
+   ],
+   [
+    "2026-12-08",
+    72410.0
    ]
   ],
   "dostupnost": "BackOrder",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Multipress FITHAM SKF",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -36678,10 +36838,14 @@
    [
     "2026-12-07",
     82350.0
+   ],
+   [
+    "2026-12-08",
+    82350.0
    ]
   ],
   "dostupnost": "BackOrder",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Multipress se stojanem na dřepy FITHAM SKF",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -36741,6 +36905,10 @@
    [
     "2026-12-07",
     2370.0
+   ],
+   [
+    "2026-12-08",
+    2370.0
    ]
   ],
   "dostupnost": "skladem",
@@ -36753,7 +36921,7 @@
    "https://data.fitham.cz/photo/product_large/277455/multiuchopova-hrazda-virtufit-multi-grip.desktop?1786970160"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Multiúchopová hrazda VIRTUFIT Multi Grip",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -36880,10 +37048,14 @@
    [
     "2026-12-07",
     949.0
+   ],
+   [
+    "2026-12-08",
+    949.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Nakládací činky HMS SGC20, 20 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -36904,10 +37076,14 @@
    [
     "2026-12-07",
     1234.0
+   ],
+   [
+    "2026-12-08",
+    1234.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Nakládací činky HMS SGP30, 30 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -36928,10 +37104,14 @@
    [
     "2026-12-07",
     1424.0
+   ],
+   [
+    "2026-12-08",
+    1424.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Nakládací činky HMS SGP40, 40 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -37250,7 +37430,7 @@
     1994.0
    ]
   ],
-  "dostupnost": "BackOrder",
+  "dostupnost": "skladem",
   "naposledy": "2026-12-08",
   "nazev": "Nastavitelné činky HMS HL05 3v1",
   "obchod": "fitham",
@@ -37519,7 +37699,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/315812/photo.desktop?1786990690",
   "puvodni_cena": 3790.0,
-  "vypis": "https://www.fitham.cz/nastavitelne-cinky/"
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/nastavitelne-cinky-trinfit-smartblock-2-12-kg_z39260/": {
   "ceny": [
@@ -37558,7 +37738,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/283961/photo.desktop?1786984298",
   "puvodni_cena": 2890.0,
-  "vypis": "https://www.fitham.cz/nastavitelne-cinky/"
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/nastavitelne-cinky-vifito-vario-2-5-24-kg_z39261/": {
   "ceny": [
@@ -37597,7 +37777,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/283935/photo.desktop?1786984294",
   "puvodni_cena": 3590.0,
-  "vypis": "https://www.fitham.cz/nastavitelne-cinky/"
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/nastavitelne-cinky-vifito-vario-5-40-kg_z39262/": {
   "ceny": [
@@ -37785,6 +37965,10 @@
    [
     "2026-12-07",
     950.0
+   ],
+   [
+    "2026-12-08",
+    950.0
    ]
   ],
   "dostupnost": "skladem",
@@ -37798,7 +37982,7 @@
    "https://data.fitham.cz/photo/product_large/381122/nastenna-bradla-dip-bars-trinfit.desktop?1787033662"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Nástěnná bradla - Dip bars TRINFIT",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -37903,6 +38087,10 @@
    [
     "2026-12-07",
     2470.0
+   ],
+   [
+    "2026-12-08",
+    2470.0
    ]
   ],
   "dostupnost": "skladem",
@@ -37917,7 +38105,7 @@
    "https://data.fitham.cz/photo/product_large/381130/nastenna-hrazda-trinfit-cross-pull-up.desktop?1787033663"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Nástěnná hrazda TRINFIT Cross Pull up",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -37938,6 +38126,10 @@
    [
     "2026-12-07",
     1610.0
+   ],
+   [
+    "2026-12-08",
+    1610.0
    ]
   ],
   "dostupnost": "skladem",
@@ -37949,7 +38141,7 @@
    "https://data.fitham.cz/photo/product_large/320012/nastenny-drzak-na-boxovaci-pytel-virtufit-s-hrazdou.desktop?1786991137"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Nástěnný držák na boxovací pytel VIRTUFIT s hrazdou",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -37998,10 +38190,14 @@
    [
     "2026-12-07",
     227.0
+   ],
+   [
+    "2026-12-08",
+    227.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Neoprenová činka s držadlem HMS",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -38158,10 +38354,14 @@
    [
     "2026-12-07",
     5699.0
+   ],
+   [
+    "2026-12-08",
+    5699.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Obouruční činka pogumovaná HMS rovná GSG",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -38182,10 +38382,14 @@
    [
     "2026-12-07",
     313.0
+   ],
+   [
+    "2026-12-08",
+    313.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Ochrana vzpěračské tyče WNK03 HMS",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -38206,10 +38410,14 @@
    [
     "2026-12-07",
     275.0
+   ],
+   [
+    "2026-12-08",
+    275.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Ochrana vzpěračské tyče WNK04 HMS",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -38442,7 +38650,7 @@
     12280.0
    ]
   ],
-  "dostupnost": "skladem",
+  "dostupnost": "BackOrder",
   "naposledy": "2026-12-08",
   "nazev": "Olympijská osa Bastard Bar STRENGTHSYSTEM 2200 mm poniklovaná",
   "obchod": "fitham",
@@ -38516,7 +38724,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/393051/photo.desktop?1787036316",
   "puvodni_cena": null,
-  "vypis": "https://www.fitham.cz/olympijske-kotouce-a-hridele/"
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/olympijska-osa-hms-gop-1500-mm-50-mm_z6249/": {
   "ceny": [
@@ -39212,7 +39420,7 @@
    ],
    [
     "2026-12-08",
-    7277.0
+    6977.0
    ]
   ],
   "dostupnost": "skladem",
@@ -39918,7 +40126,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/279931/photo.desktop?1786983615",
   "puvodni_cena": null,
-  "vypis": "https://www.fitham.cz/olympijske-kotouce-a-hridele/"
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/olympijske-kotouce-trinfit-bumper-plate-training-barevne_z40420/": {
   "ceny": [
@@ -40048,7 +40256,7 @@
    ],
    [
     "2026-12-08",
-    2867.0
+    2697.0
    ]
   ],
   "dostupnost": "",
@@ -40058,7 +40266,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/280711/photo.desktop?1786983750",
   "puvodni_cena": null,
-  "vypis": "https://www.fitham.cz/olympijske-kotouce-a-hridele/"
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/olympijske-kotouce-trinfit-tri-grip-litina_z2070/": {
   "ceny": [
@@ -40241,10 +40449,14 @@
    [
     "2026-12-07",
     990.0
+   ],
+   [
+    "2026-12-08",
+    990.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Olympijský kotouč VIRTUFIT Bumper frakční",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -40508,10 +40720,14 @@
    [
     "2026-12-07",
     170.0
+   ],
+   [
+    "2026-12-08",
+    170.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Podpěry na kliky SPOKEY BRACER",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -40532,10 +40748,14 @@
    [
     "2026-12-07",
     980.0
+   ],
+   [
+    "2026-12-08",
+    980.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Pogumovaný olympijský kotouč STRENGTHSYSTEM",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -40625,7 +40845,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/362352/photo.desktop?1787030065",
   "puvodni_cena": 141990.0,
-  "vypis": "https://www.fitham.cz/klece-crossfit/"
+  "vypis": "https://www.fitham.cz/multipress/"
  },
  "https://www.fitham.cz/posilovaci-klec-bh-fitness-ld400bb-multipress_z29568/": {
   "ceny": [
@@ -40653,7 +40873,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/326293/photo.desktop?1786992138",
   "puvodni_cena": 141990.0,
-  "vypis": "https://www.fitham.cz/klece-crossfit/"
+  "vypis": "https://www.fitham.cz/multipress/"
  },
  "https://www.fitham.cz/posilovaci-klec-bh-fitness-pl400-full-rack_z20223/": {
   "ceny": [
@@ -43095,6 +43315,10 @@
    [
     "2026-12-05",
     2670.0
+   ],
+   [
+    "2026-12-08",
+    2670.0
    ]
   ],
   "dostupnost": "skladem",
@@ -43109,7 +43333,7 @@
    "https://data.fitham.cz/photo/product_large/378295/posilovaci-lavice-trinfit-vario-lx3.desktop?1787033336"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-05",
+  "naposledy": "2026-12-08",
   "nazev": "Posilovací lavice TRINFIT Vario LX3",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -43803,10 +44027,14 @@
    [
     "2026-12-07",
     71690.0
+   ],
+   [
+    "2026-12-08",
+    71690.0
    ]
   ],
   "dostupnost": "BackOrder",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Posilovací stroj BH FITNESS L350 Multipress",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -43827,10 +44055,14 @@
    [
     "2026-12-07",
     71690.0
+   ],
+   [
+    "2026-12-08",
+    71690.0
    ]
   ],
   "dostupnost": "BackOrder",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Posilovací stroj BH FITNESS L350BB Multipress",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -43851,10 +44083,14 @@
    [
     "2026-12-07",
     82290.0
+   ],
+   [
+    "2026-12-08",
+    82290.0
    ]
   ],
   "dostupnost": "BackOrder",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Posilovací stroj BH FITNESS L350J Kalibrovaný multipress",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -43875,10 +44111,14 @@
    [
     "2026-12-07",
     82290.0
+   ],
+   [
+    "2026-12-08",
+    82290.0
    ]
   ],
   "dostupnost": "BackOrder",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Posilovací stroj BH FITNESS L350JBB Kalibrovaný multipress",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -44077,6 +44317,10 @@
    [
     "2026-12-07",
     7450.0
+   ],
+   [
+    "2026-12-08",
+    7450.0
    ]
   ],
   "dostupnost": "skladem",
@@ -44091,7 +44335,7 @@
    "https://data.fitham.cz/photo/product_large/382025/posilovaci-stroj-na-bricho-tunturi-power-tower-pt20.desktop?1787033764"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Posilovací stroj na břicho TUNTURI Power Tower PT20",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -44519,10 +44763,14 @@
    [
     "2026-12-07",
     26950.0
+   ],
+   [
+    "2026-12-08",
+    26950.0
    ]
   ],
   "dostupnost": "BackOrder",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Posilovací stroj na činky TRINFIT Power Smith CX30 + Bench LX5",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -44543,10 +44791,14 @@
    [
     "2026-12-07",
     20390.0
+   ],
+   [
+    "2026-12-08",
+    20390.0
    ]
   ],
   "dostupnost": "BackOrder",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Posilovací stroj na činky TRINFIT Power Smith CX30",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -44835,6 +45087,10 @@
    [
     "2026-12-07",
     59950.0
+   ],
+   [
+    "2026-12-08",
+    59950.0
    ]
   ],
   "dostupnost": "skladem",
@@ -44849,7 +45105,7 @@
    "https://data.fitham.cz/photo/product_large/288752/posilovaci-stroj-tunturi-platinum-multi-press-selectorized-v-series.desktop?1786985110"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Posilovací stroj TUNTURI Platinum Multi Press Selectorized V-series",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -47597,6 +47853,22 @@
   "puvodni_cena": 10890.0,
   "vypis": "https://www.fitham.cz/olympijske-kotouce-a-hridele/"
  },
+ "https://www.fitham.cz/progresivni-pridavne-kotouce-hms-tsn_z37522/": {
+  "ceny": [
+   [
+    "2026-12-08",
+    826.0
+   ]
+  ],
+  "dostupnost": "",
+  "naposledy": "2026-12-08",
+  "nazev": "Progresivní přídavné kotouče HMS TSN",
+  "obchod": "fitham",
+  "obchod_nazev": "FITHAM",
+  "obrazek": "https://data.fitham.cz/photo/product_detail/296540/photo.desktop?1786986098",
+  "puvodni_cena": null,
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
+ },
  "https://www.fitham.cz/protismerna-kladka-primal-commercial-2x100-kg_z26115/": {
   "ceny": [
    [
@@ -47694,10 +47966,14 @@
    [
     "2026-12-07",
     3426.0
+   ],
+   [
+    "2026-12-08",
+    3426.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Regulovatelná bradla MARBO MS-D101",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -48584,7 +48860,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/272740/photo.desktop?1786969585",
   "puvodni_cena": 6990.0,
-  "vypis": "https://www.fitham.cz/nastavitelne-cinky/"
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/set-nastavitelnych-cinek-vifito-vario-2-x-5-40-kg_z41827/": {
   "ceny": [
@@ -49079,10 +49355,14 @@
    [
     "2026-12-07",
     1519.0
+   ],
+   [
+    "2026-12-08",
+    1519.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Stálky na cvičení - bradla HMS PW20",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -49556,7 +49836,7 @@
   "nazev": "Stojan na činku TUNTURI RC20 FULL Cross Fit Rack",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_detail/400588/photo.desktop?1788421487",
+  "obrazek": "https://data.fitham.cz/photo/product_detail/406921/photo.desktop?1796714540",
   "puvodni_cena": 64990.0,
   "vypis": "https://www.fitham.cz/klece-crossfit/"
  },
@@ -50321,7 +50601,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/315780/photo.desktop?1786990688",
   "puvodni_cena": 7490.0,
-  "vypis": "https://www.fitham.cz/nastavitelne-cinky/"
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/trinfit-octablock-2-20-kg-zelene_z31891/": {
   "ceny": [
@@ -50360,7 +50640,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/315747/photo.desktop?1786990685",
   "puvodni_cena": 8290.0,
-  "vypis": "https://www.fitham.cz/nastavitelne-cinky/"
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/trinfit-octablock-2-32-kg-cerna_z35604/": {
   "ceny": [
@@ -50438,7 +50718,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/308195/photo.desktop?1786989425",
   "puvodni_cena": 9490.0,
-  "vypis": "https://www.fitham.cz/nastavitelne-cinky/"
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/trinfit-octablock-2-5-40-kg-cerne_z31892/": {
   "ceny": [
@@ -50498,7 +50778,7 @@
     8470.0
    ]
   ],
-  "dostupnost": "",
+  "dostupnost": "skladem",
   "fotky": [
    "https://data.fitham.cz/photo/product_large/315671/trinfit-octablock-2-5-40-kg-zelene.desktop?1786990678",
    "https://data.fitham.cz/photo/product_large/315672/trinfit-octablock-2-5-40-kg-zelene.desktop?1786990678",
@@ -50514,9 +50794,9 @@
   "nazev": "TRINFIT OctaBlock 2,5-40 kg zelené",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_catalog/315671/photo.desktop?1786990678",
+  "obrazek": "https://data.fitham.cz/photo/product_detail/315671/photo.desktop?1786990678",
   "puvodni_cena": 11490.0,
-  "vypis": "https://www.fitham.cz/nastavitelne-cinky/"
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
  "https://www.fitham.cz/trinfit-olympic-adapter-redukce-na-50-mm_z13157/": {
   "ceny": [
@@ -51171,6 +51451,10 @@
    [
     "2026-12-07",
     310.0
+   ],
+   [
+    "2026-12-08",
+    310.0
    ]
   ],
   "dostupnost": "skladem",
@@ -51179,7 +51463,7 @@
    "https://data.fitham.cz/photo/product_large/377656/uzaver-na-cinku-celistovy-tunturi-lock-jaw-2-ks.desktop?1787032497"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Uzávěr na činku čelisťový TUNTURI Lock Jaw - 2 ks",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -51200,10 +51484,14 @@
    [
     "2026-12-07",
     169.0
+   ],
+   [
+    "2026-12-08",
+    169.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Uzávěr na činku FITHAM CS klička 25mm",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -51224,10 +51512,14 @@
    [
     "2026-12-07",
     169.0
+   ],
+   [
+    "2026-12-08",
+    169.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Uzávěr na činku FITHAM CS klička 30mm",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -51248,10 +51540,14 @@
    [
     "2026-12-07",
     375.0
+   ],
+   [
+    "2026-12-08",
+    375.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Uzávěr na činku Olympijský ALU TRINFIT - pár",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -51828,10 +52124,14 @@
    [
     "2026-12-07",
     6610.0
+   ],
+   [
+    "2026-12-08",
+    6610.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Závěsná bradla BenchK DB4",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -51916,6 +52216,10 @@
    [
     "2026-12-07",
     670.0
+   ],
+   [
+    "2026-12-08",
+    670.0
    ]
   ],
   "dostupnost": "skladem",
@@ -51930,7 +52234,7 @@
    "https://data.fitham.cz/photo/product_large/319933/zavesna-hrazda-na-ribstol-vifito-skladaci.desktop?1786991129"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-07",
+  "naposledy": "2026-12-08",
   "nazev": "Závěsná hrazda na ribstol VIFITO skládací",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -54408,6 +54712,22 @@
   "obchod_nazev": "FitSport",
   "obrazek": "https://www.fitsport.cz/User_Files/photos/thumbs/tm220-180_62ea90772c1echms.l8021.z.profilu.jpg",
   "puvodni_cena": 3629.0,
+  "vypis": "https://www.fitsport.cz/posilovaci-lavice"
+ },
+ "https://www.fitsport.cz/hms-ls-3859": {
+  "ceny": [
+   [
+    "2026-12-08",
+    8999.0
+   ]
+  ],
+  "dostupnost": "",
+  "naposledy": "2026-12-08",
+  "nazev": "Posilovací lavice HMS LS 3859",
+  "obchod": "fitsport",
+  "obchod_nazev": "FitSport",
+  "obrazek": "https://www.fitsport.cz/User_Files/photos/thumbs/tm220-180_67a9d46abfc0ehms.ls.3859.uvodni.jpg",
+  "puvodni_cena": null,
   "vypis": "https://www.fitsport.cz/posilovaci-lavice"
  },
  "https://www.fitsport.cz/hms-ls1203-s-expandery": {
@@ -79991,7 +80311,7 @@
     2769.0
    ]
   ],
-  "dostupnost": "skladem\n                        4 ks",
+  "dostupnost": "skladem\n                        2 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/49/77633/1618468271-322770-big.jpg",
    "https://img.gorillasports.cz/p/49/77633/1618468271-907781-big.jpg",
@@ -80488,7 +80808,7 @@
     230.0
    ]
   ],
-  "dostupnost": "skladem\n                        7 ks",
+  "dostupnost": "skladem\n                        5 ks",
   "naposledy": "2026-12-08",
   "nazev": "MOVIT Balanční polštář na sezení, 33 cm, modrý",
   "obchod": "gorillasports",
@@ -82366,7 +82686,7 @@
     8243.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "fotky": [
    "https://cdn.insportline.eu/product/640x640/ceo200_big.jpg.webp",
    "https://cdn.insportline.eu/product/640x640/ceo200space_big.jpg.webp",
@@ -82401,7 +82721,7 @@
     7595.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Posilovač tricepsů - Hydraulicline CAC700 - černá",
   "obchod": "insportline",
@@ -82429,7 +82749,7 @@
     990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Vodní činka inSPORTline Quabell 8 kg",
   "obchod": "insportline",
@@ -82457,7 +82777,7 @@
     1190.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Posilovací vak s úchopy inSPORTline Fitbag Camu 5 kg",
   "obchod": "insportline",
@@ -82485,7 +82805,7 @@
     1649.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Posilovací vak s úchopy inSPORTline Fitbag Camu 25 kg",
   "obchod": "insportline",
@@ -82513,7 +82833,7 @@
     2970.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Náramkové hodinky inSPORTline Brayley",
   "obchod": "insportline",
@@ -82541,7 +82861,7 @@
     333.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Ocelový přívěsek W-TEC Exorcis",
   "obchod": "insportline",
@@ -82569,7 +82889,7 @@
     290.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Ocelový přívěsek W-TEC Necroman",
   "obchod": "insportline",
@@ -82597,7 +82917,7 @@
     1490.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Pojízdný stojan na 50 mm kotouče inSPORTline Welo",
   "obchod": "insportline",
@@ -82625,7 +82945,7 @@
     1290.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Posilovací lano WaveRope Battle 35 mm - 12 m - černo-žlutá",
   "obchod": "insportline",
@@ -82645,7 +82965,7 @@
     199.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p572422/Bandáž-zápěstí-WTB04-05.jpg",
    "https://cdn.insportline.eu/product/320x320/TH575_bandaz_zapesti.jpg.webp"
@@ -82678,7 +82998,7 @@
     779.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Dámský podprsenkový top inSPORTline Azareta - černá",
   "obchod": "insportline",
@@ -82706,7 +83026,7 @@
     989.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Dámské legíny inSPORTline Highwaist - černá",
   "obchod": "insportline",
@@ -82758,7 +83078,7 @@
     979.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Dámská mikina inSPORTline Overhoodie - černá",
   "obchod": "insportline",
@@ -82786,7 +83106,7 @@
     779.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Pánské teplákové kraťasy inSPORTline Easystrap - khaki",
   "obchod": "insportline",
@@ -82830,7 +83150,7 @@
     690.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Cyklistický dres inSPORTline Pro Team - černo-červeno-bílá",
   "obchod": "insportline",
@@ -82858,7 +83178,7 @@
     684.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Nastavitelná masážní pomůcka inSPORTline Anavi, 6 násadek",
   "obchod": "insportline",
@@ -82886,7 +83206,7 @@
     2490.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Balanční podložka inSPORTline AeroPeanut",
   "obchod": "insportline",
@@ -82914,7 +83234,7 @@
     1090.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Voděodolný tankvak W-TEC Meadowz",
   "obchod": "insportline",
@@ -82930,7 +83250,7 @@
     2890.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Stojan pro příslušenství inSPORTline AR01 • 4+4 háky, 16 pozic",
   "obchod": "insportline",
@@ -82958,7 +83278,7 @@
     2990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Dámské moto boty W-TEC Coregia - černá",
   "obchod": "insportline",
@@ -82986,7 +83306,7 @@
     470.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Triko BLACK HEART Air Fighter - černá",
   "obchod": "insportline",
@@ -83014,7 +83334,7 @@
     52990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Eliptical inSPORTline Velocer ET",
   "obchod": "insportline",
@@ -83042,7 +83362,7 @@
     58990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "4D masážní křeslo inSPORTline Salvenza - béžová",
   "obchod": "insportline",
@@ -83070,7 +83390,7 @@
     58990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "4D masážní křeslo inSPORTline Salvenza - černá",
   "obchod": "insportline",
@@ -83098,7 +83418,7 @@
     58990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "4D masážní křeslo inSPORTline Salvenza - kávová",
   "obchod": "insportline",
@@ -83126,7 +83446,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - cihlová, vzor oblouk",
   "obchod": "insportline",
@@ -83154,7 +83474,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - šedá, vzor linie",
   "obchod": "insportline",
@@ -83182,7 +83502,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - šedá, vzor oblouk",
   "obchod": "insportline",
@@ -83210,7 +83530,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - zelená, vzor linie",
   "obchod": "insportline",
@@ -83238,7 +83558,7 @@
     469.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Silikonové činky na pilates inSPORTline Silada 2x1 kg",
   "obchod": "insportline",
@@ -83266,7 +83586,7 @@
     719.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Silikonové činky na pilates inSPORTline Silada 2x2 kg",
   "obchod": "insportline",
@@ -83294,7 +83614,7 @@
     1590.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Ergonomická činka na pilates inSPORTline Silathes 91 cm / 6,75 kg",
   "obchod": "insportline",
@@ -83322,7 +83642,7 @@
     549.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Silikonový posilovací kruh na pilates inSPORTline Sirqle 15 cm / 2,25 kg",
   "obchod": "insportline",
@@ -83350,7 +83670,7 @@
     990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Silikonový posilovací kruh na pilates inSPORTline Sirqle 31 cm / 4,5 kg",
   "obchod": "insportline",
@@ -83378,7 +83698,7 @@
     1090.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Silikonový kettlebell na pilates inSPORTline Siltbel 4,5 kg",
   "obchod": "insportline",
@@ -83446,7 +83766,7 @@
     10990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Věž k pilates reformeru inSPORTline Comfolder EVO",
   "obchod": "insportline",
@@ -83474,7 +83794,7 @@
     2390.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Comfolder EVO - antracit",
   "obchod": "insportline",
@@ -83502,7 +83822,7 @@
     2390.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Comfolder EVO - béžová",
   "obchod": "insportline",
@@ -83530,7 +83850,7 @@
     3590.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Masážní pistole s infračerveným světlem inSPORTline Tyronix • 2600 mAh • 1200-3200 rpm • až 16 mm amplituda",
   "obchod": "insportline",
@@ -83558,7 +83878,7 @@
     3190.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Přenosný monitor inSPORTline Nalobis",
   "obchod": "insportline",
@@ -83586,7 +83906,7 @@
     1490.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Multifunkční stativ inSPORTline Vekotris",
   "obchod": "insportline",
@@ -83614,7 +83934,7 @@
     189.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Ponožky na pilates inSPORTline Charapea - bílá",
   "obchod": "insportline",
@@ -83642,7 +83962,7 @@
     189.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Ponožky na pilates inSPORTline Charapea - černá",
   "obchod": "insportline",
@@ -83670,7 +83990,7 @@
     12990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Věž k pilates reformeru inSPORTline Oquiler",
   "obchod": "insportline",
@@ -83698,7 +84018,7 @@
     36490.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Pilates reformer inSPORTline Oquiler - růžová",
   "obchod": "insportline",
@@ -83726,7 +84046,7 @@
     36490.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Pilates reformer inSPORTline Oquiler - zeleno-modrá",
   "obchod": "insportline",
@@ -83754,7 +84074,7 @@
     2990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Oquiler - růžová",
   "obchod": "insportline",
@@ -83782,7 +84102,7 @@
     2990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Oquiler - zeleno-modrá",
   "obchod": "insportline",
@@ -83810,7 +84130,7 @@
     29990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Pilates reformer inSPORTline Vigeler",
   "obchod": "insportline",
@@ -83838,7 +84158,7 @@
     299.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Doplněk stravy inSPORTline TripleAmino, 90 kapslí • L-Arginin, L-Ornitin, L-Lysin",
   "obchod": "insportline",
@@ -83866,7 +84186,7 @@
     289.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Doplněk stravy inSPORTline Citrulin Malát, 300g • 5g/porce",
   "obchod": "insportline",
@@ -83894,7 +84214,7 @@
     229.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Doplněk stravy inSPORTline Black Seed, 90 kapslí • 500mg extraktu/kapsle",
   "obchod": "insportline",
@@ -83922,7 +84242,7 @@
     249.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Doplněk stravy inSPORTline FocusNow, 90 kapslí • 130mg extraktu ženšenu/kapsle",
   "obchod": "insportline",
@@ -83950,7 +84270,7 @@
     279.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Doplněk stravy inSPORTline Milk Thistle, 90 kapslí • 500mg extraktu/kapsle",
   "obchod": "insportline",
@@ -83978,7 +84298,7 @@
     5489.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Žebřiny inSPORTline Dualmar 195x65 cm s hrazdou",
   "obchod": "insportline",
@@ -84006,7 +84326,7 @@
     5789.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Žebřiny inSPORTline Dualmar 220x65 cm s hrazdou",
   "obchod": "insportline",
@@ -84034,7 +84354,7 @@
     6189.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Žebřiny inSPORTline Dualmar 220x80 cm s hrazdou",
   "obchod": "insportline",
@@ -84062,7 +84382,7 @@
     6999.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Žebřiny inSPORTline Dualmar 250x90 cm s hrazdou",
   "obchod": "insportline",
@@ -84090,7 +84410,7 @@
     6999.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Žebřiny inSPORTline Shapemar 220x90 cm s hrazdou",
   "obchod": "insportline",
@@ -84118,7 +84438,7 @@
     7489.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Žebřiny inSPORTline Shapemar 240x90 cm s hrazdou",
   "obchod": "insportline",
@@ -84146,7 +84466,7 @@
     7989.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Žebřiny inSPORTline Shapemar 250x90 cm s hrazdou",
   "obchod": "insportline",
@@ -84174,7 +84494,7 @@
     31990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Pilates reformer inSPORTline Comfolder EVO s monitorem a stativem - antracit",
   "obchod": "insportline",
@@ -84202,7 +84522,7 @@
     31990.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Pilates reformer inSPORTline Comfolder EVO s monitorem a stativem - béžová",
   "obchod": "insportline",
@@ -84230,7 +84550,7 @@
     13790.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Pilates reformer inSPORTline Auraler s monitorem a stativem",
   "obchod": "insportline",
@@ -84258,7 +84578,7 @@
     28490.0
    ]
   ],
-  "dostupnost": "skladem – 9.12.  u Vás",
+  "dostupnost": "skladem – 10.12.  u Vás",
   "naposledy": "2026-12-08",
   "nazev": "Pilates reformer inSPORTline Driftaler s monitorem a stativem",
   "obchod": "insportline",
@@ -84921,7 +85241,7 @@
    ],
    [
     "2026-12-08",
-    23399.0
+    21579.0
    ]
   ],
   "dostupnost": "",
@@ -89991,7 +90311,7 @@
    ],
    [
     "2026-12-08",
-    1277.0
+    1197.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -90047,7 +90367,7 @@
    ],
    [
     "2026-12-08",
-    637.0
+    597.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -90103,7 +90423,7 @@
    ],
    [
     "2026-12-08",
-    1037.0
+    897.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -90131,7 +90451,7 @@
    ],
    [
     "2026-12-08",
-    1377.0
+    1277.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -90187,7 +90507,7 @@
    ],
    [
     "2026-12-08",
-    1687.0
+    1487.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -92626,7 +92946,7 @@
     1590.0
    ]
   ],
-  "dostupnost": "Skladem",
+  "dostupnost": "Aktuálně nedostupné",
   "naposledy": "2026-12-08",
   "nazev": "POWER ROLLER TUNTURI s nastavitelnou opěrkou hlavy",
   "obchod": "trinfit",
@@ -96434,7 +96754,7 @@
     4090.0
    ]
   ],
-  "dostupnost": "V ČR vyprodáno, dostupné od 05.02.2027",
+  "dostupnost": "Skladem",
   "naposledy": "2026-12-08",
   "nazev": "TRINFIT Vario LX3",
   "obchod": "trinfit",
