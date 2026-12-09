@@ -7922,7 +7922,7 @@
   "obchod_nazev": "360globalfitness",
   "obrazek": "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/b/1/b1833bcdd3a072582daf4913956b2d71-32532-1101284065.jpg",
   "puvodni_cena": 3490.0,
-  "vypis": "https://www.360globalfitness.cz/vyprodej"
+  "vypis": "https://www.360globalfitness.cz/akce"
  },
  "https://www.360globalfitness.cz/p/arsenal-kotouc-chrom-guma-0-5-kg-otvor-25mm": {
   "ceny": [
@@ -8009,10 +8009,14 @@
    [
     "2026-12-08",
     990.0
+   ],
+   [
+    "2026-12-09",
+    990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "ARSENAL široký úchop horní 122 cm, kloub",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8073,10 +8077,14 @@
    [
     "2026-12-08",
     429.0
+   ],
+   [
+    "2026-12-09",
+    429.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Běžecké reflexní rukavice REEBOK",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8101,10 +8109,14 @@
    [
     "2026-12-08",
     340.0
+   ],
+   [
+    "2026-12-09",
+    340.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Běžecké rukavice Reebok All-Weather",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8129,10 +8141,14 @@
    [
     "2026-12-08",
     390.0
+   ],
+   [
+    "2026-12-09",
+    390.0
    ]
   ],
   "dostupnost": "3 ks a méně",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Běžecké thermo rukavice REEBOK",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8157,10 +8173,14 @@
    [
     "2026-12-08",
     59990.0
+   ],
+   [
+    "2026-12-09",
+    59990.0
    ]
   ],
-  "dostupnost": "3 ks a méně",
-  "naposledy": "2026-12-08",
+  "dostupnost": "Skladem",
+  "naposledy": "2026-12-09",
   "nazev": "Běžecký pás IRONLIFE T300-LED robustní konstrukce",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8185,10 +8205,14 @@
    [
     "2026-12-08",
     68990.0
+   ],
+   [
+    "2026-12-09",
+    68990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Běžecký pás IRONLIFE T300-TFT dotykový displej 18,5\"",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8213,10 +8237,14 @@
    [
     "2026-12-08",
     1990.0
+   ],
+   [
+    "2026-12-09",
+    1990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Bicepsová osa zalomená IRONLIFE OB47 EZ Curl Bar 1200/50 mm, Hard Chrome",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8273,10 +8301,14 @@
    [
     "2026-12-08",
     1490.0
+   ],
+   [
+    "2026-12-09",
+    1490.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Bumper kotouč IRONLIFE; Hi-Temp, 20 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8369,6 +8401,10 @@
    [
     "2026-12-08",
     210.0
+   ],
+   [
+    "2026-12-09",
+    210.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -8376,7 +8412,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/3/c/3c5401f7e6e7049f94b0592a049370af-31928-1211473467.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Činky s páskem REEBOK Soft Grip Hantel, 2 x 0,5 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8401,10 +8437,14 @@
    [
     "2026-12-08",
     19990.0
+   ],
+   [
+    "2026-12-09",
+    19990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Air Bike cyklotrenažér IRONLIFE Exercise Bike",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8429,10 +8469,14 @@
    [
     "2026-12-08",
     24990.0
+   ],
+   [
+    "2026-12-09",
+    24990.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Cyklotrenažér vzduchový AIRO",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8493,10 +8537,14 @@
    [
     "2026-12-08",
     6490.0
+   ],
+   [
+    "2026-12-09",
+    6490.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Dámská osa LIFEMAXX StarFit Training Lady’s Bar 2010/50 mm",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8521,6 +8569,10 @@
    [
     "2026-12-08",
     3250.0
+   ],
+   [
+    "2026-12-09",
+    3250.0
    ]
   ],
   "dostupnost": "3 ks a méně",
@@ -8528,7 +8580,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/2/5/254b43c19eb110947f845dc8516ae869-32943-1201224488.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Dip stanice Impulse O-Zone",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8553,10 +8605,14 @@
    [
     "2026-12-08",
     1740.0
+   ],
+   [
+    "2026-12-09",
+    1740.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Double Grip Medicinball REEBOK 8 kg - s úchopy",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8581,10 +8637,14 @@
    [
     "2026-12-08",
     1740.0
+   ],
+   [
+    "2026-12-09",
+    1740.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Double Grip Medicinball REEBOK 9 kg - s úchopy",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8609,6 +8669,10 @@
    [
     "2026-12-08",
     1650.0
+   ],
+   [
+    "2026-12-09",
+    1650.0
    ]
   ],
   "dostupnost": "3 ks a méně",
@@ -8616,7 +8680,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/a/8/a8ab7932544477adc7e70fc1714bfa13-12312-1707446531.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Double Grip Medicinball REEBOK 7 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8641,6 +8705,10 @@
    [
     "2026-12-08",
     1950.0
+   ],
+   [
+    "2026-12-09",
+    1950.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -8648,7 +8716,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/1/0/10ae70d715989b168c6b16fd2d819203-12334-1707122350.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Double Grip Medicinball REEBOK 9 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8673,6 +8741,10 @@
    [
     "2026-12-08",
     14990.0
+   ],
+   [
+    "2026-12-09",
+    14990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -8680,7 +8752,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/0/e/0e6834ea44319dd2bf9e99bf96d5025b-32036-0912315840.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Eliptický trenažér IRONLIFE IR-170EF",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8705,10 +8777,14 @@
    [
     "2026-12-08",
     105990.0
+   ],
+   [
+    "2026-12-09",
+    105990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací stroj FORCE USA G15 All-In-One Trainer",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8733,10 +8809,14 @@
    [
     "2026-12-08",
     44990.0
+   ],
+   [
+    "2026-12-09",
+    44990.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací stroj IRONLIFE; Functional trainer, 2 x 50 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8761,6 +8841,10 @@
    [
     "2026-12-08",
     1690.0
+   ],
+   [
+    "2026-12-09",
+    1690.0
    ]
   ],
   "dostupnost": "3 ks a méně",
@@ -8768,7 +8852,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/0/d/0dcc20335c7b7c55f74d536fb88673fa-42786-1006211144.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Hexa činka ARSENAL, pogumovaná s chromovaným madlem 22,5 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8793,6 +8877,10 @@
    [
     "2026-12-08",
     1890.0
+   ],
+   [
+    "2026-12-09",
+    1890.0
    ]
   ],
   "dostupnost": "3 ks a méně",
@@ -8800,7 +8888,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/3/f/3f7dc0f1bc341492ac8ad90a6ff006a9-42790-1006296180.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Hexa činka ARSENAL, pogumovaná s chromovaným madlem 27,5 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8825,6 +8913,10 @@
    [
     "2026-12-08",
     2690.0
+   ],
+   [
+    "2026-12-09",
+    2690.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -8832,7 +8924,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/5/a/5a01e52266f5e82ea45fbc7edbd3ce57-42794-1006579264.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Hexa činka ARSENAL, pogumovaná s chromovaným madlem 32,5 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8857,10 +8949,14 @@
    [
     "2026-12-08",
     2490.0
+   ],
+   [
+    "2026-12-09",
+    2490.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Hexa činka ARSENAL, pogumovaná s chromovaným madlem 47,5 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8885,10 +8981,14 @@
    [
     "2026-12-08",
     690.0
+   ],
+   [
+    "2026-12-09",
+    690.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Hexa činka ARSENAL, pogumovaná s chromovaným madlem 9 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -8951,7 +9051,7 @@
     29912.0
    ]
   ],
-  "dostupnost": "3 ks a méně",
+  "dostupnost": "Není skladem",
   "naposledy": "2026-12-09",
   "nazev": "IMPULSE Rotary Calf - lýtka v sedě (68 kg)",
   "obchod": "globalfitness360",
@@ -8977,6 +9077,10 @@
    [
     "2026-12-08",
     10990.0
+   ],
+   [
+    "2026-12-09",
+    10990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -8984,7 +9088,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/8/4/8417154c0bf9518a06fbab774877ec4d-48240-1407088072.jpeg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací lavice IRONLIFE Adjustable Utility Bench + břicho",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9009,10 +9113,14 @@
    [
     "2026-12-08",
     1290.0
+   ],
+   [
+    "2026-12-09",
+    1290.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "IRONLIFE Osa OL jednoruční 510/50 mm, CHROME",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9037,10 +9145,14 @@
    [
     "2026-12-08",
     5490.0
+   ],
+   [
+    "2026-12-09",
+    5490.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací lavice na břicho IRONLIFE Abdominal Bench IR1004",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9065,10 +9177,14 @@
    [
     "2026-12-08",
     3990.0
+   ],
+   [
+    "2026-12-09",
+    3990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "IRONLIFE Stojan na dřepy",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9129,10 +9245,14 @@
    [
     "2026-12-08",
     8990.0
+   ],
+   [
+    "2026-12-09",
+    8990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Jednoruční činky set se stojanem MX SELECT 4,5 - 23,8 kg (pár)",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9193,10 +9313,14 @@
    [
     "2026-12-08",
     190.0
+   ],
+   [
+    "2026-12-09",
+    190.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Jóga řemínek ADIDAS",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9221,10 +9345,14 @@
    [
     "2026-12-08",
     190.0
+   ],
+   [
+    "2026-12-09",
+    190.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Jóga řemínek ADIDAS, bílý",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9262,7 +9390,7 @@
   "obchod_nazev": "360globalfitness",
   "obrazek": "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/8/3/8315cbe33597a40b8d5ea7ef01b58509-32535-1101228522.jpg",
   "puvodni_cena": 2299.0,
-  "vypis": "https://www.360globalfitness.cz/vyprodej"
+  "vypis": "https://www.360globalfitness.cz/akce"
  },
  "https://www.360globalfitness.cz/p/jordan-bumper-kotouc-pogumovany-25-kg-otvor-50-mm": {
   "ceny": [
@@ -9313,10 +9441,14 @@
    [
     "2026-12-08",
     2890.0
+   ],
+   [
+    "2026-12-09",
+    2890.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "JORDAN medicinball loumet 9 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9341,10 +9473,14 @@
    [
     "2026-12-08",
     950.0
+   ],
+   [
+    "2026-12-09",
+    950.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "JORDAN rukojeti pro T-tyč bez opory",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9497,10 +9633,14 @@
    [
     "2026-12-08",
     490.0
+   ],
+   [
+    "2026-12-09",
+    490.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Kompresní rukávy na ramena REEBOK RRSL-10112",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9525,10 +9665,14 @@
    [
     "2026-12-08",
     2490.0
+   ],
+   [
+    "2026-12-09",
+    2490.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Kotouč pogumovaný LIFEMAXX RUBBER PREMIUM 25 kg, otvor 50 mm",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9553,10 +9697,14 @@
    [
     "2026-12-08",
     89.0
+   ],
+   [
+    "2026-12-09",
+    89.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Láhev na pití REEBOK 75 ml, černá/červená",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9613,10 +9761,14 @@
    [
     "2026-12-08",
     12690.0
+   ],
+   [
+    "2026-12-09",
+    12690.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Lavice na posilování hýžďových svalů GLUTE HAM TUFF STUFF CGH-450",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9641,6 +9793,10 @@
    [
     "2026-12-08",
     2990.0
+   ],
+   [
+    "2026-12-09",
+    2990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -9648,7 +9804,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/9/5/950c6f9de8862526a44e706285e45d07-30061-1206284708.jpeg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Lavice rovná sklopná IRONLIFE IR-BHL329",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9673,6 +9829,10 @@
    [
     "2026-12-08",
     1190.0
+   ],
+   [
+    "2026-12-09",
+    1190.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -9680,7 +9840,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/a/e/aea5f8b445180e2691a2b00e5d82d844-27896-1104066152.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "LIFEMAXX Široký úchop horní 120 cm urethanové madlo",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9750,7 +9910,7 @@
   "obchod_nazev": "360globalfitness",
   "obrazek": "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/6/2/62cad097133d0284b9c5df9b328b2f4a-27081-1201019746.jpg",
   "puvodni_cena": 1210.0,
-  "vypis": "https://www.360globalfitness.cz/vyprodej"
+  "vypis": "https://www.360globalfitness.cz/akce"
  },
  "https://www.360globalfitness.cz/p/litinovy-kotouc-arsenal-retro-ol-2-kg-otvor-51-mm": {
   "ceny": [
@@ -9805,10 +9965,14 @@
    [
     "2026-12-08",
     39490.0
+   ],
+   [
+    "2026-12-09",
+    39490.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Multipress 730 ATX LINE",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9865,10 +10029,14 @@
    [
     "2026-12-08",
     13990.0
+   ],
+   [
+    "2026-12-09",
+    13990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Obouruční bicepsová činka se stojanem MX VARIO SELECT váhy 9,8 - 36,4 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9893,10 +10061,14 @@
    [
     "2026-12-08",
     6190.0
+   ],
+   [
+    "2026-12-09",
+    6190.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Olympijská osa ATX LINE Ram Bar - Power Lifting Bar 2200/50 mm, úchop 28,5 mm",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -9927,7 +10099,7 @@
     5990.0
    ]
   ],
-  "dostupnost": "Skladem",
+  "dostupnost": "3 ks a méně",
   "naposledy": "2026-12-09",
   "nazev": "Olympijská osa ATX LINE Training Bar 2200/50 mm, 20 kg - BLACK OXID",
   "obchod": "globalfitness360",
@@ -10085,10 +10257,14 @@
    [
     "2026-12-08",
     3490.0
+   ],
+   [
+    "2026-12-09",
+    3490.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Olympijská osa IRONLIFE standard 2150/50 mm",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -10113,10 +10289,14 @@
    [
     "2026-12-08",
     232.0
+   ],
+   [
+    "2026-12-09",
+    232.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Olympijský kotouč pogumovaný JORDAN 2,5 kg, otvor 50 mm",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -10373,10 +10553,14 @@
    [
     "2026-12-08",
     3990.0
+   ],
+   [
+    "2026-12-09",
+    3990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Osa IRONLIFE Pro Lifting Bar 2200/50 mm",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -10401,10 +10585,14 @@
    [
     "2026-12-08",
     26500.0
+   ],
+   [
+    "2026-12-09",
+    26500.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Outdoorová posilovací modulární konstrukce Impulse O-Zone OZ7400",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -10429,10 +10617,14 @@
    [
     "2026-12-08",
     61000.0
+   ],
+   [
+    "2026-12-09",
+    61000.0
    ]
   ],
   "dostupnost": "3 ks a méně",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Outdoorová posilovací modulární konstrukce Impulse O-Zone OZ7800",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -10725,6 +10917,10 @@
    [
     "2026-12-08",
     8020.0
+   ],
+   [
+    "2026-12-09",
+    8020.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -10732,7 +10928,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/6/6/662e7ab3a279b29628d596e9c35a8691-32440-1201176881.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Polohovací lavice TUFF STUFF; Flat/Incline Ladder Bench CLB-325",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -10757,10 +10953,14 @@
    [
     "2026-12-08",
     16999.0
+   ],
+   [
+    "2026-12-09",
+    16999.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací klec Power Rack ATX Barbell Club PRX-660, výška 195 cm, mimořádná sleva 19%",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -10785,10 +10985,14 @@
    [
     "2026-12-08",
     13990.0
+   ],
+   [
+    "2026-12-09",
+    13990.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací klec Power Rack PRX-520 ATX LINE, výška 215 cm",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -10813,10 +11017,14 @@
    [
     "2026-12-08",
     17990.0
+   ],
+   [
+    "2026-12-09",
+    17990.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací klec Power Rack PRX-720 ATX LINE, výška 215 cm, J-Hooks + Spotter",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -10873,10 +11081,14 @@
    [
     "2026-12-08",
     8990.0
+   ],
+   [
+    "2026-12-09",
+    8990.0
    ]
   ],
   "dostupnost": "3 ks a méně",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací lavice IRONLIFE Adjustable FID bench",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -10901,10 +11113,14 @@
    [
     "2026-12-08",
     15990.0
+   ],
+   [
+    "2026-12-09",
+    15990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací lavice bench press Competition Bench Press IRONLIFE",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11001,10 +11217,14 @@
    [
     "2026-12-08",
     129000.0
+   ],
+   [
+    "2026-12-09",
+    129000.0
    ]
   ],
   "dostupnost": "3 ks a méně",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací stroj FORCE USA G20 All-In-One Trainer V2",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11029,10 +11249,14 @@
    [
     "2026-12-08",
     89990.0
+   ],
+   [
+    "2026-12-09",
+    89990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací stroj Home Gym TUFF STUFF SXT-550 + SXT-LP",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11057,10 +11281,14 @@
    [
     "2026-12-08",
     51192.0
+   ],
+   [
+    "2026-12-09",
+    51192.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací stroj IMPULSE Adductor/Abductor",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11085,6 +11313,10 @@
    [
     "2026-12-08",
     39990.0
+   ],
+   [
+    "2026-12-09",
+    39990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -11092,7 +11324,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/5/f/5f2f8c420cf4a43174f7bc3a41bfab78-32026-0812289862.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací stroj IRONLIFE MultiGym IR-1600",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11117,10 +11349,14 @@
    [
     "2026-12-08",
     16990.0
+   ],
+   [
+    "2026-12-09",
+    16990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací stroj multipress IRONLIFE Smith Machine",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11145,10 +11381,14 @@
    [
     "2026-12-08",
     18990.0
+   ],
+   [
+    "2026-12-09",
+    18990.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací stroj na dřepy IRONLIFE Belt Squat",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11173,10 +11413,14 @@
    [
     "2026-12-08",
     44472.0
+   ],
+   [
+    "2026-12-09",
+    44472.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací stroj na hýždě REALLEADER Buttocks Bridge",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11233,10 +11477,14 @@
    [
     "2026-12-08",
     24990.0
+   ],
+   [
+    "2026-12-09",
+    24990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací stroj na kotouče RAPTOR Lever Gym BRUTE FORCE + 90 kg závaží",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11267,7 +11515,7 @@
     47390.0
    ]
   ],
-  "dostupnost": "3 ks a méně",
+  "dostupnost": "Není skladem",
   "fotky": [
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/9/e/9e4c04de481df575c3452cef3e060ea7-22560-1101365833.jpg"
   ],
@@ -11297,6 +11545,10 @@
    [
     "2026-12-08",
     24990.0
+   ],
+   [
+    "2026-12-09",
+    24990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -11304,7 +11556,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/8/1/8156f3ed44165aefb888b0ed0e664a0d-40555-1102379460.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací stroj IRONLIFE Multi Gym Single Station (cihličkové závaží 80 kg)",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11329,10 +11581,14 @@
    [
     "2026-12-08",
     14990.0
+   ],
+   [
+    "2026-12-09",
+    14990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Power Rack 710 ATX LINE, výška 195 cm",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11357,10 +11613,14 @@
    [
     "2026-12-08",
     17990.0
+   ],
+   [
+    "2026-12-09",
+    17990.0
    ]
   ],
   "dostupnost": "3 ks a méně",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Power Rack ATX LINE PRX-655SD-200 Short Distance Spacing, výška 215,5 cm",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11385,10 +11645,14 @@
    [
     "2026-12-08",
     17990.0
+   ],
+   [
+    "2026-12-09",
+    17990.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Power Rack ATX LINE PRX-655SD-400 Short Distance Spacing, výška 215,5 cm",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11477,10 +11741,14 @@
    [
     "2026-12-08",
     2090.0
+   ],
+   [
+    "2026-12-09",
+    2090.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Příčnice ATX LINE POWER Rack, pro sérii 700, pevná 80 cm - pár",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11505,10 +11773,14 @@
    [
     "2026-12-08",
     490.0
+   ],
+   [
+    "2026-12-09",
+    490.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Reebok kompresní rukávy na lýtka RRSL-10212",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11565,10 +11837,14 @@
    [
     "2026-12-08",
     390.0
+   ],
+   [
+    "2026-12-09",
+    390.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Reflexní běžecká vesta REEBOK, L/XL",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11593,10 +11869,14 @@
    [
     "2026-12-08",
     690.0
+   ],
+   [
+    "2026-12-09",
+    690.0
    ]
   ],
   "dostupnost": "3 ks a méně",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Reflexní běžecká vesta REEBOK LED, S/M",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11621,10 +11901,14 @@
    [
     "2026-12-08",
     345.0
+   ],
+   [
+    "2026-12-09",
+    345.0
    ]
   ],
   "dostupnost": "3 ks a méně",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Reflexní běžecká vesta REEBOK, S/M",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11649,10 +11933,14 @@
    [
     "2026-12-08",
     790.0
+   ],
+   [
+    "2026-12-09",
+    790.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Rep Set kotoučů REEBOK 2 x 2,5 kg (pár)",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11677,10 +11965,14 @@
    [
     "2026-12-08",
     4190.0
+   ],
+   [
+    "2026-12-09",
+    4190.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Řetěz na olympijskou osu IRONLIFE 2 x 12 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11705,10 +11997,14 @@
    [
     "2026-12-08",
     2690.0
+   ],
+   [
+    "2026-12-09",
+    2690.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Řetěz na olympijskou osu IRONLIFE 2 x 8 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11765,6 +12061,10 @@
    [
     "2026-12-08",
     11990.0
+   ],
+   [
+    "2026-12-09",
+    11990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -11772,7 +12072,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/9/d/9d8f1c819616331b9ecbffee92c348f6-32034-0912459673.jpeg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Rotoped ergometr IRONLIFE FITNESS CYCLE",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11829,10 +12129,14 @@
    [
     "2026-12-08",
     17990.0
+   ],
+   [
+    "2026-12-09",
+    17990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Sada pogumovaných jednoručních činek IRONLIFE 2-20 kg (10 párů, stoupání po 2 kg)",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11857,10 +12161,14 @@
    [
     "2026-12-08",
     29990.0
+   ],
+   [
+    "2026-12-09",
+    29990.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Sada pogumovaných jednoručních činek IRONLIFE 2,5-25 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11885,6 +12193,10 @@
    [
     "2026-12-08",
     21990.0
+   ],
+   [
+    "2026-12-09",
+    21990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -11892,7 +12204,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/1/c/1ccff67f29ad289b6465c56aa509027d-33727-1102385140.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Sada urethanových jednoručních činek IRONLIFE 2-20 kg",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11917,10 +12229,14 @@
    [
     "2026-12-08",
     890.0
+   ],
+   [
+    "2026-12-09",
+    890.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Sandbag JORDAN Pro 5 kg (NEW DESIGN)",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -11977,10 +12293,14 @@
    [
     "2026-12-08",
     145.0
+   ],
+   [
+    "2026-12-09",
+    145.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Stahovací jóga pásek REEBOK",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -12005,6 +12325,10 @@
    [
     "2026-12-08",
     5290.0
+   ],
+   [
+    "2026-12-09",
+    5290.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -12012,7 +12336,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/2/4/243ae2075f1c1db4c29383bfd62bd854-32570-1201578177.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Stojan na OL osy a kotouče TUFF STUFF 50 mm",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -12037,10 +12361,14 @@
    [
     "2026-12-08",
     4544.0
+   ],
+   [
+    "2026-12-09",
+    4544.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Stojan TRENDY na 10 ks míčů",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -12101,6 +12429,10 @@
    [
     "2026-12-08",
     4290.0
+   ],
+   [
+    "2026-12-09",
+    4290.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -12108,7 +12440,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/1/4/14e0dd4fa389cbe15dac94d9a2fa2fa1-32464-1501449582.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "TUFF STUFF Flat Bench - lavice rovná",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -12133,6 +12465,10 @@
    [
     "2026-12-08",
     36890.0
+   ],
+   [
+    "2026-12-09",
+    36890.0
    ]
   ],
   "dostupnost": "3 ks a méně",
@@ -12140,7 +12476,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/b/8/b8c8087f67df401ba137472fbd0031b7-32462-1401144496.jpeg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "TUFF STUFF Horizontal Plate Load Leg Press/Hack Squat",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -12201,10 +12537,14 @@
    [
     "2026-12-08",
     5990.0
+   ],
+   [
+    "2026-12-09",
+    5990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Lavice na břicho TUFF STUFF Mini Ab Bench CMA-320",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -12229,6 +12569,10 @@
    [
     "2026-12-08",
     44990.0
+   ],
+   [
+    "2026-12-09",
+    44990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -12236,7 +12580,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/1/e/1e055688be8923c8a28f3d5d333e3929-22622-1101313806.jpeg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací stroj TUFF STUFF; Multipress",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -12261,10 +12605,14 @@
    [
     "2026-12-08",
     11990.0
+   ],
+   [
+    "2026-12-09",
+    11990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "TUFF STUFF polohovací lavice na zádové svaly CHE-340",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -12289,10 +12637,14 @@
    [
     "2026-12-08",
     50990.0
+   ],
+   [
+    "2026-12-09",
+    50990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "TUFF STUFF rohový posilovací stroj",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -12353,10 +12705,14 @@
    [
     "2026-12-08",
     2290.0
+   ],
+   [
+    "2026-12-09",
+    2290.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Urethanový kotouč IRONLIFE Bumper Competition 10 kg, zelený",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -12413,10 +12769,14 @@
    [
     "2026-12-08",
     5490.0
+   ],
+   [
+    "2026-12-09",
+    5490.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Urethanový kotouč IRONLIFE Bumper Competition 25 kg, červený",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -12441,10 +12801,14 @@
    [
     "2026-12-08",
     1390.0
+   ],
+   [
+    "2026-12-09",
+    1390.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Urethanový kotouč IRONLIFE Bumper Competition 5 kg, černý",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -12505,10 +12869,14 @@
    [
     "2026-12-08",
     23990.0
+   ],
+   [
+    "2026-12-09",
+    23990.0
    ]
   ],
   "dostupnost": "Není skladem",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Veslovací trenažér FIRST DEGREE Apollo Plus Black",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -12533,6 +12901,10 @@
    [
     "2026-12-08",
     16990.0
+   ],
+   [
+    "2026-12-09",
+    16990.0
    ]
   ],
   "dostupnost": "3 ks a méně",
@@ -12540,7 +12912,7 @@
    "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/3/0/303ad097024147aae0f0fc7fdaf69702-26033-0911559871.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Veslovací trenažér FIRST DEGREE Pacific Plus",
   "obchod": "globalfitness360",
   "obchod_nazev": "360globalfitness",
@@ -25818,7 +26190,7 @@
    ],
    [
     "2026-12-09",
-    310.0
+    261.0
    ]
   ],
   "dostupnost": "",
@@ -26368,10 +26740,21 @@
    ],
    [
     "2026-12-09",
-    2299.0
+    1793.0
    ]
   ],
   "dostupnost": "",
+  "fotky": [
+   "https://www.domaci-fitness.cz/User_Files/photos/6583ef2ded9f3zatezova.vesta.dbx.bushido.dbxw6b.3.120.kg.jpg",
+   "https://www.domaci-fitness.cz/User_Files/photos/6583ef2e02132zatezova.vesta.dbx.bushido.dbxw6b.3.120.kg.rovne.jpg",
+   "https://www.domaci-fitness.cz/User_Files/photos/6583ef2e03c46zatezova.vesta.dbx.bushido.dbxw6b.3.120.kg.z.boku.jpg",
+   "https://www.domaci-fitness.cz/User_Files/photos/6583ef2e035efzatezova.vesta.dbx.bushido.dbxw6b.3.120.kg.rozepnuta.jpg",
+   "https://www.domaci-fitness.cz/User_Files/photos/6583ef2e01bcezatezova.vesta.dbx.bushido.dbxw6b.3.120.kg.detail.jpg",
+   "https://www.domaci-fitness.cz/User_Files/photos/6583ef2e005fazatezova.vesta.dbx.bushido.dbxw6b.3.120.kg.detail.vystelek.jpg",
+   "https://www.domaci-fitness.cz/User_Files/photos/6583ef2df3d83zatezova.vesta.dbx.bushido.dbxw6b.3.120.kg.detail.kapes.na.zavazi.jpg",
+   "https://www.domaci-fitness.cz/User_Files/photos/6583ef2e0130bzatezova.vesta.dbx.bushido.dbxw6b.3.120.kg.detail.zavazi.jpg"
+  ],
+  "fotky_datum": "2026-12-09",
   "naposledy": "2026-12-09",
   "nazev": "Zátěžová vesta DBX BUSHIDO DBX-W6B.3 1-20 kg",
   "obchod": "domacifitness",
@@ -35916,6 +36299,22 @@
   "puvodni_cena": null,
   "vypis": "https://www.fitham.cz/olympijske-kotouce-a-hridele/"
  },
+ "https://www.fitham.cz/gymbeam-tekuta-krida-liquid-chalk-250-ml_z18852/": {
+  "ceny": [
+   [
+    "2026-12-09",
+    174.0
+   ]
+  ],
+  "dostupnost": "skladem",
+  "naposledy": "2026-12-09",
+  "nazev": "GymBeam tekutá křída liquid chalk 250 ml",
+  "obchod": "fitham",
+  "obchod_nazev": "FITHAM",
+  "obrazek": "https://data.fitham.cz/photo/product_detail/368221/photo.desktop?1787030775",
+  "puvodni_cena": null,
+  "vypis": "https://www.fitham.cz/cinky-kotouce/"
+ },
  "https://www.fitham.cz/hammer-ferrum-tx1_z2150/": {
   "ceny": [
    [
@@ -41363,7 +41762,7 @@
     2370.0
    ]
   ],
-  "dostupnost": "skladem",
+  "dostupnost": "BackOrder",
   "fotky": [
    "https://data.fitham.cz/photo/product_large/277450/multiuchopova-hrazda-virtufit-multi-grip.desktop?1786970159",
    "https://data.fitham.cz/photo/product_large/277451/multiuchopova-hrazda-virtufit-multi-grip.desktop?1786970159",
@@ -42282,7 +42681,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/283961/photo.desktop?1786984298",
   "puvodni_cena": 2890.0,
-  "vypis": "https://www.fitham.cz/cinky-kotouce/"
+  "vypis": "https://www.fitham.cz/nastavitelne-cinky/"
  },
  "https://www.fitham.cz/nastavitelne-cinky-vifito-vario-2-5-24-kg_z39261/": {
   "ceny": [
@@ -43824,7 +44223,7 @@
     1497.0
    ]
   ],
-  "dostupnost": "skladem",
+  "dostupnost": "BackOrder",
   "fotky": [
    "https://data.fitham.cz/photo/product_large/405863/olympijska-osa-trinfit-1200-mm-ez-black.desktop?1795173094",
    "https://data.fitham.cz/photo/product_large/405853/olympijska-osa-trinfit-1200-mm-ez-black.desktop?1795172640",
@@ -46045,6 +46444,33 @@
   "puvodni_cena": 7790.0,
   "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
+ "https://www.fitham.cz/posilovaci-lavice-bench-press-bh-fitness-olympic-rack-g510_z31920/": {
+  "ceny": [
+   [
+    "2026-12-09",
+    26950.0
+   ]
+  ],
+  "dostupnost": "skladem",
+  "fotky": [
+   "https://data.fitham.cz/photo/product_large/315473/posilovaci-lavice-bench-press-bh-fitness-olympic-rack-g510.desktop?1786990650",
+   "https://data.fitham.cz/photo/product_large/315474/posilovaci-lavice-bench-press-bh-fitness-olympic-rack-g510.desktop?1786990650",
+   "https://data.fitham.cz/photo/product_large/315475/posilovaci-lavice-bench-press-bh-fitness-olympic-rack-g510.desktop?1786990650",
+   "https://data.fitham.cz/photo/product_large/315476/posilovaci-lavice-bench-press-bh-fitness-olympic-rack-g510.desktop?1786990650",
+   "https://data.fitham.cz/photo/product_large/315477/posilovaci-lavice-bench-press-bh-fitness-olympic-rack-g510.desktop?1786990650",
+   "https://data.fitham.cz/photo/product_large/315478/posilovaci-lavice-bench-press-bh-fitness-olympic-rack-g510.desktop?1786990650",
+   "https://data.fitham.cz/photo/product_large/315479/posilovaci-lavice-bench-press-bh-fitness-olympic-rack-g510.desktop?1786990650",
+   "https://data.fitham.cz/photo/product_large/315480/posilovaci-lavice-bench-press-bh-fitness-olympic-rack-g510.desktop?1786990651"
+  ],
+  "fotky_datum": "2026-12-09",
+  "naposledy": "2026-12-09",
+  "nazev": "Posilovací lavice bench press BH FITNESS Olympic Rack G510",
+  "obchod": "fitham",
+  "obchod_nazev": "FITHAM",
+  "obrazek": "https://data.fitham.cz/photo/product_detail/315473/photo.desktop?1786990650",
+  "puvodni_cena": 33990.0,
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
+ },
  "https://www.fitham.cz/posilovaci-lavice-bench-press-hammer-bermuda-xt_z1307/": {
   "ceny": [
    [
@@ -46519,7 +46945,7 @@
     9650.0
    ]
   ],
-  "dostupnost": "skladem",
+  "dostupnost": "BackOrder",
   "fotky": [
    "https://data.fitham.cz/photo/product_large/381999/posilovaci-lavice-bench-press-tunturi-power-tower-pt60.desktop?1787033761",
    "https://data.fitham.cz/photo/product_large/382000/posilovaci-lavice-bench-press-tunturi-power-tower-pt60.desktop?1787033761",
@@ -46535,9 +46961,9 @@
   "nazev": "Posilovací lavice bench press TUNTURI Power Tower PT60",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_detail/381999/photo.desktop?1787033761",
+  "obrazek": "https://data.fitham.cz/photo/product_catalog/381999/photo.desktop?1787033761",
   "puvodni_cena": 13090.0,
-  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
+  "vypis": "https://www.fitham.cz/hrazdy-bradla/"
  },
  "https://www.fitham.cz/posilovaci-lavice-bench-press-tunturi-wb20-basic-weight-bench_z12936/": {
   "ceny": [
@@ -46888,6 +47314,10 @@
    [
     "2026-12-08",
     6980.0
+   ],
+   [
+    "2026-12-09",
+    6980.0
    ]
   ],
   "dostupnost": "skladem",
@@ -46902,7 +47332,7 @@
    "https://data.fitham.cz/photo/product_large/350827/posilovaci-lavice-hammer-force-2-0.desktop?1786997554"
   ],
   "fotky_datum": "2026-12-07",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací lavice HAMMER Force 2.0",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -55539,7 +55969,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/314881/photo.desktop?1786990579",
   "puvodni_cena": 35990.0,
-  "vypis": "https://www.fitham.cz/kladkove-konstrukce/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/stojan-na-cinku-trinfit-rack-hx2-1_z31735/": {
   "ceny": [
@@ -56889,6 +57319,22 @@
   "puvodni_cena": 269.0,
   "vypis": "https://www.fitham.cz/cinky-kotouce/"
  },
+ "https://www.fitham.cz/trinfit-pro-multi-station-4-stations_z104635/": {
+  "ceny": [
+   [
+    "2026-12-09",
+    115900.0
+   ]
+  ],
+  "dostupnost": "BackOrder",
+  "naposledy": "2026-12-09",
+  "nazev": "TRINFIT PRO Multi Station/4 Stations",
+  "obchod": "fitham",
+  "obchod_nazev": "FITHAM",
+  "obrazek": "https://data.fitham.cz/photo/product_detail/403698/viceucelovy-fitness-stroj-s-ruznymi-operkami-a-madly-pro-posilovani-horni-i-dolni-casti-tela-urceny-pro-cviky-jako-pritahy-kliky-drepy-a-sedy-lehy.desktop?1791984384",
+  "puvodni_cena": 144990.0,
+  "vypis": "https://www.fitham.cz/posilovaci-veze/"
+ },
  "https://www.fitham.cz/trinfit-pro-multi-station-5-stations_z104637/": {
   "ceny": [
    [
@@ -56919,7 +57365,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/403702/photo.desktop?1791985835",
   "puvodni_cena": 162990.0,
-  "vypis": "https://www.fitham.cz/kladkove-konstrukce/"
+  "vypis": "https://www.fitham.cz/posilovaci-veze/"
  },
  "https://www.fitham.cz/trinfit-pro-multipress-s-kladkou_z104645/": {
   "ceny": [
@@ -88912,7 +89358,7 @@
     1709.0
    ]
   ],
-  "dostupnost": "skladem\n                        3 ks",
+  "dostupnost": "skladem\n                        1 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/49/77011/1613644000-551023-big.jpg",
    "https://img.gorillasports.cz/p/49/77011/1636496252-971809-big.jpg",
@@ -89883,7 +90329,7 @@
     2659.0
    ]
   ],
-  "dostupnost": "skladem\n                        6 ks",
+  "dostupnost": "skladem\n                        5 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/49/76931/1613643965-294687-big.jpg",
    "https://img.gorillasports.cz/p/49/76931/1613643965-294687-small.jpg"
@@ -90027,7 +90473,7 @@
     1899.0
    ]
   ],
-  "dostupnost": "skladem",
+  "dostupnost": "skladem\n                        9 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/49/76902/1613643955-381696-big.jpg",
    "https://img.gorillasports.cz/p/49/76902/1613643955-381696-small.jpg"
@@ -90569,7 +91015,7 @@
     1446.0
    ]
   ],
-  "dostupnost": "skladem\n                        8 ks",
+  "dostupnost": "skladem\n                        7 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/1618477862-443985-big.jpg"
   ],
@@ -90923,7 +91369,7 @@
     230.0
    ]
   ],
-  "dostupnost": "skladem\n                        5 ks",
+  "dostupnost": "skladem\n                        4 ks",
   "naposledy": "2026-12-09",
   "nazev": "MOVIT Balanční polštář na sezení, 33 cm, modrý",
   "obchod": "gorillasports",
@@ -93001,7 +93447,7 @@
     8243.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "fotky": [
    "https://cdn.insportline.eu/product/640x640/ceo200_big.jpg.webp",
    "https://cdn.insportline.eu/product/640x640/ceo200space_big.jpg.webp",
@@ -93040,7 +93486,7 @@
     7595.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Posilovač tricepsů - Hydraulicline CAC700 - černá",
   "obchod": "insportline",
@@ -93072,7 +93518,7 @@
     990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Vodní činka inSPORTline Quabell 8 kg",
   "obchod": "insportline",
@@ -93104,7 +93550,7 @@
     1190.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Posilovací vak s úchopy inSPORTline Fitbag Camu 5 kg",
   "obchod": "insportline",
@@ -93136,7 +93582,7 @@
     1649.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Posilovací vak s úchopy inSPORTline Fitbag Camu 25 kg",
   "obchod": "insportline",
@@ -93168,7 +93614,7 @@
     2970.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Náramkové hodinky inSPORTline Brayley",
   "obchod": "insportline",
@@ -93200,7 +93646,7 @@
     333.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Ocelový přívěsek W-TEC Exorcis",
   "obchod": "insportline",
@@ -93232,7 +93678,7 @@
     290.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Ocelový přívěsek W-TEC Necroman",
   "obchod": "insportline",
@@ -93264,7 +93710,7 @@
     1490.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Pojízdný stojan na 50 mm kotouče inSPORTline Welo",
   "obchod": "insportline",
@@ -93296,7 +93742,7 @@
     1290.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Posilovací lano WaveRope Battle 35 mm - 12 m - černo-žlutá",
   "obchod": "insportline",
@@ -93320,7 +93766,7 @@
     199.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p572422/Bandáž-zápěstí-WTB04-05.jpg",
    "https://cdn.insportline.eu/product/320x320/TH575_bandaz_zapesti.jpg.webp"
@@ -93357,7 +93803,7 @@
     779.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Dámský podprsenkový top inSPORTline Azareta - černá",
   "obchod": "insportline",
@@ -93389,7 +93835,7 @@
     989.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Dámské legíny inSPORTline Highwaist - černá",
   "obchod": "insportline",
@@ -93445,7 +93891,7 @@
     979.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Dámská mikina inSPORTline Overhoodie - černá",
   "obchod": "insportline",
@@ -93477,7 +93923,7 @@
     779.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Pánské teplákové kraťasy inSPORTline Easystrap - khaki",
   "obchod": "insportline",
@@ -93525,7 +93971,7 @@
     690.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Cyklistický dres inSPORTline Pro Team - černo-červeno-bílá",
   "obchod": "insportline",
@@ -93557,7 +94003,7 @@
     684.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Nastavitelná masážní pomůcka inSPORTline Anavi, 6 násadek",
   "obchod": "insportline",
@@ -93589,7 +94035,7 @@
     2490.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Balanční podložka inSPORTline AeroPeanut",
   "obchod": "insportline",
@@ -93621,7 +94067,7 @@
     1090.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Voděodolný tankvak W-TEC Meadowz",
   "obchod": "insportline",
@@ -93641,7 +94087,7 @@
     2890.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Stojan pro příslušenství inSPORTline AR01 • 4+4 háky, 16 pozic",
   "obchod": "insportline",
@@ -93673,13 +94119,29 @@
     2990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Dámské moto boty W-TEC Coregia - černá",
   "obchod": "insportline",
   "obchod_nazev": "inSPORTline",
   "obrazek": "https://cdn.insportline.eu/product/320x320/DSCF4957.jpg.webp",
   "puvodni_cena": null,
+  "vypis": "https://www.insportline.cz/outlet"
+ },
+ "https://www.insportline.cz/75992/damske-triko-black-heart-dolly/cerna": {
+  "ceny": [
+   [
+    "2026-12-09",
+    470.0
+   ]
+  ],
+  "dostupnost": "skladem – 11.12.  u Vás",
+  "naposledy": "2026-12-09",
+  "nazev": "Dámské triko BLACK HEART Dolly - černá",
+  "obchod": "insportline",
+  "obchod_nazev": "inSPORTline",
+  "obrazek": "https://cdn.insportline.eu/product/320x320/i4mbnttz.jpg.webp",
+  "puvodni_cena": 599.0,
   "vypis": "https://www.insportline.cz/outlet"
  },
  "https://www.insportline.cz/76002/triko-black-heart-air-fighter/cerna": {
@@ -93705,7 +94167,7 @@
     470.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Triko BLACK HEART Air Fighter - černá",
   "obchod": "insportline",
@@ -93737,7 +94199,7 @@
     52990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Eliptical inSPORTline Velocer ET",
   "obchod": "insportline",
@@ -93769,7 +94231,7 @@
     58990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "4D masážní křeslo inSPORTline Salvenza - béžová",
   "obchod": "insportline",
@@ -93801,7 +94263,7 @@
     58990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "4D masážní křeslo inSPORTline Salvenza - černá",
   "obchod": "insportline",
@@ -93833,7 +94295,7 @@
     58990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "4D masážní křeslo inSPORTline Salvenza - kávová",
   "obchod": "insportline",
@@ -93865,7 +94327,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - cihlová, vzor oblouk",
   "obchod": "insportline",
@@ -93897,7 +94359,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - šedá, vzor linie",
   "obchod": "insportline",
@@ -93929,7 +94391,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - šedá, vzor oblouk",
   "obchod": "insportline",
@@ -93961,7 +94423,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - zelená, vzor linie",
   "obchod": "insportline",
@@ -93993,7 +94455,7 @@
     469.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Silikonové činky na pilates inSPORTline Silada 2x1 kg",
   "obchod": "insportline",
@@ -94025,7 +94487,7 @@
     719.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Silikonové činky na pilates inSPORTline Silada 2x2 kg",
   "obchod": "insportline",
@@ -94057,7 +94519,7 @@
     1590.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Ergonomická činka na pilates inSPORTline Silathes 91 cm / 6,75 kg",
   "obchod": "insportline",
@@ -94089,7 +94551,7 @@
     549.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Silikonový posilovací kruh na pilates inSPORTline Sirqle 15 cm / 2,25 kg",
   "obchod": "insportline",
@@ -94121,7 +94583,7 @@
     990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Silikonový posilovací kruh na pilates inSPORTline Sirqle 31 cm / 4,5 kg",
   "obchod": "insportline",
@@ -94153,7 +94615,7 @@
     1090.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Silikonový kettlebell na pilates inSPORTline Siltbel 4,5 kg",
   "obchod": "insportline",
@@ -94225,7 +94687,7 @@
     10990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Věž k pilates reformeru inSPORTline Comfolder EVO",
   "obchod": "insportline",
@@ -94257,7 +94719,7 @@
     2390.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Comfolder EVO - antracit",
   "obchod": "insportline",
@@ -94289,7 +94751,7 @@
     2390.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Comfolder EVO - béžová",
   "obchod": "insportline",
@@ -94321,7 +94783,7 @@
     3590.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Masážní pistole s infračerveným světlem inSPORTline Tyronix • 2600 mAh • 1200-3200 rpm • až 16 mm amplituda",
   "obchod": "insportline",
@@ -94353,7 +94815,7 @@
     3190.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Přenosný monitor inSPORTline Nalobis",
   "obchod": "insportline",
@@ -94385,7 +94847,7 @@
     1490.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Multifunkční stativ inSPORTline Vekotris",
   "obchod": "insportline",
@@ -94417,7 +94879,7 @@
     189.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Ponožky na pilates inSPORTline Charapea - bílá",
   "obchod": "insportline",
@@ -94449,7 +94911,7 @@
     189.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Ponožky na pilates inSPORTline Charapea - černá",
   "obchod": "insportline",
@@ -94481,7 +94943,7 @@
     12990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Věž k pilates reformeru inSPORTline Oquiler",
   "obchod": "insportline",
@@ -94513,7 +94975,7 @@
     36490.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Pilates reformer inSPORTline Oquiler - růžová",
   "obchod": "insportline",
@@ -94545,7 +95007,7 @@
     36490.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Pilates reformer inSPORTline Oquiler - zeleno-modrá",
   "obchod": "insportline",
@@ -94577,7 +95039,7 @@
     2990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Oquiler - růžová",
   "obchod": "insportline",
@@ -94609,7 +95071,7 @@
     2990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Oquiler - zeleno-modrá",
   "obchod": "insportline",
@@ -94641,7 +95103,7 @@
     29990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Pilates reformer inSPORTline Vigeler",
   "obchod": "insportline",
@@ -94657,7 +95119,7 @@
     11990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p728482/Dvouřadý-stojan-na-jednoruční-činky-inSPORTline-Stendor-XL.jpg",
    "https://cdn.insportline.eu/product/320x320/Sada-cinek-inSPORTline-Vin-Bell-Dark-1-20-kg-17.jpg.webp"
@@ -94678,7 +95140,7 @@
     9990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p728480/Dvouřadý-stojan-na-jednoruční-činky-inSPORTline-Stendor.jpg",
    "https://cdn.insportline.eu/product/320x320/Sada-cinek-inSPORTline-Vin-Bell-Dark-1-20-kg-17.jpg.webp"
@@ -94699,7 +95161,7 @@
     9990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Vertikální stojan na jednoruční činky inSPORTline Upsidor • 12 pozic",
   "obchod": "insportline",
@@ -94731,7 +95193,7 @@
     299.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Doplněk stravy inSPORTline TripleAmino, 90 kapslí • L-Arginin, L-Ornitin, L-Lysin",
   "obchod": "insportline",
@@ -94763,7 +95225,7 @@
     289.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Doplněk stravy inSPORTline Citrulin Malát, 300g • 5g/porce",
   "obchod": "insportline",
@@ -94795,7 +95257,7 @@
     229.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Doplněk stravy inSPORTline Black Seed, 90 kapslí • 500mg extraktu/kapsle",
   "obchod": "insportline",
@@ -94827,7 +95289,7 @@
     249.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Doplněk stravy inSPORTline FocusNow, 90 kapslí • 130mg extraktu ženšenu/kapsle",
   "obchod": "insportline",
@@ -94859,7 +95321,7 @@
     279.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Doplněk stravy inSPORTline Milk Thistle, 90 kapslí • 500mg extraktu/kapsle",
   "obchod": "insportline",
@@ -94891,7 +95353,7 @@
     5489.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Žebřiny inSPORTline Dualmar 195x65 cm s hrazdou",
   "obchod": "insportline",
@@ -94923,7 +95385,7 @@
     5789.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Žebřiny inSPORTline Dualmar 220x65 cm s hrazdou",
   "obchod": "insportline",
@@ -94955,7 +95417,7 @@
     6189.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Žebřiny inSPORTline Dualmar 220x80 cm s hrazdou",
   "obchod": "insportline",
@@ -94987,7 +95449,7 @@
     6999.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Žebřiny inSPORTline Dualmar 250x90 cm s hrazdou",
   "obchod": "insportline",
@@ -95019,7 +95481,7 @@
     6999.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Žebřiny inSPORTline Shapemar 220x90 cm s hrazdou",
   "obchod": "insportline",
@@ -95051,7 +95513,7 @@
     7489.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Žebřiny inSPORTline Shapemar 240x90 cm s hrazdou",
   "obchod": "insportline",
@@ -95083,7 +95545,7 @@
     7989.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Žebřiny inSPORTline Shapemar 250x90 cm s hrazdou",
   "obchod": "insportline",
@@ -95115,7 +95577,7 @@
     31990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Pilates reformer inSPORTline Comfolder EVO s monitorem a stativem - antracit",
   "obchod": "insportline",
@@ -95147,7 +95609,7 @@
     31990.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Pilates reformer inSPORTline Comfolder EVO s monitorem a stativem - béžová",
   "obchod": "insportline",
@@ -95179,7 +95641,7 @@
     13790.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Pilates reformer inSPORTline Auraler s monitorem a stativem",
   "obchod": "insportline",
@@ -95211,7 +95673,7 @@
     28490.0
    ]
   ],
-  "dostupnost": "skladem – 10.12.  u Vás",
+  "dostupnost": "skladem – 11.12.  u Vás",
   "naposledy": "2026-12-09",
   "nazev": "Pilates reformer inSPORTline Driftaler s monitorem a stativem",
   "obchod": "insportline",
@@ -95942,7 +96404,7 @@
    ],
    [
     "2026-12-09",
-    9990.0
+    9285.0
    ]
   ],
   "dostupnost": "",
@@ -99015,7 +99477,7 @@
     569.0
    ]
   ],
-  "dostupnost": "V ČR vyprodáno, dostupné od 22.12.2026",
+  "dostupnost": "Skladem",
   "naposledy": "2026-12-09",
   "nazev": "Jednoruční činka TRINFIT chrom 4 kg",
   "obchod": "trinfit",
@@ -101479,7 +101941,7 @@
     89.0
    ]
   ],
-  "dostupnost": "Skladem",
+  "dostupnost": "V ČR vyprodáno, dostupné od 22.12.2026",
   "naposledy": "2026-12-09",
   "nazev": "Kotouč cementový TRINFIT 2,5 kg / 30 mm",
   "obchod": "trinfit",
@@ -104743,7 +105205,7 @@
     1590.0
    ]
   ],
-  "dostupnost": "Aktuálně nedostupné",
+  "dostupnost": "Skladem",
   "naposledy": "2026-12-09",
   "nazev": "POWER ROLLER TUNTURI s nastavitelnou opěrkou hlavy",
   "obchod": "trinfit",
@@ -109095,7 +109557,7 @@
     4090.0
    ]
   ],
-  "dostupnost": "Skladem",
+  "dostupnost": "V ČR vyprodáno, dostupné od 05.02.2027",
   "naposledy": "2026-12-09",
   "nazev": "TRINFIT Vario LX3",
   "obchod": "trinfit",
@@ -110005,6 +110467,10 @@
    [
     "2026-12-08",
     688.0
+   ],
+   [
+    "2026-12-09",
+    688.0
    ]
   ],
   "dostupnost": "",
@@ -110012,7 +110478,7 @@
    "https://getstronger.s8.cdn-upgates.com/_cache/2/1/21801e9a413de2e04af795662a9f5d38-druhajakostbarevne.png"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Bumper Kotouče - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -110517,10 +110983,14 @@
    [
     "2026-12-08",
     239.0
+   ],
+   [
+    "2026-12-09",
+    239.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Hliníkové speed rope švihadlo",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -110641,6 +111111,10 @@
    [
     "2026-12-08",
     1809.0
+   ],
+   [
+    "2026-12-09",
+    1809.0
    ]
   ],
   "dostupnost": "",
@@ -110648,7 +111122,7 @@
    "https://getstronger.s8.cdn-upgates.com/_cache/6/7/67f47c38876e3434f484cd4df5829cfb-posilovaci-hrazda-nastenna-stronggear-koupit.webp"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Nástěnná hrazda  - Beast 90 - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -110741,6 +111215,10 @@
    [
     "2026-12-08",
     5880.0
+   ],
+   [
+    "2026-12-09",
+    5880.0
    ]
   ],
   "dostupnost": "",
@@ -110748,7 +111226,7 @@
    "https://getstronger.s8.cdn-upgates.com/_cache/c/2/c2770b2d2d0efdd151609a6e827fa5fd-strongest-women-bar-nerez-3.png"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Olympijská osa Strongest women nerezová ocel - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -110805,6 +111283,10 @@
    [
     "2026-12-08",
     7584.0
+   ],
+   [
+    "2026-12-09",
+    7584.0
    ]
   ],
   "dostupnost": "",
@@ -110812,7 +111294,7 @@
    "https://getstronger.s8.cdn-upgates.com/_cache/9/f/9f0c1d88b7d90d16c04a9d925382cc5a-stronggear-polohovaci-lavice.webp"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Polohovací fitness lavice na cvičení - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -110837,6 +111319,10 @@
    [
     "2026-12-08",
     9385.0
+   ],
+   [
+    "2026-12-09",
+    9385.0
    ]
   ],
   "dostupnost": "",
@@ -110844,7 +111330,7 @@
    "https://getstronger.s8.cdn-upgates.com/_cache/5/a/5ad5af807d73f27875fe5062cd6a197f-polohovatelna-lavice-na-cviceni-beast.webp"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Polohovatelná lavice na cvičení Beast - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -110937,10 +111423,14 @@
    [
     "2026-12-08",
     288.0
+   ],
+   [
+    "2026-12-09",
+    288.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Posilovací podložka - Ab mat",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -111093,10 +111583,14 @@
    [
     "2026-12-08",
     3220.0
+   ],
+   [
+    "2026-12-09",
+    3220.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Samostojná hrazda Power Tower - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -111121,10 +111615,14 @@
    [
     "2026-12-08",
     2482.0
+   ],
+   [
+    "2026-12-09",
+    2482.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Soft plyobox M - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -111253,10 +111751,14 @@
    [
     "2026-12-08",
     20234.0
+   ],
+   [
+    "2026-12-09",
+    20234.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "StrongBike Beast - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -111593,10 +112095,14 @@
    [
     "2026-12-08",
     3920.0
+   ],
+   [
+    "2026-12-09",
+    3920.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-08",
+  "naposledy": "2026-12-09",
   "nazev": "Třípatrový stojan na jednoruční činky 150 cm - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
