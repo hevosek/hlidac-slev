@@ -1,12 +1,12 @@
 {
  "gorillasports": {
   "nazev": "Gorilla Sports",
-  "produktu": 120,
+  "produktu": 119,
   "chyb": 0
  },
  "insportline": {
   "nazev": "inSPORTline",
-  "produktu": 70,
+  "produktu": 72,
   "chyb": 0
  },
  "trinfit": {
@@ -16,7 +16,7 @@
  },
  "hopsport": {
   "nazev": "Hop-Sport",
-  "produktu": 226,
+  "produktu": 225,
   "chyb": 0
  },
  "duvlan": {
@@ -26,7 +26,7 @@
  },
  "fitham": {
   "nazev": "FITHAM",
-  "produktu": 657,
+  "produktu": 658,
   "chyb": 0
  },
  "fitsport": {
