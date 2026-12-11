@@ -6,7 +6,7 @@
  },
  "insportline": {
   "nazev": "inSPORTline",
-  "produktu": 72,
+  "produktu": 73,
   "chyb": 0
  },
  "trinfit": {
@@ -16,13 +16,13 @@
  },
  "hopsport": {
   "nazev": "Hop-Sport",
-  "produktu": 227,
+  "produktu": 228,
   "chyb": 0
  },
  "duvlan": {
   "nazev": "Duvlan",
-  "produktu": 174,
-  "chyb": 1
+  "produktu": 0,
+  "chyb": 6
  },
  "fitham": {
   "nazev": "FITHAM",
@@ -31,7 +31,7 @@
  },
  "fitsport": {
   "nazev": "FitSport",
-  "produktu": 545,
+  "produktu": 544,
   "chyb": 0
  },
  "domacifitness": {
@@ -41,7 +41,7 @@
  },
  "truesteel": {
   "nazev": "Truesteel",
-  "produktu": 59,
+  "produktu": 57,
   "chyb": 0
  },
  "globalfitness360": {
