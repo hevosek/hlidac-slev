@@ -16,13 +16,13 @@
  },
  "hopsport": {
   "nazev": "Hop-Sport",
-  "produktu": 228,
+  "produktu": 227,
   "chyb": 0
  },
  "duvlan": {
   "nazev": "Duvlan",
-  "produktu": 0,
-  "chyb": 6
+  "produktu": 174,
+  "chyb": 1
  },
  "fitham": {
   "nazev": "FITHAM",
