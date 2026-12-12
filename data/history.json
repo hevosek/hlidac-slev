@@ -29243,7 +29243,7 @@
    ],
    [
     "2026-12-12",
-    1095.0
+    962.0
    ]
   ],
   "dostupnost": "",
@@ -36002,7 +36002,7 @@
    ],
    [
     "2026-12-12",
-    3678.0
+    3485.0
    ]
   ],
   "dostupnost": "",
@@ -36011,7 +36011,7 @@
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
   "obrazek": "https://www.domaci-fitness.cz/User_Files/photos/thumbs/tm220-180_5b964e0eb7616zatezova.vesta.dbx.bushido.130.kg.1.jpg",
-  "puvodni_cena": null,
+  "puvodni_cena": 3499.0,
   "vypis": "https://www.domaci-fitness.cz/zateze-male-cinky"
  },
  "https://www.domaci-fitness.cz/zatezova-vesta-dbx-bushido-1-36-kg": {
@@ -36046,7 +36046,7 @@
    ],
    [
     "2026-12-12",
-    3817.0
+    3618.0
    ]
   ],
   "dostupnost": "",
@@ -36055,7 +36055,7 @@
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
   "obrazek": "https://www.domaci-fitness.cz/User_Files/photos/thumbs/tm220-180_5ba13fd54b4a9zatezova.vesta.dbx.bushido.136.kg.jpg",
-  "puvodni_cena": null,
+  "puvodni_cena": 3790.0,
   "vypis": "https://www.domaci-fitness.cz/zateze-male-cinky"
  },
  "https://www.domaci-fitness.cz/zatezova-vesta-dbx-bushido-1-40-kg": {
@@ -36814,7 +36814,7 @@
    ],
    [
     "2026-12-12",
-    2639.0
+    2573.0
    ]
   ],
   "dostupnost": "",
@@ -49726,7 +49726,7 @@
    ],
    [
     "2026-12-12",
-    4999.0
+    4564.0
    ]
   ],
   "dostupnost": "skladem",
@@ -55905,7 +55905,7 @@
     4350.0
    ]
   ],
-  "dostupnost": "",
+  "dostupnost": "skladem",
   "fotky": [
    "https://data.fitham.cz/photo/product_large/317413/multifunkcni-posilovaci-lavice-trinfit-vario-lx5.desktop?1786990861",
    "https://data.fitham.cz/photo/product_large/317414/multifunkcni-posilovaci-lavice-trinfit-vario-lx5.desktop?1786990862",
@@ -55921,7 +55921,7 @@
   "nazev": "Multifunkční posilovací lavice TRINFIT Vario LX5",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_catalog/317413/photo.desktop?1786990861",
+  "obrazek": "https://data.fitham.cz/photo/product_detail/317413/photo.desktop?1786990861",
   "puvodni_cena": 6590.0,
   "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
@@ -66693,7 +66693,7 @@
     6390.0
    ]
   ],
-  "dostupnost": "skladem",
+  "dostupnost": "",
   "fotky": [
    "https://data.fitham.cz/photo/product_large/307233/posilovaci-lavice-vifito-u70-s-kopacem.desktop?1786989284",
    "https://data.fitham.cz/photo/product_large/307234/posilovaci-lavice-vifito-u70-s-kopacem.desktop?1786989284",
@@ -66709,7 +66709,7 @@
   "nazev": "Posilovací lavice VIFITO U70 s kopačem",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_detail/307233/photo.desktop?1786989284",
+  "obrazek": "https://data.fitham.cz/photo/product_catalog/307233/photo.desktop?1786989284",
   "puvodni_cena": 8690.0,
   "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
@@ -76350,7 +76350,7 @@
    ],
    [
     "2026-12-12",
-    4626.0
+    4612.0
    ]
   ],
   "dostupnost": "skladem",
@@ -121983,7 +121983,7 @@
     3495.0
    ]
   ],
-  "dostupnost": "skladem",
+  "dostupnost": "skladem\n                        9 ks",
   "naposledy": "2026-12-12",
   "nazev": "Gorilla Sports Stojan s EZ tyčí + plastovým závažím 35 kg",
   "obchod": "gorillasports",
@@ -122230,7 +122230,7 @@
     246.0
    ]
   ],
-  "dostupnost": "skladem\n                        3 ks",
+  "dostupnost": "skladem\n                        2 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/49/77650/1643790763-577213-big.jpg",
    "https://img.gorillasports.cz/p/49/77650/1618468302-786881-big.jpg",
@@ -122632,7 +122632,7 @@
     1446.0
    ]
   ],
-  "dostupnost": "skladem\n                        7 ks",
+  "dostupnost": "skladem\n                        6 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/1618477862-443985-big.jpg"
   ],
@@ -130013,7 +130013,7 @@
    ],
    [
     "2026-12-12",
-    23399.0
+    21579.0
    ]
   ],
   "dostupnost": "",
