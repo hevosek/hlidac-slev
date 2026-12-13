@@ -17107,7 +17107,7 @@
     12990.0
    ]
   ],
-  "dostupnost": "Skladem",
+  "dostupnost": "3 ks a méně",
   "naposledy": "2026-12-13",
   "nazev": "Power Rack PRX-520 ATX LINE, výška 215 cm",
   "obchod": "globalfitness360",
@@ -25096,7 +25096,7 @@
   "obchod": "alfit",
   "obchod_nazev": "Alfit",
   "obrazek": "https://www.alfit.cz/web-data/plugins/icons/1_ICO-IFIT.png",
-  "puvodni_cena": 89990.0,
+  "puvodni_cena": null,
   "vypis": "https://www.alfit.cz/posilovaci-stroje/68/"
  },
  "https://www.alfit.cz/4379-stojan-na-kotouce-hammer-50-mm.html": {
@@ -41754,7 +41754,7 @@
     850.0
    ]
   ],
-  "dostupnost": "Skladem",
+  "dostupnost": "Na skladě u dodavatele",
   "naposledy": "2026-12-13",
   "nazev": "Brusle Nils Extreme 2v1 NH18366A černo-modré",
   "obchod": "duvlan",
@@ -74745,7 +74745,7 @@
     30750.0
    ]
   ],
-  "dostupnost": "skladem",
+  "dostupnost": "BackOrder",
   "fotky": [
    "https://data.fitham.cz/photo/product_large/315290/posilovaci-vez-bh-fitness-nevada-plus-black.desktop?1786990626",
    "https://data.fitham.cz/photo/product_large/315291/posilovaci-vez-bh-fitness-nevada-plus-black.desktop?1786990626",
@@ -77340,7 +77340,7 @@
     33850.0
    ]
   ],
-  "dostupnost": "skladem",
+  "dostupnost": "BackOrder",
   "fotky": [
    "https://data.fitham.cz/photo/product_large/382061/posilovaci-vez-tunturi-hg60-home-gym.desktop?1787033768",
    "https://data.fitham.cz/photo/product_large/382062/posilovaci-vez-tunturi-hg60-home-gym.desktop?1787033768",
@@ -81298,7 +81298,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/314881/photo.desktop?1786990579",
   "puvodni_cena": 35990.0,
-  "vypis": "https://www.fitham.cz/kladkove-konstrukce/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/stojan-na-cinku-trinfit-rack-hx2-1_z31735/": {
   "ceny": [
@@ -113374,10 +113374,14 @@
    [
     "2026-12-12",
     2790.0
+   ],
+   [
+    "2026-12-13",
+    2790.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Činkový set v kufru HMS SGG30 2x15 kg litina",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113414,10 +113418,14 @@
    [
     "2026-12-12",
     2799.0
+   ],
+   [
+    "2026-12-13",
+    2799.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Činkový set v kufru HMS SGG30BAR 2x15 kg litina",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113454,10 +113462,14 @@
    [
     "2026-12-12",
     2490.0
+   ],
+   [
+    "2026-12-13",
+    2490.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Činkový set v kufru HMS SKC20 2x10 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113494,10 +113506,14 @@
    [
     "2026-12-12",
     1999.0
+   ],
+   [
+    "2026-12-13",
+    1999.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Činkový set v kufru HMS SKC20 2x10 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113534,10 +113550,14 @@
    [
     "2026-12-12",
     2290.0
+   ],
+   [
+    "2026-12-13",
+    2290.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Činkový set v kufru HMS STC21 21 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113574,10 +113594,14 @@
    [
     "2026-12-12",
     2190.0
+   ],
+   [
+    "2026-12-13",
+    2190.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Činkový set v kufru HMS STC30 2x15 kg, chrom",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113614,10 +113638,14 @@
    [
     "2026-12-12",
     3490.0
+   ],
+   [
+    "2026-12-13",
+    3490.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Činkový set v kufru HMS STC50 2x25 kg, chrom",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113654,10 +113682,14 @@
    [
     "2026-12-12",
     1390.0
+   ],
+   [
+    "2026-12-13",
+    1390.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Jednoruční, nakládací činky HMS SG40, 42 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113694,10 +113726,14 @@
    [
     "2026-12-12",
     1992.0
+   ],
+   [
+    "2026-12-13",
+    1992.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Litinový činkový set HMS SGGX20 20 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113734,10 +113770,14 @@
    [
     "2026-12-12",
     1990.0
+   ],
+   [
+    "2026-12-13",
+    1990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Litinový činkový set HMS SGGX30 30 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113774,10 +113814,14 @@
    [
     "2026-12-12",
     2031.0
+   ],
+   [
+    "2026-12-13",
+    2031.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Sada činek HMS SGX130 Pro 6v1 30 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113814,10 +113858,14 @@
    [
     "2026-12-12",
     1232.0
+   ],
+   [
+    "2026-12-13",
+    1232.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Set na Body Pump HMS Premium SBP21 20kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113854,10 +113902,14 @@
    [
     "2026-12-12",
     1499.0
+   ],
+   [
+    "2026-12-13",
+    1499.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Set na Body Pump HMS SBP15 20kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113894,10 +113946,14 @@
    [
     "2026-12-12",
     1839.0
+   ],
+   [
+    "2026-12-13",
+    1839.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Set na Body Pump HMS SBP22 20kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113934,10 +113990,14 @@
    [
     "2026-12-12",
     722.0
+   ],
+   [
+    "2026-12-13",
+    722.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "SG03 JEDNORUČNÍ ČINKA NAKLÁDACÍ  10KG HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -113974,10 +114034,14 @@
    [
     "2026-12-12",
     977.0
+   ],
+   [
+    "2026-12-13",
+    977.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "SG04 JEDNORUČNÍ ČINKA NAKLÁDACÍ 15KG HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114014,10 +114078,14 @@
    [
     "2026-12-12",
     2490.0
+   ],
+   [
+    "2026-12-13",
+    2490.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "SR52 JEDNORUČNÍ ČINKA VARIO HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114054,10 +114122,14 @@
    [
     "2026-12-12",
     3990.0
+   ],
+   [
+    "2026-12-13",
+    3990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "SR80 JEDNORUČNÍ ČINKA VARIO HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114094,6 +114166,10 @@
    [
     "2026-12-12",
     1490.0
+   ],
+   [
+    "2026-12-13",
+    1490.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -114107,7 +114183,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/23922-6_st-20-litinovy-cinkovy-set-v-kufru-20kg-hms.jpg?ff=1&x=1024&y=768&q=85&ts=609dc1d4&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "ST-20 LITINOVÝ ČINKOVÝ SET V KUFRU 20KG HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114144,10 +114220,14 @@
    [
     "2026-12-12",
     279.0
+   ],
+   [
+    "2026-12-13",
+    279.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Chromované činky HMS CHD01 2 x 1 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114184,6 +114264,10 @@
    [
     "2026-12-12",
     479.0
+   ],
+   [
+    "2026-12-13",
+    479.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -114197,7 +114281,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/24537-6_chromovane-cinky-hms-chd02-2-x-2-kg.jpg?ff=1&x=1024&y=768&q=85&ts=60a5abe0&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Chromované činky HMS CHD02 2 x 2 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114234,10 +114318,14 @@
    [
     "2026-12-12",
     663.0
+   ],
+   [
+    "2026-12-13",
+    663.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Chromované činky HMS CHD03 2 x 3 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114274,6 +114362,10 @@
    [
     "2026-12-12",
     863.0
+   ],
+   [
+    "2026-12-13",
+    863.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -114287,7 +114379,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/24543-6_chromovane-cinky-hms-chd04-2-x-4-kg.jpg?ff=1&x=1024&y=768&q=85&ts=60a5abe2&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Chromované činky HMS CHD04 2 x 4 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114324,6 +114416,10 @@
    [
     "2026-12-12",
     1039.0
+   ],
+   [
+    "2026-12-13",
+    1039.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -114337,7 +114433,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/24546-6_chromovane-cinky-hms-chd05-2-x-5-kg.jpg?ff=1&x=1024&y=768&q=85&ts=60a5abe3&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Chromované činky HMS CHD05 2 x 5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114374,10 +114470,14 @@
    [
     "2026-12-12",
     1199.0
+   ],
+   [
+    "2026-12-13",
+    1199.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Chromované činky HMS CHD06 2 x 6 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114414,10 +114514,14 @@
    [
     "2026-12-12",
     1399.0
+   ],
+   [
+    "2026-12-13",
+    1399.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Chromované činky HMS CHD07 2 x 7 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114454,10 +114558,14 @@
    [
     "2026-12-12",
     1679.0
+   ],
+   [
+    "2026-12-13",
+    1679.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Chromované činky HMS CHD08 2 x 8 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114494,10 +114602,14 @@
    [
     "2026-12-12",
     1919.0
+   ],
+   [
+    "2026-12-13",
+    1919.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Chromované činky HMS CHD09 2 x 9 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114534,10 +114646,14 @@
    [
     "2026-12-12",
     2079.0
+   ],
+   [
+    "2026-12-13",
+    2079.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Chromované činky HMS CHD10 2 x 10 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114574,10 +114690,14 @@
    [
     "2026-12-12",
     7920.0
+   ],
+   [
+    "2026-12-13",
+    7920.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Excentrické háky na dřepy/bench - FUBO",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114614,10 +114734,14 @@
    [
     "2026-12-12",
     439.0
+   ],
+   [
+    "2026-12-13",
+    439.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "HEXAGONÁLNÍ JEDNORUČKA 4 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114654,10 +114778,14 @@
    [
     "2026-12-12",
     64.0
+   ],
+   [
+    "2026-12-13",
+    64.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Litinová činka pokrytá vinylem HMS 0,5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114694,10 +114822,14 @@
    [
     "2026-12-12",
     79.0
+   ],
+   [
+    "2026-12-13",
+    79.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Litinová činka pokrytá vinylem HMS 0,75 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114734,10 +114866,14 @@
    [
     "2026-12-12",
     169.0
+   ],
+   [
+    "2026-12-13",
+    169.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Litinová činka pokrytá vinylem HMS 1,5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114774,10 +114910,14 @@
    [
     "2026-12-12",
     109.0
+   ],
+   [
+    "2026-12-13",
+    109.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Litinová činka pokrytá vinylem HMS 1 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114814,10 +114954,14 @@
    [
     "2026-12-12",
     219.0
+   ],
+   [
+    "2026-12-13",
+    219.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Litinová činka pokrytá vinylem HMS 2 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114854,10 +114998,14 @@
    [
     "2026-12-12",
     329.0
+   ],
+   [
+    "2026-12-13",
+    329.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Litinová činka pokrytá vinylem HMS 3 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114894,10 +115042,14 @@
    [
     "2026-12-12",
     439.0
+   ],
+   [
+    "2026-12-13",
+    439.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Litinová činka pokrytá vinylem HMS 4 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114934,6 +115086,10 @@
    [
     "2026-12-12",
     690.0
+   ],
+   [
+    "2026-12-13",
+    690.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -114948,7 +115104,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/23637-7_nakladaci-cinky-hms-sgc15-15-kg.jpg?ff=1&x=1024&y=768&q=85&ts=609dc195&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Nakládací činky HMS SGC15 15 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -114985,6 +115141,10 @@
    [
     "2026-12-12",
     899.0
+   ],
+   [
+    "2026-12-13",
+    899.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -114999,7 +115159,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/10253-7_nakladaci-cinky-hms-sgc20--20-kg.jpg?ff=1&x=1024&y=768&q=85&ts=5efe6b3c&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Nakládací činky HMS SGC20, 20 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115036,6 +115196,10 @@
    [
     "2026-12-12",
     999.0
+   ],
+   [
+    "2026-12-13",
+    999.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115050,7 +115214,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/10256-7_nakladaci-cinky-hms-sgc30--30-kg.jpg?ff=1&x=1024&y=768&q=85&ts=5efe6b3d&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Nakládací činky HMS SGC30, 30 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115087,6 +115251,10 @@
    [
     "2026-12-12",
     1499.0
+   ],
+   [
+    "2026-12-13",
+    1499.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115101,7 +115269,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/10271-7_nakladaci-cinky-hms-sgc40--40-kg.jpg?ff=1&x=1024&y=768&q=85&ts=5effbbd6&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Nakládací činky HMS SGC40, 40 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115138,10 +115306,14 @@
    [
     "2026-12-12",
     959.0
+   ],
+   [
+    "2026-12-13",
+    959.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Nakládací činky HMS SGP20, 20 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115178,6 +115350,10 @@
    [
     "2026-12-12",
     990.0
+   ],
+   [
+    "2026-12-13",
+    990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115192,7 +115368,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/10028-7_nakladaci-cinky-hms-sgp30--30-kg.jpg?ff=1&x=1024&y=768&q=85&ts=5eeaa1fb&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Nakládací činky HMS SGP30, 30 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115229,10 +115405,14 @@
    [
     "2026-12-12",
     1599.0
+   ],
+   [
+    "2026-12-13",
+    1599.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Nakládací činky HMS SGP40, 40 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115269,6 +115449,10 @@
    [
     "2026-12-12",
     235.0
+   ],
+   [
+    "2026-12-13",
+    235.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115283,7 +115467,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/8180-6_bd100baa9a90f931a5f96fc246ed4e3e.jpg?ff=1&x=1024&y=768&q=85&ts=5e9c04b8&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Pogumovaná jednoruční činka - 1,2,3,4 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115320,10 +115504,14 @@
    [
     "2026-12-12",
     29900.0
+   ],
+   [
+    "2026-12-13",
+    29900.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Sada jednoručních pogumovaných činek Bauer Fitness",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115360,6 +115548,10 @@
    [
     "2026-12-12",
     9900.0
+   ],
+   [
+    "2026-12-13",
+    9900.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115374,7 +115566,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/540-4_stojan-na-drepy-se-zachrannymi-rameny-cerny.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Dřepovací stojan 2.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115411,6 +115603,10 @@
    [
     "2026-12-12",
     8792.0
+   ],
+   [
+    "2026-12-13",
+    8792.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115424,7 +115620,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/536-11_stojan-na-drepy-sedy.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Dřepovací stojan 1.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115461,10 +115657,14 @@
    [
     "2026-12-12",
     2392.0
+   ],
+   [
+    "2026-12-13",
+    2392.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Dřevěný stojan na olympijské osy - FUBO",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115501,10 +115701,14 @@
    [
     "2026-12-12",
     3149.0
+   ],
+   [
+    "2026-12-13",
+    3149.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Barevný bumper kotouč HMS CBR 25 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115541,10 +115745,14 @@
    [
     "2026-12-12",
     90.0
+   ],
+   [
+    "2026-12-13",
+    90.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Závaží na kotníky 0,5 -2 kg Sharp Shape",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115581,6 +115789,10 @@
    [
     "2026-12-12",
     100.0
+   ],
+   [
+    "2026-12-13",
+    100.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115595,7 +115807,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/11732-1_zavazi-na-zapesti-0-5-2-kg-sharp-shape.jpg?ff=1&x=1024&y=768&q=85&ts=5fa57ebc&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Závaží na zápěstí 0,5 -2 kg Sharp Shape",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115632,6 +115844,10 @@
    [
     "2026-12-12",
     839.0
+   ],
+   [
+    "2026-12-13",
+    839.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115646,7 +115862,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/40-2_gymnasticke-kruhy.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Gymnastické kruhy",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115683,6 +115899,10 @@
    [
     "2026-12-12",
     20792.0
+   ],
+   [
+    "2026-12-13",
+    20792.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115692,7 +115912,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/585-5_hrazdova-klec-na-crossfit-seda.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Hrazdová klec 1.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115729,6 +115949,10 @@
    [
     "2026-12-12",
     51992.0
+   ],
+   [
+    "2026-12-13",
+    51992.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115739,7 +115963,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/588-7_posilovaci-klec-na-crossfit-modra.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Hrazdová klec 2.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115776,6 +116000,10 @@
    [
     "2026-12-12",
     79992.0
+   ],
+   [
+    "2026-12-13",
+    79992.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115784,7 +116012,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/554-3_crossfitova-konstrukce.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Hrazdová klec 5.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115821,6 +116049,10 @@
    [
     "2026-12-12",
     135992.0
+   ],
+   [
+    "2026-12-13",
+    135992.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115829,7 +116061,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/556-3_posilovaci-klec-pro-funkcni-trenink.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Hrazdová klec 6.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115866,6 +116098,10 @@
    [
     "2026-12-12",
     63992.0
+   ],
+   [
+    "2026-12-13",
+    63992.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115874,7 +116110,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/558-3_multifunkcni-posilovaci-klec-s-uloznym-prostorem.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Hrazdová klec 7.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115911,6 +116147,10 @@
    [
     "2026-12-12",
     55992.0
+   ],
+   [
+    "2026-12-13",
+    55992.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115921,7 +116161,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/561-7_posilovaci-konstrukce-na-crossfit-seda.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Hrazdová klec 8.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -115958,6 +116198,10 @@
    [
     "2026-12-12",
     79992.0
+   ],
+   [
+    "2026-12-13",
+    79992.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -115967,7 +116211,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/1692-2_posilovaci-klec-oktagon.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Hrazdová klec 9.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116004,6 +116248,10 @@
    [
     "2026-12-12",
     79920.0
+   ],
+   [
+    "2026-12-13",
+    79920.0
    ]
   ],
   "dostupnost": "Na dotaz",
@@ -116014,7 +116262,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/2616-3_indoor-streetworkoutove-hriste.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Indoor park č.1",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116051,10 +116299,14 @@
    [
     "2026-12-12",
     990.0
+   ],
+   [
+    "2026-12-13",
+    990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "CHROMOVANÝ ČINKOVÝ SET V KUFRU 15KG",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116091,10 +116343,14 @@
    [
     "2026-12-12",
     1990.0
+   ],
+   [
+    "2026-12-13",
+    1990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "CHROMOVANÝ ČINKOVÝ SET V KUFRU 20KG",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116131,10 +116387,14 @@
    [
     "2026-12-12",
     1361.0
+   ],
+   [
+    "2026-12-13",
+    1361.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 12",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116171,10 +116431,14 @@
    [
     "2026-12-12",
     1634.0
+   ],
+   [
+    "2026-12-13",
+    1634.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 15 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116211,10 +116475,14 @@
    [
     "2026-12-12",
     1906.0
+   ],
+   [
+    "2026-12-13",
+    1906.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 17",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116251,10 +116519,14 @@
    [
     "2026-12-12",
     2450.0
+   ],
+   [
+    "2026-12-13",
+    2450.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 22",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116291,10 +116563,14 @@
    [
     "2026-12-12",
     2723.0
+   ],
+   [
+    "2026-12-13",
+    2723.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 25 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116331,10 +116607,14 @@
    [
     "2026-12-12",
     2995.0
+   ],
+   [
+    "2026-12-13",
+    2995.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 27",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116371,10 +116651,14 @@
    [
     "2026-12-12",
     3267.0
+   ],
+   [
+    "2026-12-13",
+    3267.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 30 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116411,10 +116695,14 @@
    [
     "2026-12-12",
     3539.0
+   ],
+   [
+    "2026-12-13",
+    3539.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 32",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116451,10 +116739,14 @@
    [
     "2026-12-12",
     3812.0
+   ],
+   [
+    "2026-12-13",
+    3812.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 35 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116491,10 +116783,14 @@
    [
     "2026-12-12",
     4084.0
+   ],
+   [
+    "2026-12-13",
+    4084.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 37",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116531,10 +116827,14 @@
    [
     "2026-12-12",
     4356.0
+   ],
+   [
+    "2026-12-13",
+    4356.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 40 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116571,10 +116871,14 @@
    [
     "2026-12-12",
     4628.0
+   ],
+   [
+    "2026-12-13",
+    4628.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 42",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116611,10 +116915,14 @@
    [
     "2026-12-12",
     4901.0
+   ],
+   [
+    "2026-12-13",
+    4901.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 45 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116651,10 +116959,14 @@
    [
     "2026-12-12",
     5173.0
+   ],
+   [
+    "2026-12-13",
+    5173.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 47",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116691,10 +117003,14 @@
    [
     "2026-12-12",
     5445.0
+   ],
+   [
+    "2026-12-13",
+    5445.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BEAR FOOT jednoruční činka 50 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116731,6 +117047,10 @@
    [
     "2026-12-12",
     231.0
+   ],
+   [
+    "2026-12-13",
+    231.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -116742,7 +117062,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/981-4_hexagon-jednorucni-cinky-2-60-kg.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Hexagon jednoručky",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116779,10 +117099,14 @@
    [
     "2026-12-12",
     700.0
+   ],
+   [
+    "2026-12-13",
+    700.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Pogumované hexagonové jednoruční činky",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116819,6 +117143,10 @@
    [
     "2026-12-12",
     1395.0
+   ],
+   [
+    "2026-12-13",
+    1395.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -116833,7 +117161,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/1710-7_profesionalni-pogumovane-jednorucky-1-60-kg.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Profesionální pogumované jednoručky 1-60 kg, Lifemaxx",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116870,10 +117198,14 @@
    [
     "2026-12-12",
     715.0
+   ],
+   [
+    "2026-12-13",
+    715.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "ČINKA KETTLEBELL LivePro",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116910,6 +117242,10 @@
    [
     "2026-12-12",
     1490.0
+   ],
+   [
+    "2026-12-13",
+    1490.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -116920,7 +117256,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/7478-3_kgc.jpg?ff=1&x=1024&y=768&q=85&ts=5e8042e2&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Kettlebell s chromovaným úchopem",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -116957,6 +117293,10 @@
    [
     "2026-12-12",
     1490.0
+   ],
+   [
+    "2026-12-13",
+    1490.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -116967,7 +117307,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/305-3_ktc.jpg?ff=1&x=1024&y=768&q=85&ts=5e8045a9&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Kettlebell vinyl 4,6,8,10,12,16,20 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117004,10 +117344,14 @@
    [
     "2026-12-12",
     892.0
+   ],
+   [
+    "2026-12-13",
+    892.0
    ]
   ],
   "dostupnost": "Momentálně nedostupné",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "KT 10 KG ČERVENÝ KETTLEBELL S CHROMOVANÝM ÚCHOPEM HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117044,10 +117388,14 @@
    [
     "2026-12-12",
     373.0
+   ],
+   [
+    "2026-12-13",
+    373.0
    ]
   ],
   "dostupnost": "Momentálně nedostupné",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "KT 4 KG ČERVENÝ KETTLEBELL S CHROMOVANÝM ÚCHOPEM HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117084,10 +117432,14 @@
    [
     "2026-12-12",
     560.0
+   ],
+   [
+    "2026-12-13",
+    560.0
    ]
   ],
   "dostupnost": "Momentálně nedostupné",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "KT 6 KG ČERVENÝ KETTLEBELL S CHROMOVANÝM ÚCHOPEM HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117124,10 +117476,14 @@
    [
     "2026-12-12",
     730.0
+   ],
+   [
+    "2026-12-13",
+    730.0
    ]
   ],
   "dostupnost": "Momentálně nedostupné",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "KT 8 KG ČERVENÝ KETTLEBELL S CHROMOVANÝM ÚCHOPEM HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117164,6 +117520,10 @@
    [
     "2026-12-12",
     375.0
+   ],
+   [
+    "2026-12-13",
+    375.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -117173,7 +117533,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/798-2_litinovy-kettlebell-4-kg.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "LITINOVÝ KETTLEBELL 4 - 32 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117210,10 +117570,14 @@
    [
     "2026-12-12",
     699.0
+   ],
+   [
+    "2026-12-13",
+    699.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Ocelový kettlebell",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117250,10 +117614,14 @@
    [
     "2026-12-12",
     700.0
+   ],
+   [
+    "2026-12-13",
+    700.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Powdercoated kettlebell - 8,12,16,20,24,28,32,36,40 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117290,6 +117658,10 @@
    [
     "2026-12-12",
     1823.0
+   ],
+   [
+    "2026-12-13",
+    1823.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -117304,7 +117676,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/2472-9_bumper-kotouc-20-kg.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bumper kotouče 5, 10, 15, 20, 25 kg - 2. jakost",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117341,10 +117713,14 @@
    [
     "2026-12-12",
     490.0
+   ],
+   [
+    "2026-12-13",
+    490.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bumper kotouče FUBO",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117381,10 +117757,14 @@
    [
     "2026-12-12",
     16490.0
+   ],
+   [
+    "2026-12-13",
+    16490.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bumper kotouče - sada 150 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117421,6 +117801,10 @@
    [
     "2026-12-12",
     125.0
+   ],
+   [
+    "2026-12-13",
+    125.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -117435,7 +117819,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/2307-3_crossmaxx-lmx95-crossmaxx-elite-fractional-platesw.jpg?ff=1&x=1024&y=768&q=85&ts=5f508157&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Elitní malé olympijské kotouče barevné, Crossmaxx",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117472,10 +117856,14 @@
    [
     "2026-12-12",
     247.0
+   ],
+   [
+    "2026-12-13",
+    247.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Frakční kotouče HMS CBRS05 2 x 0,5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117512,6 +117900,10 @@
    [
     "2026-12-12",
     245.0
+   ],
+   [
+    "2026-12-13",
+    245.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -117524,7 +117916,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/25014-5_1kg-3-1024x1024-95bd0ed9-8b1c-4b57-8159-82b3687fb050-1024x1024.jpg?ff=1&x=1024&y=768&q=85&ts=60b0f358&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Frakční kotouče - ThornFit",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117561,6 +117953,10 @@
    [
     "2026-12-12",
     711.0
+   ],
+   [
+    "2026-12-13",
+    711.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -117575,7 +117971,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/2502-8_hi-temp-olympijske-bumper-kotouce-5-25-kg--hms.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "HI-temp olympijské bumper kotouče 5 - 25 kg, HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117612,10 +118008,14 @@
    [
     "2026-12-12",
     99.0
+   ],
+   [
+    "2026-12-13",
+    99.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Ocelové frakční kotouče",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117652,10 +118052,14 @@
    [
     "2026-12-12",
     671.0
+   ],
+   [
+    "2026-12-13",
+    671.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský bumper kotouč 5 - 25 kg, černý - 2. JAKOST",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117692,6 +118096,10 @@
    [
     "2026-12-12",
     671.0
+   ],
+   [
+    "2026-12-13",
+    671.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -117704,7 +118112,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/2487-4_bumper-kotouc-5--10--15--20--25-kg-cerny.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS BBR 5 - 25 kg, černý",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117741,10 +118149,14 @@
    [
     "2026-12-12",
     2799.0
+   ],
+   [
+    "2026-12-13",
+    2799.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský bumper kotouč HMS HTBR 25 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117781,10 +118193,14 @@
    [
     "2026-12-12",
     1389.0
+   ],
+   [
+    "2026-12-13",
+    1389.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS BBR 15 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117821,10 +118237,14 @@
    [
     "2026-12-12",
     2199.0
+   ],
+   [
+    "2026-12-13",
+    2199.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS BBR 25 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117861,10 +118281,14 @@
    [
     "2026-12-12",
     679.0
+   ],
+   [
+    "2026-12-13",
+    679.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS BBR 5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117901,10 +118325,14 @@
    [
     "2026-12-12",
     139.0
+   ],
+   [
+    "2026-12-13",
+    139.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS TOH01 1,25 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117941,10 +118369,14 @@
    [
     "2026-12-12",
     249.0
+   ],
+   [
+    "2026-12-13",
+    249.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS TOH02 2,5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -117981,10 +118413,14 @@
    [
     "2026-12-12",
     139.0
+   ],
+   [
+    "2026-12-13",
+    139.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS TOX01 1,25 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118021,10 +118457,14 @@
    [
     "2026-12-12",
     249.0
+   ],
+   [
+    "2026-12-13",
+    249.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS TOX02 2,5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118061,6 +118501,10 @@
    [
     "2026-12-12",
     499.0
+   ],
+   [
+    "2026-12-13",
+    499.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -118071,7 +118515,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/5225-3_olympijsky-kotouc-hms-tox05-5-kg.jpg?ff=1&x=1024&y=768&q=85&ts=5f07a28b&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS TOX05 5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118108,10 +118552,14 @@
    [
     "2026-12-12",
     990.0
+   ],
+   [
+    "2026-12-13",
+    990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS TOX10 10 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118148,6 +118596,10 @@
    [
     "2026-12-12",
     1490.0
+   ],
+   [
+    "2026-12-13",
+    1490.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -118158,7 +118610,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/5231-3_olympijsky-kotouc-hms-tox15-15-kg.jpg?ff=1&x=1024&y=768&q=85&ts=5f07a28d&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS TOX15 15 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118195,10 +118647,14 @@
    [
     "2026-12-12",
     1990.0
+   ],
+   [
+    "2026-12-13",
+    1990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS TOX20 20 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118235,10 +118691,14 @@
    [
     "2026-12-12",
     2599.0
+   ],
+   [
+    "2026-12-13",
+    2599.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS TOX25 25 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118275,6 +118735,10 @@
    [
     "2026-12-12",
     111.0
+   ],
+   [
+    "2026-12-13",
+    111.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -118285,7 +118749,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/5333-3_olympijsky-kotouc-hms-tri-grip-1-25-kg.jpg?ff=1&x=1024&y=768&q=85&ts=5e740a6c&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS Tri-grip 1,25 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118322,10 +118786,14 @@
    [
     "2026-12-12",
     223.0
+   ],
+   [
+    "2026-12-13",
+    223.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijský kotouč HMS Tri-grip 2,5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118362,10 +118830,14 @@
    [
     "2026-12-12",
     19990.0
+   ],
+   [
+    "2026-12-13",
+    19990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Sada kotoučů trigrip 157,5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118402,10 +118874,14 @@
    [
     "2026-12-12",
     14101.0
+   ],
+   [
+    "2026-12-13",
+    14101.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Sada olympijských kotoučů HMS Tri-grip 157,5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118442,10 +118918,14 @@
    [
     "2026-12-12",
     24990.0
+   ],
+   [
+    "2026-12-13",
+    24990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Sada závodních olympijských kotoučů HMS TBR",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118482,10 +118962,14 @@
    [
     "2026-12-12",
     2691.0
+   ],
+   [
+    "2026-12-13",
+    2691.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Černé bumper kotouče 25 kg - logo TRUESTEEL",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118522,10 +119006,14 @@
    [
     "2026-12-12",
     131.0
+   ],
+   [
+    "2026-12-13",
+    131.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Černé pogumované Tri-Grip kotouče",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118562,10 +119050,14 @@
    [
     "2026-12-12",
     223.0
+   ],
+   [
+    "2026-12-13",
+    223.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Ocelové frakční kotouče 50mm 0,5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118602,10 +119094,14 @@
    [
     "2026-12-12",
     259.0
+   ],
+   [
+    "2026-12-13",
+    259.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Ocelové frakční kotouče 50mm 1,25 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118642,10 +119138,14 @@
    [
     "2026-12-12",
     385.0
+   ],
+   [
+    "2026-12-13",
+    385.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Ocelové frakční kotouče 50mm 1,5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118682,10 +119182,14 @@
    [
     "2026-12-12",
     439.0
+   ],
+   [
+    "2026-12-13",
+    439.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Ocelové frakční kotouče 50mm 2,5 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118722,10 +119226,14 @@
    [
     "2026-12-12",
     1611.0
+   ],
+   [
+    "2026-12-13",
+    1611.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "StrongGear Gumové Odhazovací Bumper Kotouče 15 kg – 50 mm logo Truesteel",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118762,10 +119270,14 @@
    [
     "2026-12-12",
     2151.0
+   ],
+   [
+    "2026-12-13",
+    2151.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "StrongGear Gumové Odhazovací Bumper Kotouče 20 kg – 50 mm logo Truesteel",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118802,10 +119314,14 @@
    [
     "2026-12-12",
     2476.0
+   ],
+   [
+    "2026-12-13",
+    2476.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "StrongGear Gumové Odhazovací Bumper Kotouče 25 kg – 50 mm bez loga",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118842,14 +119358,18 @@
    [
     "2026-12-12",
     1251.0
+   ],
+   [
+    "2026-12-13",
+    1251.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "StrongGear Gumové Odhazovací Bumper Kotouče 5 kg – 50 mm logo Truesteel",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
-  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/detail/56239_o666abe88e4d74-cerne-bumper-kotouce-truesteel-5-kg.png?ff=1&x=423&y=318&q=85&ts=689ea160&sg=2175fb9d",
+  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/related/56239_o666abe88e4d74-cerne-bumper-kotouce-truesteel-5-kg.png?ff=1&x=100&y=100&q=85&ts=689ea160&sg=8dda0505",
   "puvodni_cena": null,
   "vypis": "https://www.fubo.cz/cinky-a-zavazi/"
  },
@@ -118882,10 +119402,14 @@
    [
     "2026-12-12",
     1076.0
+   ],
+   [
+    "2026-12-13",
+    1076.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "StrongGear Závodní bumper kotouč gumový 25kg – 50mm",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118922,6 +119446,10 @@
    [
     "2026-12-12",
     15992.0
+   ],
+   [
+    "2026-12-13",
+    15992.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -118935,7 +119463,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/544-13_nastenna-klec-pro-hc-motor-ceske-budejovice-s-cinkovym-setem.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Nástěnná klec 1.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -118972,6 +119500,10 @@
    [
     "2026-12-12",
     19992.0
+   ],
+   [
+    "2026-12-13",
+    19992.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -118982,7 +119514,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/546-7_dvojita-nastenna-posilovaci-klec-modra.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Nástěnná klec 2.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119019,6 +119551,10 @@
    [
     "2026-12-12",
     27992.0
+   ],
+   [
+    "2026-12-13",
+    27992.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -119029,7 +119565,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/567-7_nastenna-klec-3-0-svetle-seda.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Nástěnná klec 3.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119066,10 +119602,14 @@
    [
     "2026-12-12",
     39992.0
+   ],
+   [
+    "2026-12-13",
+    39992.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Nástěnná klec 4.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119106,6 +119646,10 @@
    [
     "2026-12-12",
     63992.0
+   ],
+   [
+    "2026-12-13",
+    63992.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -119114,7 +119658,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/548-3_nastennna-klec-na-zakazku.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Nástěnná klec 5.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119151,10 +119695,14 @@
    [
     "2026-12-12",
     1912.0
+   ],
+   [
+    "2026-12-13",
+    1912.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Rovná obouruční činka s pevnou vahou, 10 - 50 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119191,6 +119739,10 @@
    [
     "2026-12-12",
     490.0
+   ],
+   [
+    "2026-12-13",
+    490.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -119199,7 +119751,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/detail/46-2_odporove-gumy-vsech-velikosti.jpg?ff=1&x=423&y=318&q=85&ts=5e33d035&sg=2175fb9d"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Odporové gumy - sada na MOBILITU",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119236,6 +119788,10 @@
    [
     "2026-12-12",
     990.0
+   ],
+   [
+    "2026-12-13",
+    990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -119246,7 +119802,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/155-4_odporove-gumy-sada-na-muscle-up.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Odporové gumy - sada na MUSCLE UP",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119283,10 +119839,14 @@
    [
     "2026-12-12",
     790.0
+   ],
+   [
+    "2026-12-13",
+    790.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Odporové gumy - sada na SHYBY",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119323,6 +119883,10 @@
    [
     "2026-12-12",
     790.0
+   ],
+   [
+    "2026-12-13",
+    790.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -119331,7 +119895,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/314_universal4.png?ff=1&x=1024&y=768&q=85&ts=5f05a8ba&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Odporové gumy - sada UNIVERSAL",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119368,10 +119932,14 @@
    [
     "2026-12-12",
     756.0
+   ],
+   [
+    "2026-12-13",
+    756.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Posilovací gumy - sada",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119408,10 +119976,14 @@
    [
     "2026-12-12",
     1062.0
+   ],
+   [
+    "2026-12-13",
+    1062.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Sada 6 posilovacích gum",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119448,10 +120020,14 @@
    [
     "2026-12-12",
     2490.0
+   ],
+   [
+    "2026-12-13",
+    2490.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Dřevěná osa",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119488,10 +120064,14 @@
    [
     "2026-12-12",
     129.0
+   ],
+   [
+    "2026-12-13",
+    129.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Foam 45 obal na osu",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119528,10 +120108,14 @@
    [
     "2026-12-12",
     4480.0
+   ],
+   [
+    "2026-12-13",
+    4480.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Hex Trap bar RS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119568,10 +120152,14 @@
    [
     "2026-12-12",
     1750.0
+   ],
+   [
+    "2026-12-13",
+    1750.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Lomená olympijská osa HMS PREMIUM GOL160 120 cm x 50 mm",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119608,6 +120196,10 @@
    [
     "2026-12-12",
     207.0
+   ],
+   [
+    "2026-12-13",
+    207.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -119618,7 +120210,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/5342-3_ochrana-vzperacske-tyce-wnk01-hms.jpg?ff=1&x=1024&y=768&q=85&ts=5e740a6e&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Ochrana vzpěračské tyče WNK01 HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119655,6 +120247,10 @@
    [
     "2026-12-12",
     191.0
+   ],
+   [
+    "2026-12-13",
+    191.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -119665,7 +120261,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/5348-3_ochrana-vzperacske-tyce-wnk02-hms.jpg?ff=1&x=1024&y=768&q=85&ts=5e740a6f&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Ochrana vzpěračské tyče WNK02 HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119702,10 +120298,14 @@
    [
     "2026-12-12",
     280.0
+   ],
+   [
+    "2026-12-13",
+    280.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Ochrana vzpěračské tyče WNK03 HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119742,10 +120342,14 @@
    [
     "2026-12-12",
     295.0
+   ],
+   [
+    "2026-12-13",
+    295.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Ochrana vzpěračské tyče WNK04 HMS - 2.jakost",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119782,10 +120386,14 @@
    [
     "2026-12-12",
     246.0
+   ],
+   [
+    "2026-12-13",
+    246.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Ochrana vzpěračské tyče WNK04 HMS",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119822,10 +120430,14 @@
    [
     "2026-12-12",
     2615.0
+   ],
+   [
+    "2026-12-13",
+    2615.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijská obouruční osa HMS GOP220 220 cm x 50 mm",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119862,10 +120474,14 @@
    [
     "2026-12-12",
     2990.0
+   ],
+   [
+    "2026-12-13",
+    2990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijská obouruční osa Home GOP220H 220 cm x 50 mm",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119902,10 +120518,14 @@
    [
     "2026-12-12",
     1449.0
+   ],
+   [
+    "2026-12-13",
+    1449.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijská osa HMS GOP 120 cm x 50 mm",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119942,10 +120562,14 @@
    [
     "2026-12-12",
     1899.0
+   ],
+   [
+    "2026-12-13",
+    1899.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijská osa HMS GOP 150 cm x 50 mm",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -119982,14 +120606,18 @@
    [
     "2026-12-12",
     1990.0
+   ],
+   [
+    "2026-12-13",
+    1990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijská osa HMS GOP 180 cm x 50 mm",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
-  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/related/5315_olympijska-osa-hms-gop-180-cm-x-50-mm.jpg?ff=1&x=100&y=100&q=85&ts=5e740a68&sg=8dda0505",
+  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/detail/5315_olympijska-osa-hms-gop-180-cm-x-50-mm.jpg?ff=1&x=423&y=318&q=85&ts=5e740a68&sg=2175fb9d",
   "puvodni_cena": 2589.0,
   "vypis": "https://www.fubo.cz/cinky-a-zavazi/"
  },
@@ -120022,10 +120650,14 @@
    [
     "2026-12-12",
     4249.0
+   ],
+   [
+    "2026-12-13",
+    4249.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijská osa HMS PREMIUM GO685 220 cm x 50 mm",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120062,10 +120694,14 @@
    [
     "2026-12-12",
     4932.0
+   ],
+   [
+    "2026-12-13",
+    4932.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Olympijská osa Weightlifting Bar 2200/50 mm bez středového vroubkování",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120102,10 +120738,14 @@
    [
     "2026-12-12",
     71.0
+   ],
+   [
+    "2026-12-13",
+    71.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Pružinové uzávěry na osu HMS ZGS25 - pár",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120142,10 +120782,14 @@
    [
     "2026-12-12",
     79.0
+   ],
+   [
+    "2026-12-13",
+    79.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Pružinové uzávěry na osu HMS ZGS30 - pár",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120182,6 +120826,10 @@
    [
     "2026-12-12",
     367.0
+   ],
+   [
+    "2026-12-13",
+    367.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -120192,7 +120840,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/5336-3_rukojet-na-osu-hms-fg01.jpg?ff=1&x=1024&y=768&q=85&ts=5e740a6c&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "RUKOJEŤ NA OSU HMS FG01",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120229,10 +120877,14 @@
    [
     "2026-12-12",
     297.0
+   ],
+   [
+    "2026-12-13",
+    297.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Rukojeť na osu HMS FG02 červená",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120269,10 +120921,14 @@
    [
     "2026-12-12",
     297.0
+   ],
+   [
+    "2026-12-13",
+    297.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Rukojeť na osu HMS FG02 modrá",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120309,6 +120965,10 @@
    [
     "2026-12-12",
     207.0
+   ],
+   [
+    "2026-12-13",
+    207.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -120319,7 +120979,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/5339-3_rukojet-na-osu-hms-fr01.jpg?ff=1&x=1024&y=768&q=85&ts=5e740a6d&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "RUKOJEŤ NA OSU HMS FR01",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120356,10 +121016,14 @@
    [
     "2026-12-12",
     522.0
+   ],
+   [
+    "2026-12-13",
+    522.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Rychlouzávěry na činku hliníkové 50 mm",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120396,10 +121060,14 @@
    [
     "2026-12-12",
     3699.0
+   ],
+   [
+    "2026-12-13",
+    3699.0
    ]
   ],
   "dostupnost": "Momentálně nedostupné",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Safety Squat bar 2200/50 mm Úhel rukojetí 15°",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120436,10 +121104,14 @@
    [
     "2026-12-12",
     1625.0
+   ],
+   [
+    "2026-12-13",
+    1625.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "StrongGear EZ lomená osa",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120476,10 +121148,14 @@
    [
     "2026-12-12",
     319.0
+   ],
+   [
+    "2026-12-13",
+    319.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "UZÁVĚR NA OLYMPÍJSKOU OSU HMS ZG1000B",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120516,10 +121192,14 @@
    [
     "2026-12-12",
     319.0
+   ],
+   [
+    "2026-12-13",
+    319.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "UZÁVĚR NA OLYMPÍJSKOU OSU HMS ZG1000R",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120556,10 +121236,14 @@
    [
     "2026-12-12",
     255.0
+   ],
+   [
+    "2026-12-13",
+    255.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Uzávěry na olympijskou osu HMS ZG1000R červené",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120596,6 +121280,10 @@
    [
     "2026-12-12",
     7904.0
+   ],
+   [
+    "2026-12-13",
+    7904.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -120610,7 +121298,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/46355-7_e5668376f32e656b3b4f55e52e77d2e0-maly.jpg?ff=1&x=1024&y=768&q=85&ts=642634ef&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Deadlift bar - nerezová ocel",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120647,6 +121335,10 @@
    [
     "2026-12-12",
     3832.0
+   ],
+   [
+    "2026-12-13",
+    3832.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -120658,7 +121350,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/2802-3_d316d55cce76214c59f9236a01407b1f.png?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Krátká olympijská osa",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120695,10 +121387,14 @@
    [
     "2026-12-12",
     1592.0
+   ],
+   [
+    "2026-12-13",
+    1592.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Pegboard - Power grip",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120735,6 +121431,10 @@
    [
     "2026-12-12",
     2490.0
+   ],
+   [
+    "2026-12-13",
+    2490.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -120749,7 +121449,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/19791-6_rovna-fitness-lavice-fubo.jpg?ff=1&x=1024&y=768&q=85&ts=6065988b&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Rovná fitness lavice FUBO",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120786,6 +121486,10 @@
    [
     "2026-12-12",
     21592.0
+   ],
+   [
+    "2026-12-13",
+    21592.0
    ]
   ],
   "dostupnost": "PŘEDOBJEDNÁVKA",
@@ -120796,7 +121500,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/542-7_silova-klec-na-drepy-modra.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Silová klec 1.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120833,6 +121537,10 @@
    [
     "2026-12-12",
     3192.0
+   ],
+   [
+    "2026-12-13",
+    3192.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -120844,7 +121552,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/27006_hhhhh.jpg?ff=1&x=1024&y=768&q=85&ts=60fa73ab&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Držák na osy - 9 Tiers Gun Bar",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120881,10 +121589,14 @@
    [
     "2026-12-12",
     1899.0
+   ],
+   [
+    "2026-12-13",
+    1899.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Stojany pod velkou činku MARBO MH-S001",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120921,10 +121633,14 @@
    [
     "2026-12-12",
     1999.0
+   ],
+   [
+    "2026-12-13",
+    1999.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Stojany pod velkou činku MARBO MH-S202",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -120961,6 +121677,10 @@
    [
     "2026-12-12",
     4990.0
+   ],
+   [
+    "2026-12-13",
+    4990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -120975,7 +121695,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/3306-17_stojany-pod-velkou-cinku-se-zarazkami-marbo-ms-s104.jpg?ff=1&x=1024&y=768&q=85&ts=5e72b6ea&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Stojany pod velkou činku se zarážkami MARBO MS-S104",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121012,10 +121732,14 @@
    [
     "2026-12-12",
     3990.0
+   ],
+   [
+    "2026-12-13",
+    3990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Stojany pod velkou činku se zarážkami MARBO MS-S105",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121052,6 +121776,10 @@
    [
     "2026-12-12",
     2990.0
+   ],
+   [
+    "2026-12-13",
+    2990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -121066,7 +121794,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/3303-17_stojany-pod-velkou-cinku-se-zarazkami-marbo-ms-s108.jpg?ff=1&x=1024&y=768&q=85&ts=5e72b6d9&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Stojany pod velkou činku se zarážkami MARBO MS-S108",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121103,10 +121831,14 @@
    [
     "2026-12-12",
     3992.0
+   ],
+   [
+    "2026-12-13",
+    3992.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Stojan na kotouče - FUBO",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121143,6 +121875,10 @@
    [
     "2026-12-12",
     7990.0
+   ],
+   [
+    "2026-12-13",
+    7990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -121151,7 +121887,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/54472-1_screenshot-2025-02-27-at-13-11-09-lmx39-1-crossmaxx-strongman-log-bar-lifemaxx.png?ff=1&x=1024&y=768&q=85&ts=67c05666&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "LMX39.1 Crossmaxx® Strongman Log bar",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121188,10 +121924,14 @@
    [
     "2026-12-12",
     490.0
+   ],
+   [
+    "2026-12-13",
+    490.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Sidea - Macebell",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121228,6 +121968,10 @@
    [
     "2026-12-12",
     14392.0
+   ],
+   [
+    "2026-12-13",
+    14392.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -121237,7 +121981,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/1728-1_zavesna-konstrukce-na-trx.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Závěsná konstrukce na TRX",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121274,10 +122018,14 @@
    [
     "2026-12-12",
     499.0
+   ],
+   [
+    "2026-12-13",
+    499.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "UZÁVĚR NA OLYMPÍJSKOU OSU - hliníkový",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121314,10 +122062,14 @@
    [
     "2026-12-12",
     269.0
+   ],
+   [
+    "2026-12-13",
+    269.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Uzávěr na olympijskou osu ZG1000",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121354,10 +122106,14 @@
    [
     "2026-12-12",
     8615.0
+   ],
+   [
+    "2026-12-13",
+    8615.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Jednoduchá hrazda",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121394,6 +122150,10 @@
    [
     "2026-12-12",
     235.0
+   ],
+   [
+    "2026-12-13",
+    235.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -121406,7 +122166,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/51252-5_1kg-3-1024x1024-95bd0ed9-8b1c-4b57-8159-82b3687fb050-1024x1024.jpg?ff=1&x=1024&y=768&q=85&ts=65cdfd06&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "2. jakost Frakční kotouče - ThornFit",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121443,6 +122203,10 @@
    [
     "2026-12-12",
     250.0
+   ],
+   [
+    "2026-12-13",
+    250.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -121454,7 +122218,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/47935-3_mfk-03--4.png?ff=1&x=1024&y=768&q=85&ts=6479b042&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "2. JAKOST - MFK03 PODLOŽKA S OKY HMS PREMIUM červená",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121491,10 +122255,14 @@
    [
     "2026-12-12",
     250.0
+   ],
+   [
+    "2026-12-13",
+    250.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "2. JAKOST - MFK03 PODLOŽKA S OKY HMS PREMIUM zelená",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121531,10 +122299,14 @@
    [
     "2026-12-12",
     311.0
+   ],
+   [
+    "2026-12-13",
+    311.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "2. JAKOST Podložka pro jógu HMS YM07 zelená",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121571,10 +122343,14 @@
    [
     "2026-12-12",
     1190.0
+   ],
+   [
+    "2026-12-13",
+    1190.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "2. JAKOST Slantboard - FUBO",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121611,10 +122387,14 @@
    [
     "2026-12-12",
     349.0
+   ],
+   [
+    "2026-12-13",
+    349.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "3 mini odporové gumy pro ženy",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121651,6 +122431,10 @@
    [
     "2026-12-12",
     279.0
+   ],
+   [
+    "2026-12-13",
+    279.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -121664,7 +122448,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/7703-14_3-posilovaci-gumy-s-madlem.jpg?ff=1&x=1024&y=768&q=85&ts=5fcd755b&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "3 posilovací gumy s madlem",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121701,10 +122485,14 @@
    [
     "2026-12-12",
     328.0
+   ],
+   [
+    "2026-12-13",
+    328.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "3M Brýle blokující 100% modrého světla",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121741,6 +122529,10 @@
    [
     "2026-12-12",
     845.0
+   ],
+   [
+    "2026-12-13",
+    845.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -121750,7 +122542,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/42276-1_4x-sada-na-preskoky-sp-2-2x-kuzel-s-drzakem-tyc.jpg?ff=1&x=1024&y=768&q=85&ts=637485a5&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "4x sada na přeskoky SP-2 2x kužel s držákem + tyč",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121787,6 +122579,10 @@
    [
     "2026-12-12",
     99.0
+   ],
+   [
+    "2026-12-13",
+    99.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -121796,11 +122592,11 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/25794-2_lll.jpg?ff=1&x=1024&y=768&q=85&ts=60c70d97&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "AB Roller Pro New posilovací kolečko",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
-  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/related/25794_l.jpg?ff=1&x=100&y=100&q=85&ts=60c70d29&sg=8dda0505",
+  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/25794_l.jpg?ff=1&x=1024&y=768&q=85&ts=60c70d29&sg=161563f2",
   "puvodni_cena": 245.0,
   "vypis": "https://www.fubo.cz/vyprodej-skladu/"
  },
@@ -121833,10 +122629,14 @@
    [
     "2026-12-12",
     883.0
+   ],
+   [
+    "2026-12-13",
+    883.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Adaptér ke kladce HMS UW17B",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121873,10 +122673,14 @@
    [
     "2026-12-12",
     671.0
+   ],
+   [
+    "2026-12-13",
+    671.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Adaptér ke kladce HMS UW18",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121913,10 +122717,14 @@
    [
     "2026-12-12",
     674.0
+   ],
+   [
+    "2026-12-13",
+    674.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Adaptér ke kladce HMS UW30",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -121953,6 +122761,10 @@
    [
     "2026-12-12",
     151.0
+   ],
+   [
+    "2026-12-13",
+    151.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -121963,7 +122775,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/5384-3_adapter-ke-kladce-hms-uwc32.jpg?ff=1&x=1024&y=768&q=85&ts=5e740a77&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Adaptér ke kladce HMS UWC32",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122000,10 +122812,14 @@
    [
     "2026-12-12",
     245.0
+   ],
+   [
+    "2026-12-13",
+    245.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Advance 70 hrazda do dveří",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122040,10 +122856,14 @@
    [
     "2026-12-12",
     494.0
+   ],
+   [
+    "2026-12-13",
+    494.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "AGILITY HEX ŽEBŘÍK HMS SKR06",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122080,10 +122900,14 @@
    [
     "2026-12-12",
     500.0
+   ],
+   [
+    "2026-12-13",
+    500.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Arm blaster - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122120,10 +122944,14 @@
    [
     "2026-12-12",
     295.0
+   ],
+   [
+    "2026-12-13",
+    295.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Bandáž loketní - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122160,10 +122988,14 @@
    [
     "2026-12-12",
     495.0
+   ],
+   [
+    "2026-12-13",
+    495.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Bandáže kolenní Hard core (2,5 m) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122200,6 +123032,10 @@
    [
     "2026-12-12",
     445.0
+   ],
+   [
+    "2026-12-13",
+    445.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122208,7 +123044,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/30648-1_dff.jpg?ff=1&x=1024&y=768&q=85&ts=6196727c&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Bandáže kolenní Hard core 1,9 m - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122245,10 +123081,14 @@
    [
     "2026-12-12",
     500.0
+   ],
+   [
+    "2026-12-13",
+    500.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Bandáže kolenní - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122285,6 +123125,10 @@
    [
     "2026-12-12",
     145.0
+   ],
+   [
+    "2026-12-13",
+    145.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122293,7 +123137,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/34276_bandaze-zapesti-titanus-sbo.jpg?ff=1&x=1024&y=768&q=85&ts=625ffb5a&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Bandáže zápěstí (černá/bílá) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122330,6 +123174,10 @@
    [
     "2026-12-12",
     145.0
+   ],
+   [
+    "2026-12-13",
+    145.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122339,7 +123187,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/30642-2_weee.jpg?ff=1&x=1024&y=768&q=85&ts=61966f76&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Bandáže zápěstí (černá/červená) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122376,10 +123224,14 @@
    [
     "2026-12-12",
     145.0
+   ],
+   [
+    "2026-12-13",
+    145.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Bandáže zápěstí (červený maskáč) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122416,6 +123268,10 @@
    [
     "2026-12-12",
     145.0
+   ],
+   [
+    "2026-12-13",
+    145.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122424,7 +123280,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/34282_titanus-bandaze-zapesti-modry-maskac.jpg?ff=1&x=1024&y=768&q=85&ts=625ffc69&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Bandáže zápěstí (modrý maskáč) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122461,10 +123317,14 @@
    [
     "2026-12-12",
     395.0
+   ],
+   [
+    "2026-12-13",
+    395.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Bandáže zápěstí Hard (červená/žlutá) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122501,6 +123361,10 @@
    [
     "2026-12-12",
     395.0
+   ],
+   [
+    "2026-12-13",
+    395.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122510,7 +123374,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/33355_titanus-fitness-opasek-nylonovy-sire-20-cm--2.jpg?ff=1&x=1024&y=768&q=85&ts=620b8560&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Fitness opasek nylonový (černá) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122547,6 +123411,10 @@
    [
     "2026-12-12",
     695.0
+   ],
+   [
+    "2026-12-13",
+    695.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122557,11 +123425,11 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/35119-2_fitness-opasek-s-gravirovanou-pakovou-prezkou-10-8-modry--3.jpg?ff=1&x=1024&y=768&q=85&ts=632422aa&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Fitness Opasek s gravírovanou pákovou přezkou (modrá) 10/8 - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
-  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/detail/35119_fitness-opasek-s-gravirovanou-pakovou-prezkou-10-8-modry--1.jpg?ff=1&x=423&y=318&q=85&ts=632422a9&sg=2175fb9d",
+  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/related/35119_fitness-opasek-s-gravirovanou-pakovou-prezkou-10-8-modry--1.jpg?ff=1&x=100&y=100&q=85&ts=632422a9&sg=8dda0505",
   "puvodni_cena": 1390.0,
   "vypis": "https://www.fubo.cz/vyprodej-skladu/"
  },
@@ -122594,6 +123462,10 @@
    [
     "2026-12-12",
     695.0
+   ],
+   [
+    "2026-12-13",
+    695.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122604,7 +123476,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/40356-3_fitness-opasek-s-gravirovanou-pakovou-prezkou-modry--3.jpg?ff=1&x=1024&y=768&q=85&ts=632421c0&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Fitness Opasek s gravírovanou pákovou přezkou (modrá)  - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122641,6 +123513,10 @@
    [
     "2026-12-12",
     695.0
+   ],
+   [
+    "2026-12-13",
+    695.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122649,7 +123525,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/40365_fitness-opasek-s-pakovou-prezkou-cerna-titanus--1.jpg?ff=1&x=1024&y=768&q=85&ts=63245ed2&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Fitness opasek s pákovou přezkou (černá)  - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122686,6 +123562,10 @@
    [
     "2026-12-12",
     695.0
+   ],
+   [
+    "2026-12-13",
+    695.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122695,7 +123575,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/35128_normal-2.jpg?ff=1&x=1024&y=768&q=85&ts=6298bac2&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Fitness opasek s pákovou přezkou (modrá) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122732,6 +123612,10 @@
    [
     "2026-12-12",
     695.0
+   ],
+   [
+    "2026-12-13",
+    695.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122740,11 +123624,11 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/30639-1_qww.jpg?ff=1&x=1024&y=768&q=85&ts=61966e7b&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Fitness opasek s pákovou přezkou 10/8 (černá) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
-  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/related/30639_qw.jpg?ff=1&x=100&y=100&q=85&ts=61966e79&sg=8dda0505",
+  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/30639_qw.jpg?ff=1&x=1024&y=768&q=85&ts=61966e79&sg=161563f2",
   "puvodni_cena": 1390.0,
   "vypis": "https://www.fubo.cz/vyprodej-skladu/"
  },
@@ -122777,6 +123661,10 @@
    [
     "2026-12-12",
     645.0
+   ],
+   [
+    "2026-12-13",
+    645.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122786,7 +123674,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/30651-2_uii.jpg?ff=1&x=1024&y=768&q=85&ts=61967331&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Fitness opasek s pákovou přezkou 10/8 (červená) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122823,6 +123711,10 @@
    [
     "2026-12-12",
     695.0
+   ],
+   [
+    "2026-12-13",
+    695.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122832,7 +123724,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/35125-2_ales-lamka-fitness-opasek-s-pakovou-prezkou-10-8--modra-titanus.jpg?ff=1&x=1024&y=768&q=85&ts=6298b89f&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Fitness opasek s pákovou přezkou 10/8 (modrá) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122869,10 +123761,14 @@
    [
     "2026-12-12",
     395.0
+   ],
+   [
+    "2026-12-13",
+    395.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Holenní chrániče - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122909,6 +123805,10 @@
    [
     "2026-12-12",
     160.0
+   ],
+   [
+    "2026-12-13",
+    160.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122918,7 +123818,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/34432-1_trhacky-titanus-cerno-cervene--1.jpg?ff=1&x=1024&y=768&q=85&ts=62611477&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Trhačky (černá/červená) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -122955,6 +123855,10 @@
    [
     "2026-12-12",
     139.0
+   ],
+   [
+    "2026-12-13",
+    139.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -122963,7 +123867,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/35974_trhacky-titanus-cerno-modre--1.jpg?ff=1&x=1024&y=768&q=85&ts=62bce6c5&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Trhačky (černá/modrá) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123000,6 +123904,10 @@
    [
     "2026-12-12",
     160.0
+   ],
+   [
+    "2026-12-13",
+    160.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -123008,7 +123916,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/34429_trhacky-titanus-cerne--1.jpg?ff=1&x=1024&y=768&q=85&ts=6261133c&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Trhačky (černá) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123045,6 +123953,10 @@
    [
     "2026-12-12",
     139.0
+   ],
+   [
+    "2026-12-13",
+    139.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -123055,7 +123967,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/35971-2_trhacky-titanus-cerno-zlute--1.jpg?ff=1&x=1024&y=768&q=85&ts=62bce638&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Trhačky (černá/žlutá) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123092,10 +124004,14 @@
    [
     "2026-12-12",
     125.0
+   ],
+   [
+    "2026-12-13",
+    125.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Trhačky (červená) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123132,10 +124048,14 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Trhačky (maskáč růžová) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123172,6 +124092,10 @@
    [
     "2026-12-12",
     125.0
+   ],
+   [
+    "2026-12-13",
+    125.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -123180,7 +124104,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/36226_trhacky-titanus-modre.jpg?ff=1&x=1024&y=768&q=85&ts=62ddfe5f&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Trhačky (modrá) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123217,10 +124141,14 @@
    [
     "2026-12-12",
     139.0
+   ],
+   [
+    "2026-12-13",
+    139.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Trhačky dvouvrstvé (červená) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123257,10 +124185,14 @@
    [
     "2026-12-12",
     139.0
+   ],
+   [
+    "2026-12-13",
+    139.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Trhačky dvouvrstvé (růžová) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123297,6 +124229,10 @@
    [
     "2026-12-12",
     145.0
+   ],
+   [
+    "2026-12-13",
+    145.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -123305,11 +124241,11 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/34435_trhacky-titanus-s-dvojitou-smickouc-double-loop.jpg?ff=1&x=1024&y=768&q=85&ts=62611588&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Trhačky s Dvojitou Smičkou (Double Loop) - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
-  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/detail/34435_trhacky-titanus-s-dvojitou-smickouc-double-loop.jpg?ff=1&x=423&y=318&q=85&ts=62611588&sg=2175fb9d",
+  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/related/34435_trhacky-titanus-s-dvojitou-smickouc-double-loop.jpg?ff=1&x=100&y=100&q=85&ts=62611588&sg=8dda0505",
   "puvodni_cena": 290.0,
   "vypis": "https://www.fubo.cz/vyprodej-skladu/"
  },
@@ -123342,10 +124278,14 @@
    [
     "2026-12-12",
     450.0
+   ],
+   [
+    "2026-12-13",
+    450.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Aleš Lamka - Zátěžový opasek s řetězem - Titánus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123382,10 +124322,14 @@
    [
     "2026-12-12",
     99.0
+   ],
+   [
+    "2026-12-13",
+    99.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Anatomicky tvarovaná maska na spaní (černá) SATÉN",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123422,10 +124366,14 @@
    [
     "2026-12-12",
     79.0
+   ],
+   [
+    "2026-12-13",
+    79.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Anatomicky tvarovaná maska na spaní (černá) SOFT",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123462,10 +124410,14 @@
    [
     "2026-12-12",
     89.0
+   ],
+   [
+    "2026-12-13",
+    89.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Anatomicky tvarovaná maska na spaní (se vzorem)",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123502,10 +124454,14 @@
    [
     "2026-12-12",
     1490.0
+   ],
+   [
+    "2026-12-13",
+    1490.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Angles90 Athlete Pro - Full set",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123542,10 +124498,14 @@
    [
     "2026-12-12",
     890.0
+   ],
+   [
+    "2026-12-13",
+    890.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Angles90 Athlete Set",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123582,10 +124542,14 @@
    [
     "2026-12-12",
     1990.0
+   ],
+   [
+    "2026-12-13",
+    1990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Angles90 Cable Pulley set",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123622,10 +124586,14 @@
    [
     "2026-12-12",
     790.0
+   ],
+   [
+    "2026-12-13",
+    790.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Angles90 Cable Pulley",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123662,6 +124630,10 @@
    [
     "2026-12-12",
     499.0
+   ],
+   [
+    "2026-12-13",
+    499.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -123675,7 +124647,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/24927-6_angles90-2grips-2straps-007.jpg?ff=1&x=1024&y=768&q=85&ts=60aa5f17&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Angles90 Grip",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123712,10 +124684,14 @@
    [
     "2026-12-12",
     69900.0
+   ],
+   [
+    "2026-12-13",
+    69900.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "TrueRun - nemotorizovaný běžecký pás",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123752,10 +124728,14 @@
    [
     "2026-12-12",
     979.0
+   ],
+   [
+    "2026-12-13",
+    979.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Mikina 300 Violator - černá/červená",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123792,10 +124772,14 @@
    [
     "2026-12-12",
     979.0
+   ],
+   [
+    "2026-12-13",
+    979.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Mikina 302 Violator - černá/červená",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123832,10 +124816,14 @@
    [
     "2026-12-12",
     909.0
+   ],
+   [
+    "2026-12-13",
+    909.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Mikina 305 Violator - černá",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123872,10 +124860,14 @@
    [
     "2026-12-12",
     979.0
+   ],
+   [
+    "2026-12-13",
+    979.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Mikina 308 Violator - černá/žlutá",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123912,10 +124904,14 @@
    [
     "2026-12-12",
     966.0
+   ],
+   [
+    "2026-12-13",
+    966.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Mikina 316 Violator - černá",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123952,10 +124948,14 @@
    [
     "2026-12-12",
     979.0
+   ],
+   [
+    "2026-12-13",
+    979.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Mikina 318 Violator - černá/žlutá",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -123992,10 +124992,14 @@
    [
     "2026-12-12",
     508.0
+   ],
+   [
+    "2026-12-13",
+    508.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Rag Top 500 - černá",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124032,10 +125036,14 @@
    [
     "2026-12-12",
     508.0
+   ],
+   [
+    "2026-12-13",
+    508.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Rag Top 500 - červená",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124072,10 +125080,14 @@
    [
     "2026-12-12",
     508.0
+   ],
+   [
+    "2026-12-13",
+    508.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Rag Top 500 - modrá",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124112,10 +125124,14 @@
    [
     "2026-12-12",
     508.0
+   ],
+   [
+    "2026-12-13",
+    508.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Rag Top 503 - černá",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124152,10 +125168,14 @@
    [
     "2026-12-12",
     508.0
+   ],
+   [
+    "2026-12-13",
+    508.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Rag Top 506 - černá/bílá",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124192,10 +125212,14 @@
    [
     "2026-12-12",
     508.0
+   ],
+   [
+    "2026-12-13",
+    508.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Rag Top 508 - červená",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124232,10 +125256,14 @@
    [
     "2026-12-12",
     508.0
+   ],
+   [
+    "2026-12-13",
+    508.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Rag Top 508 - modrá",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124272,10 +125300,14 @@
    [
     "2026-12-12",
     419.0
+   ],
+   [
+    "2026-12-13",
+    419.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Tílko 400 - černá",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124312,10 +125344,14 @@
    [
     "2026-12-12",
     419.0
+   ],
+   [
+    "2026-12-13",
+    419.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Tílko 400 - červená",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124352,10 +125388,14 @@
    [
     "2026-12-12",
     419.0
+   ],
+   [
+    "2026-12-13",
+    419.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bizon Gym Tílko 403 - černá/bílá",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124392,10 +125432,14 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BrainMarket brýle blokující 100% modrého a zeleného světla, Greenhorn",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124432,10 +125476,14 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BrainMarket Brýle blokující 100% modrého světla, VENICE",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124472,10 +125520,14 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BrainMarket brýle blokující 15% modrého světla, Slim",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124512,10 +125564,14 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BrainMarket Brýle blokující 15% modrého světla, standard",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124552,10 +125608,14 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BrainMarket brýle blokující 15% modrého světla, Transparent",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124592,10 +125652,14 @@
    [
     "2026-12-12",
     299.0
+   ],
+   [
+    "2026-12-13",
+    299.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BrainMarket brýle blokující 25% modrého světla, Swing",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124632,10 +125696,14 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BrainMarket Brýle blokující 40% modrého světla, PILOT",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124672,10 +125740,14 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BrainMarket Brýle blokující 40% modrého světla, WHITE",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124712,10 +125784,14 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BrainMarket brýle blokující 80% modrého světla, Transparent",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124752,10 +125828,14 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BrainMarket dětské brýle blokující 100% modrého a zeleného světla, Greenhorn junior",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124792,10 +125872,14 @@
    [
     "2026-12-12",
     99.0
+   ],
+   [
+    "2026-12-13",
+    99.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BrainMarket látkový obal na brýle",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124832,10 +125916,14 @@
    [
     "2026-12-12",
     10.0
+   ],
+   [
+    "2026-12-13",
+    10.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "BrainMarket ubrousek z mikrovlákna na čištění brýlí",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124872,14 +125960,18 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Brýle blokující 50% modrého světla, VICTOR BLUECUT 530",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
-  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/detail/28341_ss.jpg?ff=1&x=423&y=318&q=85&ts=6149e09d&sg=2175fb9d",
+  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/related/28341_ss.jpg?ff=1&x=100&y=100&q=85&ts=6149e09d&sg=8dda0505",
   "puvodni_cena": 599.0,
   "vypis": "https://www.fubo.cz/vyprodej-skladu/"
  },
@@ -124912,10 +126004,14 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Brýle blokující 85% modrého světla, standard",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -124952,6 +126048,10 @@
    [
     "2026-12-12",
     539.0
+   ],
+   [
+    "2026-12-13",
+    539.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -124966,7 +126066,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/55246-3_2--jakost-chromovane-cinky-hms-chd03-2-x-3-kg.jpg?ff=1&x=1024&y=768&q=85&ts=687e0b05&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "2. jakost Chromované činky HMS CHD03 2 x 3 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125003,10 +126103,14 @@
    [
     "2026-12-12",
     1529.0
+   ],
+   [
+    "2026-12-13",
+    1529.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Deluxe podložka Tiguar",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125043,6 +126147,10 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -125053,7 +126161,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/10790-2_pokladka-gumove-fitness-podlahy.jpg?ff=1&x=1024&y=768&q=85&ts=5f4cebfe&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Fitness puzzle podlaha 50 x 50 cm, 20, 15, 16 a 10 mm",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125090,6 +126198,10 @@
    [
     "2026-12-12",
     599.0
+   ],
+   [
+    "2026-12-13",
+    599.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -125103,7 +126215,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/11648-4_tiguar-power-bands--2.jpg?ff=1&x=1024&y=768&q=85&ts=5fa2ba4d&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Guma na cvičení Power bands Tiguar",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125140,6 +126252,10 @@
    [
     "2026-12-12",
     1192.0
+   ],
+   [
+    "2026-12-13",
+    1192.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -125150,7 +126266,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/263-3_hexagon-jednorucni-cinky.jpg?ff=1&x=1024&y=768&q=85&ts=5e33d035&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Jednoruční činky",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125187,10 +126303,14 @@
    [
     "2026-12-12",
     690.0
+   ],
+   [
+    "2026-12-13",
+    690.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Jednoruční nakládací činka chrom 15 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125227,10 +126347,14 @@
    [
     "2026-12-12",
     399.0
+   ],
+   [
+    "2026-12-13",
+    399.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Klipy na dioptrické brýle blokující 100% modrého a zeleného světla, Morpheus",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125267,10 +126391,14 @@
    [
     "2026-12-12",
     149.0
+   ],
+   [
+    "2026-12-13",
+    149.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Klipy na dioptrické brýle blokující 80% modrého světla",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125307,10 +126435,14 @@
    [
     "2026-12-12",
     299.0
+   ],
+   [
+    "2026-12-13",
+    299.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Kniha Bez frází 1 - aktualizované vydání 2021",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125347,10 +126479,14 @@
    [
     "2026-12-12",
     299.0
+   ],
+   [
+    "2026-12-13",
+    299.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Kniha Bez frází 2",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125387,10 +126523,14 @@
    [
     "2026-12-12",
     299.0
+   ],
+   [
+    "2026-12-13",
+    299.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Kniha Bez frází 3",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125427,10 +126567,14 @@
    [
     "2026-12-12",
     299.0
+   ],
+   [
+    "2026-12-13",
+    299.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Kniha Bez frází 4",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125467,10 +126611,14 @@
    [
     "2026-12-12",
     399.0
+   ],
+   [
+    "2026-12-13",
+    399.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Kniha Bez frází 5",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125507,10 +126655,14 @@
    [
     "2026-12-12",
     249.0
+   ],
+   [
+    "2026-12-13",
+    249.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Kniha Bez frází a bez jůtubu",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125547,10 +126699,14 @@
    [
     "2026-12-12",
     390.0
+   ],
+   [
+    "2026-12-13",
+    390.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "2. JAKOST - LITINOVÝ KETTLEBELL 8 - 32 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125587,6 +126743,10 @@
    [
     "2026-12-12",
     1090.0
+   ],
+   [
+    "2026-12-13",
+    1090.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -125597,7 +126757,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/26787-3_nf.png?ff=1&x=1024&y=768&q=85&ts=60f12fd4&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Medicinbaly",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125634,10 +126794,14 @@
    [
     "2026-12-12",
     499.0
+   ],
+   [
+    "2026-12-13",
+    499.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Multifunkční závěsný posilovací systém Acra",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125674,10 +126838,14 @@
    [
     "2026-12-12",
     399.0
+   ],
+   [
+    "2026-12-13",
+    399.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "NANO FOOT ROLLER LTE",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125714,10 +126882,14 @@
    [
     "2026-12-12",
     190.0
+   ],
+   [
+    "2026-12-13",
+    190.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Ocelové frakční kotouče",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125754,6 +126926,10 @@
    [
     "2026-12-12",
     1192.0
+   ],
+   [
+    "2026-12-13",
+    1192.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -125765,7 +126941,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/55288-2_6fd477d76609643c61219321b983745c.png?ff=1&x=1024&y=768&q=85&ts=6895bb6f&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "2. JAKOST Ocelové Tri-Grip kotouče",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125802,6 +126978,10 @@
    [
     "2026-12-12",
     3990.0
+   ],
+   [
+    "2026-12-13",
+    3990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -125812,7 +126992,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/43970_ad1e2ac18bfa709803c4d360d7ea1204.png?ff=1&x=1024&y=768&q=85&ts=63e58923&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Posilovací lavice Hip thrust",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125849,6 +127029,10 @@
    [
     "2026-12-12",
     590.0
+   ],
+   [
+    "2026-12-13",
+    590.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -125861,11 +127045,11 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/48517-5_posilovaci-lodni-lano-12-m.jpg?ff=1&x=1024&y=768&q=85&ts=64a6c934&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Posilovací lodní lano 12 m",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
-  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/related/48517_posilovaci-lodni-lano-12-m.jpg?ff=1&x=100&y=100&q=85&ts=64a6c916&sg=8dda0505",
+  "obrazek": "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/detail/48517_posilovaci-lodni-lano-12-m.jpg?ff=1&x=423&y=318&q=85&ts=64a6c916&sg=2175fb9d",
   "puvodni_cena": 990.0,
   "vypis": "https://www.fubo.cz/vyprodej-skladu/"
  },
@@ -125898,6 +127082,10 @@
    [
     "2026-12-12",
     1390.0
+   ],
+   [
+    "2026-12-13",
+    1390.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -125908,7 +127096,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/26766_vvvvv.jpg?ff=1&x=1024&y=768&q=85&ts=60efee99&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Posilovací lodní lano 15m",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125945,6 +127133,10 @@
    [
     "2026-12-12",
     1432.0
+   ],
+   [
+    "2026-12-13",
+    1432.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -125958,7 +127150,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/26784_ttttt.jpg?ff=1&x=1024&y=768&q=85&ts=60f12e40&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Posilovací lodní lano 9m",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -125995,10 +127187,14 @@
    [
     "2026-12-12",
     8990.0
+   ],
+   [
+    "2026-12-13",
+    8990.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Posilovací věž odlehčená HG4000/A",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126035,10 +127231,14 @@
    [
     "2026-12-12",
     1607.0
+   ],
+   [
+    "2026-12-13",
+    1607.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Powerbag 5 - 25 kg Tiguar",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126075,6 +127275,10 @@
    [
     "2026-12-12",
     2990.0
+   ],
+   [
+    "2026-12-13",
+    2990.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -126086,7 +127290,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/13776-1_9432535824dc88b611ab38c10e5cb3ff.png?ff=1&x=1024&y=768&q=85&ts=602d522f&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Rovná fitness lavice StrongGear",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126123,10 +127327,14 @@
    [
     "2026-12-12",
     249.0
+   ],
+   [
+    "2026-12-13",
+    249.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Speed rope švihadlo - ocelové",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126163,10 +127371,14 @@
    [
     "2026-12-12",
     2052.0
+   ],
+   [
+    "2026-12-13",
+    2052.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "StrongGear Bumper ball",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126203,10 +127415,14 @@
    [
     "2026-12-12",
     199.0
+   ],
+   [
+    "2026-12-13",
+    199.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "2. jakost Tatami podlaha 100 x 100 x 2, 3, 4 cm",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126243,10 +127459,14 @@
    [
     "2026-12-12",
     2990.0
+   ],
+   [
+    "2026-12-13",
+    2990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Thicker bar",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126283,10 +127503,14 @@
    [
     "2026-12-12",
     1990.0
+   ],
+   [
+    "2026-12-13",
+    1990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Tiguar držák na balóny",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126323,10 +127547,14 @@
    [
     "2026-12-12",
     502.0
+   ],
+   [
+    "2026-12-13",
+    502.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Tiguar gymnastický míč 55 cm (olivový)",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126363,10 +127591,14 @@
    [
     "2026-12-12",
     819.0
+   ],
+   [
+    "2026-12-13",
+    819.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Tiguar medicinbál 1-4 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126403,10 +127635,14 @@
    [
     "2026-12-12",
     290.0
+   ],
+   [
+    "2026-12-13",
+    290.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Tiguar rychlostní švihadlo SUPERIOR",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126443,6 +127679,10 @@
    [
     "2026-12-12",
     450.0
+   ],
+   [
+    "2026-12-13",
+    450.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -126455,7 +127695,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/47132-5_titanus-damsky-kozeny-opasek-ruzova--5.jpg?ff=1&x=1024&y=768&q=85&ts=643010bb&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "TITANUS dámský kožený opasek",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126492,6 +127732,10 @@
    [
     "2026-12-12",
     345.0
+   ],
+   [
+    "2026-12-13",
+    345.0
    ]
   ],
   "dostupnost": "Skladem",
@@ -126502,7 +127746,7 @@
    "https://cdn.myshoptet.com/usr/www.fubo.cz/user/shop/big/47138-3_titanus-kozeny-opasek-cerny.jpg?ff=1&x=1024&y=768&q=85&ts=6432c7fb&sg=161563f2"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "TITANUS Kožený opasek - černý",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126539,10 +127783,14 @@
    [
     "2026-12-12",
     3490.0
+   ],
+   [
+    "2026-12-13",
+    3490.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Tlustá olympijská osa – Axle Fat bar",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126579,10 +127827,14 @@
    [
     "2026-12-12",
     990.0
+   ],
+   [
+    "2026-12-13",
+    990.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "TRIGGER POINT CHANNEL ROLLER",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126619,10 +127871,14 @@
    [
     "2026-12-12",
     890.0
+   ],
+   [
+    "2026-12-13",
+    890.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "TRIGGER POINT ECO MAT",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126659,10 +127915,14 @@
    [
     "2026-12-12",
     1490.0
+   ],
+   [
+    "2026-12-13",
+    1490.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Závodní ocelové kotouče: 5 - 25 kg",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126699,10 +127959,14 @@
    [
     "2026-12-12",
     22900.0
+   ],
+   [
+    "2026-12-13",
+    22900.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Profesionální vzpěračská platforma, 3x2 m, FUBO",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126739,10 +128003,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bradla",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126779,10 +128047,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Creator 2.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126819,10 +128091,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Creator 3.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126859,10 +128135,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Cube 1.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126899,10 +128179,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Cube 2.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126939,10 +128223,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Cube 3.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -126979,10 +128267,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Cube 4.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127019,10 +128311,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Cube mini",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127059,10 +128355,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Double Cube 1.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127099,10 +128399,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Double Cube 2.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127139,10 +128443,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Double Cube 3.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127179,10 +128487,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Double Cube 4.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127219,10 +128531,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Hexagon 1.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127259,10 +128575,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Hexagon 2.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127299,10 +128619,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Hexagon 3.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127339,10 +128663,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Hrazdová klec 4.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127379,10 +128707,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Mini bradla",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127419,10 +128751,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Ručkovací žebřík",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127459,10 +128795,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Na dotaz",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Thinker 1.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127499,10 +128839,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Trojitá mini hrazda",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127539,10 +128883,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Venkovní hrazda 1.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127579,10 +128927,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Venkovní hrazda 10.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127619,10 +128971,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Venkovní hrazda 11.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127659,10 +129015,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Venkovní hrazda 12.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127699,10 +129059,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Venkovní hrazda 2.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127739,10 +129103,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Venkovní hrazda 3.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127779,10 +129147,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Venkovní hrazda 4.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127819,10 +129191,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Venkovní hrazda 5.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127859,10 +129235,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Venkovní hrazda 6.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127899,10 +129279,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Venkovní hrazda 7.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127939,10 +129323,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Venkovní hrazda 8.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -127979,10 +129367,14 @@
    [
     "2026-12-12",
     1.0
+   ],
+   [
+    "2026-12-13",
+    1.0
    ]
   ],
   "dostupnost": "Skladem",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Venkovní hrazda 9.0",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -128019,10 +129411,14 @@
    [
     "2026-12-12",
     445.0
+   ],
+   [
+    "2026-12-13",
+    445.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Beast zátěžová vesta",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -128059,10 +129455,14 @@
    [
     "2026-12-12",
     4359.0
+   ],
+   [
+    "2026-12-13",
+    4359.0
    ]
   ],
   "dostupnost": "Vyprodáno",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Zátěžová vesta Bushido 30 kg - černá",
   "obchod": "fubo",
   "obchod_nazev": "FUBO",
@@ -130778,7 +132178,7 @@
     3495.0
    ]
   ],
-  "dostupnost": "skladem\n                        9 ks",
+  "dostupnost": "skladem\n                        8 ks",
   "naposledy": "2026-12-13",
   "nazev": "Gorilla Sports Stojan s EZ tyčí + plastovým závažím 35 kg",
   "obchod": "gorillasports",
@@ -133404,7 +134804,7 @@
     1753.0
    ]
   ],
-  "dostupnost": "skladem\n                        7 ks",
+  "dostupnost": "skladem\n                        5 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/48/79388/1622035678-698106-big.jpg",
    "https://img.gorillasports.cz/p/48/79388/1622035678-403137-big.jpg",
@@ -134954,7 +136354,7 @@
     990.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Vodní činka inSPORTline Quabell 8 kg",
   "obchod": "insportline",
@@ -135002,7 +136402,7 @@
     1190.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Posilovací vak s úchopy inSPORTline Fitbag Camu 5 kg",
   "obchod": "insportline",
@@ -135098,7 +136498,7 @@
     2970.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Náramkové hodinky inSPORTline Brayley",
   "obchod": "insportline",
@@ -135146,7 +136546,7 @@
     333.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Ocelový přívěsek W-TEC Exorcis",
   "obchod": "insportline",
@@ -135194,7 +136594,7 @@
     290.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Ocelový přívěsek W-TEC Necroman",
   "obchod": "insportline",
@@ -135242,7 +136642,7 @@
     1490.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Pojízdný stojan na 50 mm kotouče inSPORTline Welo",
   "obchod": "insportline",
@@ -135290,7 +136690,7 @@
     1290.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Posilovací lano WaveRope Battle 35 mm - 12 m - černo-žlutá",
   "obchod": "insportline",
@@ -135330,7 +136730,7 @@
     199.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p572422/Bandáž-zápěstí-WTB04-05.jpg",
    "https://cdn.insportline.eu/product/320x320/TH575_bandaz_zapesti.jpg.webp"
@@ -135383,7 +136783,7 @@
     779.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Dámský podprsenkový top inSPORTline Azareta - černá",
   "obchod": "insportline",
@@ -135431,7 +136831,7 @@
     989.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Dámské legíny inSPORTline Highwaist - černá",
   "obchod": "insportline",
@@ -135503,7 +136903,7 @@
     979.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Dámská mikina inSPORTline Overhoodie - černá",
   "obchod": "insportline",
@@ -135551,7 +136951,7 @@
     779.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Pánské teplákové kraťasy inSPORTline Easystrap - khaki",
   "obchod": "insportline",
@@ -135639,7 +137039,7 @@
     690.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Cyklistický dres inSPORTline Pro Team - černo-červeno-bílá",
   "obchod": "insportline",
@@ -135687,7 +137087,7 @@
     684.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Nastavitelná masážní pomůcka inSPORTline Anavi, 6 násadek",
   "obchod": "insportline",
@@ -135735,7 +137135,7 @@
     2490.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Balanční podložka inSPORTline AeroPeanut",
   "obchod": "insportline",
@@ -135783,7 +137183,7 @@
     1090.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Voděodolný tankvak W-TEC Meadowz",
   "obchod": "insportline",
@@ -135819,7 +137219,7 @@
     2890.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Stojan pro příslušenství inSPORTline AR01 • 4+4 háky, 16 pozic",
   "obchod": "insportline",
@@ -135867,7 +137267,7 @@
     1990.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Dámské moto boty W-TEC Coregia - černá",
   "obchod": "insportline",
@@ -135943,7 +137343,7 @@
     460.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Triko BLACK HEART Air Fighter - černá",
   "obchod": "insportline",
@@ -136135,7 +137535,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - cihlová, vzor oblouk",
   "obchod": "insportline",
@@ -136183,7 +137583,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - šedá, vzor linie",
   "obchod": "insportline",
@@ -136231,7 +137631,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - šedá, vzor oblouk",
   "obchod": "insportline",
@@ -136279,7 +137679,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - zelená, vzor linie",
   "obchod": "insportline",
@@ -136327,7 +137727,7 @@
     469.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Silikonové činky na pilates inSPORTline Silada 2x1 kg",
   "obchod": "insportline",
@@ -136375,7 +137775,7 @@
     719.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Silikonové činky na pilates inSPORTline Silada 2x2 kg",
   "obchod": "insportline",
@@ -136467,7 +137867,7 @@
     549.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Silikonový posilovací kruh na pilates inSPORTline Sirqle 15 cm / 2,25 kg",
   "obchod": "insportline",
@@ -136515,7 +137915,7 @@
     990.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Silikonový posilovací kruh na pilates inSPORTline Sirqle 31 cm / 4,5 kg",
   "obchod": "insportline",
@@ -136563,7 +137963,7 @@
     1090.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Silikonový kettlebell na pilates inSPORTline Siltbel 4,5 kg",
   "obchod": "insportline",
@@ -136699,7 +138099,7 @@
     2390.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Comfolder EVO - antracit",
   "obchod": "insportline",
@@ -136747,7 +138147,7 @@
     2390.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Comfolder EVO - béžová",
   "obchod": "insportline",
@@ -136775,7 +138175,7 @@
     1990.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p729590/Nastavitelná-bradla-inSPORTline-Alticore.jpg"
   ],
@@ -136827,7 +138227,7 @@
     3590.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Masážní pistole s infračerveným světlem inSPORTline Tyronix • 2600 mAh • 1200-3200 rpm • až 16 mm amplituda",
   "obchod": "insportline",
@@ -136875,7 +138275,7 @@
     3190.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Přenosný monitor inSPORTline Nalobis",
   "obchod": "insportline",
@@ -136923,7 +138323,7 @@
     1490.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Multifunkční stativ inSPORTline Vekotris",
   "obchod": "insportline",
@@ -136951,7 +138351,7 @@
     2990.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Mini pilates reformer inSPORTline Levanter",
   "obchod": "insportline",
@@ -136975,7 +138375,7 @@
     490.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Rotana inSPORTline Magnetic Play • 36,5 cm - černá",
   "obchod": "insportline",
@@ -136999,7 +138399,7 @@
     490.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Rotana inSPORTline Magnetic Play • 36,5 cm - modrá",
   "obchod": "insportline",
@@ -137023,7 +138423,7 @@
     490.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Rotana inSPORTline Magnetic Play • 36,5 cm - růžová",
   "obchod": "insportline",
@@ -137131,7 +138531,7 @@
     189.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Ponožky na pilates inSPORTline Charapea - bílá",
   "obchod": "insportline",
@@ -137179,7 +138579,7 @@
     189.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Ponožky na pilates inSPORTline Charapea - černá",
   "obchod": "insportline",
@@ -137371,7 +138771,7 @@
     2990.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Oquiler - růžová",
   "obchod": "insportline",
@@ -137419,7 +138819,7 @@
     2990.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Oquiler - zeleno-modrá",
   "obchod": "insportline",
@@ -137621,7 +139021,7 @@
     299.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Doplněk stravy inSPORTline TripleAmino, 90 kapslí • L-Arginin, L-Ornitin, L-Lysin",
   "obchod": "insportline",
@@ -137669,7 +139069,7 @@
     289.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Doplněk stravy inSPORTline Citrulin Malát, 300g • 5g/porce",
   "obchod": "insportline",
@@ -137717,7 +139117,7 @@
     229.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Doplněk stravy inSPORTline Black Seed, 90 kapslí • 500mg extraktu/kapsle",
   "obchod": "insportline",
@@ -137765,7 +139165,7 @@
     249.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Doplněk stravy inSPORTline FocusNow, 90 kapslí • 130mg extraktu ženšenu/kapsle",
   "obchod": "insportline",
@@ -137813,7 +139213,7 @@
     279.0
    ]
   ],
-  "dostupnost": "skladem – 15.12.  u Vás",
+  "dostupnost": "skladem – 16.12.  u Vás",
   "naposledy": "2026-12-13",
   "nazev": "Doplněk stravy inSPORTline Milk Thistle, 90 kapslí • 500mg extraktu/kapsle",
   "obchod": "insportline",
@@ -146993,7 +148393,7 @@
     1290.0
    ]
   ],
-  "dostupnost": "V ČR vyprodáno, dostupné od 31.01.2027",
+  "dostupnost": "Skladem",
   "naposledy": "2026-12-13",
   "nazev": "Jednoruční nakládací činka TRINFIT 30 mm 15 kg",
   "obchod": "trinfit",
@@ -147761,7 +149161,7 @@
     89.0
    ]
   ],
-  "dostupnost": "V ČR vyprodáno, dostupné od 22.12.2026",
+  "dostupnost": "Skladem",
   "naposledy": "2026-12-13",
   "nazev": "Kotouč cementový TRINFIT 2,5 kg / 30 mm",
   "obchod": "trinfit",
@@ -160502,6 +161902,10 @@
    [
     "2026-12-12",
     2784.0
+   ],
+   [
+    "2026-12-13",
+    2784.0
    ]
   ],
   "dostupnost": "",
@@ -160509,7 +161913,7 @@
    "https://getstronger.s8.cdn-upgates.com/_cache/e/5/e52d6a14c744470c0ce96306f4227877-bezpecnostni-ramena-2-jakost-2.webp"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bezpečnostní ramena na činku - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -160550,6 +161954,10 @@
    [
     "2026-12-12",
     688.0
+   ],
+   [
+    "2026-12-13",
+    688.0
    ]
   ],
   "dostupnost": "",
@@ -160557,7 +161965,7 @@
    "https://getstronger.s8.cdn-upgates.com/_cache/2/1/21801e9a413de2e04af795662a9f5d38-druhajakostbarevne.png"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Bumper Kotouče - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -160902,6 +162310,10 @@
    [
     "2026-12-12",
     8330.0
+   ],
+   [
+    "2026-12-13",
+    8330.0
    ]
   ],
   "dostupnost": "",
@@ -160909,7 +162321,7 @@
    "https://getstronger.s8.cdn-upgates.com/_cache/4/f/4f551fbd06b474d1d7e7d743d5f80883-stronger-squat-stand.png"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Dřepovací stojan - Stronger Squat Stand - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -161734,6 +163146,10 @@
    [
     "2026-12-12",
     7584.0
+   ],
+   [
+    "2026-12-13",
+    7584.0
    ]
   ],
   "dostupnost": "",
@@ -161741,7 +163157,7 @@
    "https://getstronger.s8.cdn-upgates.com/_cache/9/f/9f0c1d88b7d90d16c04a9d925382cc5a-stronggear-polohovaci-lavice.webp"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Polohovací fitness lavice na cvičení - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -161782,6 +163198,10 @@
    [
     "2026-12-12",
     9385.0
+   ],
+   [
+    "2026-12-13",
+    9385.0
    ]
   ],
   "dostupnost": "",
@@ -161789,7 +163209,7 @@
    "https://getstronger.s8.cdn-upgates.com/_cache/5/a/5ad5af807d73f27875fe5062cd6a197f-polohovatelna-lavice-na-cviceni-beast.webp"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Polohovatelná lavice na cvičení Beast - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -161930,10 +163350,14 @@
    [
     "2026-12-12",
     288.0
+   ],
+   [
+    "2026-12-13",
+    288.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Posilovací podložka - Ab mat",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -162166,10 +163590,14 @@
    [
     "2026-12-12",
     3220.0
+   ],
+   [
+    "2026-12-13",
+    3220.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Samostojná hrazda Power Tower - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -162402,10 +163830,14 @@
    [
     "2026-12-12",
     20234.0
+   ],
+   [
+    "2026-12-13",
+    20234.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "StrongBike Beast - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
@@ -162902,10 +164334,14 @@
    [
     "2026-12-12",
     3920.0
+   ],
+   [
+    "2026-12-13",
+    3920.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-12",
+  "naposledy": "2026-12-13",
   "nazev": "Třípatrový stojan na jednoruční činky 150 cm - 2. JAKOST",
   "obchod": "truesteel",
   "obchod_nazev": "Truesteel",
