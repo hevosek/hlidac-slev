@@ -1,7 +1,7 @@
 {
  "gorillasports": {
   "nazev": "Gorilla Sports",
-  "produktu": 122,
+  "produktu": 121,
   "chyb": 0
  },
  "insportline": {
@@ -16,7 +16,7 @@
  },
  "hopsport": {
   "nazev": "Hop-Sport",
-  "produktu": 219,
+  "produktu": 223,
   "chyb": 0
  },
  "duvlan": {
@@ -31,7 +31,7 @@
  },
  "fitsport": {
   "nazev": "FitSport",
-  "produktu": 547,
+  "produktu": 546,
   "chyb": 0
  },
  "domacifitness": {
@@ -41,8 +41,8 @@
  },
  "truesteel": {
   "nazev": "Truesteel",
-  "produktu": 67,
-  "chyb": 0
+  "produktu": 48,
+  "chyb": 1
  },
  "globalfitness360": {
   "nazev": "360globalfitness",
