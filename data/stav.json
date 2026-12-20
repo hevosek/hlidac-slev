@@ -21,8 +21,8 @@
  },
  "duvlan": {
   "nazev": "Duvlan",
-  "produktu": 0,
-  "chyb": 6
+  "produktu": 173,
+  "chyb": 1
  },
  "fitham": {
   "nazev": "FITHAM",
@@ -31,7 +31,7 @@
  },
  "fitsport": {
   "nazev": "FitSport",
-  "produktu": 546,
+  "produktu": 545,
   "chyb": 0
  },
  "domacifitness": {
@@ -51,8 +51,8 @@
  },
  "fubo": {
   "nazev": "FUBO",
-  "produktu": 0,
-  "chyb": 6
+  "produktu": 350,
+  "chyb": 0
  },
  "alfit": {
   "nazev": "Alfit",
