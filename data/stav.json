@@ -1,12 +1,12 @@
 {
  "gorillasports": {
   "nazev": "Gorilla Sports",
-  "produktu": 119,
+  "produktu": 118,
   "chyb": 0
  },
  "insportline": {
   "nazev": "inSPORTline",
-  "produktu": 71,
+  "produktu": 64,
   "chyb": 0
  },
  "trinfit": {
@@ -41,8 +41,8 @@
  },
  "truesteel": {
   "nazev": "Truesteel",
-  "produktu": 67,
-  "chyb": 0
+  "produktu": 24,
+  "chyb": 1
  },
  "globalfitness360": {
   "nazev": "360globalfitness",
