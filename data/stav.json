@@ -1,7 +1,7 @@
 {
  "gorillasports": {
   "nazev": "Gorilla Sports",
-  "produktu": 116,
+  "produktu": 115,
   "chyb": 0
  },
  "insportline": {
@@ -21,7 +21,7 @@
  },
  "duvlan": {
   "nazev": "Duvlan",
-  "produktu": 173,
+  "produktu": 172,
   "chyb": 1
  },
  "fitham": {
@@ -41,7 +41,7 @@
  },
  "truesteel": {
   "nazev": "Truesteel",
-  "produktu": 68,
+  "produktu": 67,
   "chyb": 0
  },
  "globalfitness360": {
