@@ -7659,6 +7659,26 @@
   "puvodni_cena": 630.0,
   "vypis": "https://hop-sport.cz/akce"
  },
+ "https://hop-sport.cz/kettlebells/litina-cinka-kettlebell-16kg/5902308240452": {
+  "ceny": [
+   [
+    "2026-12-23",
+    895.0
+   ]
+  ],
+  "dostupnost": "",
+  "fotky": [
+   "https://img.hop-sport.cz/94e5b23e-7f43-4a4f-26fc-2812eb8ec500/thumb"
+  ],
+  "fotky_datum": "2026-12-23",
+  "naposledy": "2026-12-23",
+  "nazev": "Litinová činka kettlebell 16kg",
+  "obchod": "hopsport",
+  "obchod_nazev": "Hop-Sport",
+  "obrazek": "https://img.hop-sport.cz/94e5b23e-7f43-4a4f-26fc-2812eb8ec500/deskthumb",
+  "puvodni_cena": 1140.0,
+  "vypis": "https://hop-sport.cz/akce"
+ },
  "https://hop-sport.cz/kettlebells/litina-cinka-kettlebell-24kg/5902308240483": {
   "ceny": [
    [
@@ -7728,10 +7748,14 @@
    [
     "2026-12-16",
     629.0
+   ],
+   [
+    "2026-12-23",
+    629.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-16",
+  "naposledy": "2026-12-23",
   "nazev": "Litinová činka kettlebell 10kg",
   "obchod": "hopsport",
   "obchod_nazev": "Hop-Sport",
@@ -56935,6 +56959,10 @@
    [
     "2026-12-17",
     919.0
+   ],
+   [
+    "2026-12-23",
+    919.0
    ]
   ],
   "dostupnost": "",
@@ -56947,7 +56975,7 @@
    "https://www.cinky-zavazi.cz/User_Files/photos/6058a1ccad8d1hms.krm.20.png"
   ],
   "fotky_datum": "2026-12-16",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Kettlebell HMS nastavitelný 0,6 až 9 kg",
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
@@ -60308,6 +60336,10 @@
    [
     "2026-12-17",
     5209.0
+   ],
+   [
+    "2026-12-23",
+    5244.0
    ]
   ],
   "dostupnost": "",
@@ -60321,7 +60353,7 @@
    "https://www.cinky-zavazi.cz/User_Files/photos/6799f19b08b93stojan.na.8.paru.cinek.hms.str36.rozmery.jpg"
   ],
   "fotky_datum": "2026-12-07",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací stojan Stojan na 8 párů činek HMS STR36",
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
@@ -67546,10 +67578,14 @@
    [
     "2026-12-17",
     6040.0
+   ],
+   [
+    "2026-12-23",
+    6057.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Stojan na velké činky HMS PREMIUM STR05",
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
@@ -71400,6 +71436,10 @@
    [
     "2026-12-17",
     1559.0
+   ],
+   [
+    "2026-12-23",
+    1799.0
    ]
   ],
   "dostupnost": "",
@@ -71414,7 +71454,7 @@
    "https://www.domaci-fitness.cz/User_Files/photos/677e4333c4a54img9.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Zátěžová vesta HMS KOR20 20 kg",
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
@@ -89281,10 +89321,14 @@
    [
     "2026-12-22",
     10950.0
+   ],
+   [
+    "2026-12-23",
+    10950.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Autotrakční lehátko BH FITNESS Zero",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -89365,10 +89409,14 @@
    [
     "2026-12-22",
     6750.0
+   ],
+   [
+    "2026-12-23",
+    6750.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Autotrakční lehátko VIFITO Z70",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -90284,7 +90332,7 @@
     2564.0
    ]
   ],
-  "dostupnost": "skladem",
+  "dostupnost": "BackOrder",
   "naposledy": "2026-12-23",
   "nazev": "Bradla výškově nastavitelná HMS PW30 Pro",
   "obchod": "fitham",
@@ -93650,10 +93698,14 @@
    [
     "2026-12-22",
     17890.0
+   ],
+   [
+    "2026-12-23",
+    17890.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "FITHAM Lavice tlaky rovná - bench press",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -93734,10 +93786,14 @@
    [
     "2026-12-22",
     16910.0
+   ],
+   [
+    "2026-12-23",
+    16910.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "FITHAM Posilovací lavice polohovací PROFI",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -93818,10 +93874,14 @@
    [
     "2026-12-22",
     7600.0
+   ],
+   [
+    "2026-12-23",
+    7600.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "FITHAM Posilovací lavice rovná PROFI",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -93902,10 +93962,14 @@
    [
     "2026-12-22",
     7600.0
+   ],
+   [
+    "2026-12-23",
+    7600.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "FITHAM Posilovací lavice rovná",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -94514,10 +94578,14 @@
    [
     "2026-12-22",
     4360.0
+   ],
+   [
+    "2026-12-23",
+    4360.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "FITHAM Závěsná lavice na žebřiny LUX",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -94598,6 +94666,10 @@
    [
     "2026-12-22",
     24080.0
+   ],
+   [
+    "2026-12-23",
+    24080.0
    ]
   ],
   "dostupnost": "skladem",
@@ -94612,7 +94684,7 @@
    "https://data.fitham.cz/photo/product_large/286823/flow-fitness-dsg100i-60-kg.desktop?1786984624"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "FLOW FITNESS DSG100i 60 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -94693,6 +94765,10 @@
    [
     "2026-12-22",
     34790.0
+   ],
+   [
+    "2026-12-23",
+    34790.0
    ]
   ],
   "dostupnost": "skladem",
@@ -94707,7 +94783,7 @@
    "https://data.fitham.cz/photo/product_large/286806/flow-fitness-dsg200i-90-kg.desktop?1786984622"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "FLOW FITNESS DSG200i 90 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -95790,7 +95866,7 @@
    ],
    [
     "2026-12-23",
-    5499.0
+    4564.0
    ]
   ],
   "dostupnost": "BackOrder",
@@ -104681,7 +104757,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/376592/photo.desktop?1787032341",
   "puvodni_cena": null,
-  "vypis": "https://www.fitham.cz/klece-crossfit/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/klec-na-crossfit-fitham-g24_z19110/": {
   "ceny": [
@@ -106263,10 +106339,14 @@
    [
     "2026-12-22",
     3505.0
+   ],
+   [
+    "2026-12-23",
+    3505.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Lavice s hyperextenzí a opěrou HMS Premium LSR8311",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -106862,10 +106942,14 @@
    [
     "2026-12-22",
     6037.0
+   ],
+   [
+    "2026-12-23",
+    6037.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "MARBO MS-S105 Stojany pod velkou činku",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -107508,6 +107592,10 @@
    [
     "2026-12-22",
     4350.0
+   ],
+   [
+    "2026-12-23",
+    4350.0
    ]
   ],
   "dostupnost": "skladem",
@@ -107522,7 +107610,7 @@
    "https://data.fitham.cz/photo/product_large/317420/multifunkcni-posilovaci-lavice-trinfit-vario-lx5.desktop?1786990862"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Multifunkční posilovací lavice TRINFIT Vario LX5",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -107603,6 +107691,10 @@
    [
     "2026-12-22",
     3950.0
+   ],
+   [
+    "2026-12-23",
+    3950.0
    ]
   ],
   "dostupnost": "skladem",
@@ -107617,7 +107709,7 @@
    "https://data.fitham.cz/photo/product_large/319575/multifunkcni-posilovaci-lavice-vifito-u70.desktop?1786991092"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Multifunkční posilovací lavice VIFITO U70",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -108074,7 +108166,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/375525/photo.desktop?1787032207",
   "puvodni_cena": null,
-  "vypis": "https://www.fitham.cz/multipress/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/multipress-marbo-ms-u105-2-0_z31901/": {
   "ceny": [
@@ -112120,10 +112212,14 @@
    [
     "2026-12-22",
     16840.0
+   ],
+   [
+    "2026-12-23",
+    16840.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Nástěnný sklopný stojan na činku s hrazdou STRENGTHSYSTEM Riot wall mounted",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -120491,10 +120587,14 @@
    [
     "2026-12-22",
     23150.0
+   ],
+   [
+    "2026-12-23",
+    23150.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací konstrukce FITHAM Stojanová konstrukce dřep",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -120575,6 +120675,10 @@
    [
     "2026-12-22",
     5750.0
+   ],
+   [
+    "2026-12-23",
+    5750.0
    ]
   ],
   "dostupnost": "skladem",
@@ -120587,7 +120691,7 @@
    "https://data.fitham.cz/photo/product_large/314161/posilovaci-lavice-bench-press-bh-fitness-multiposition-bench.desktop?1786990109"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press BH FITNESS Multiposition bench",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -120652,6 +120756,10 @@
    [
     "2026-12-22",
     26950.0
+   ],
+   [
+    "2026-12-23",
+    26950.0
    ]
   ],
   "dostupnost": "skladem",
@@ -120666,7 +120774,7 @@
    "https://data.fitham.cz/photo/product_large/315480/posilovaci-lavice-bench-press-bh-fitness-olympic-rack-g510.desktop?1786990651"
   ],
   "fotky_datum": "2026-12-09",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press BH FITNESS Olympic Rack G510",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -120747,6 +120855,10 @@
    [
     "2026-12-22",
     7490.0
+   ],
+   [
+    "2026-12-23",
+    7490.0
    ]
   ],
   "dostupnost": "skladem",
@@ -120761,7 +120873,7 @@
    "https://data.fitham.cz/photo/product_large/399450/posilovaci-lavice-bench-press-hammer-bermuda-xt.desktop?1787037233"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press HAMMER BERMUDA XT",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -120842,10 +120954,14 @@
    [
     "2026-12-22",
     4990.0
+   ],
+   [
+    "2026-12-23",
+    4990.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press HOUSEFIT Nebraska",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -120926,10 +121042,14 @@
    [
     "2026-12-22",
     6037.0
+   ],
+   [
+    "2026-12-23",
+    6037.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press MARBO MH-L107 2.0",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -121053,6 +121173,10 @@
    [
     "2026-12-22",
     4650.0
+   ],
+   [
+    "2026-12-23",
+    4650.0
    ]
   ],
   "dostupnost": "skladem",
@@ -121067,7 +121191,7 @@
    "https://data.fitham.cz/photo/product_large/381483/posilovaci-lavice-bench-press-trinfit-bench-fx3.desktop?1787033697"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press TRINFIT Bench FX3",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -121148,6 +121272,10 @@
    [
     "2026-12-22",
     7450.0
+   ],
+   [
+    "2026-12-23",
+    7450.0
    ]
   ],
   "dostupnost": "skladem",
@@ -121162,7 +121290,7 @@
    "https://data.fitham.cz/photo/product_large/381454/posilovaci-lavice-bench-press-trinfit-bench-fx5.desktop?1787033694"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press TRINFIT Bench FX5",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -121243,6 +121371,10 @@
    [
     "2026-12-22",
     11750.0
+   ],
+   [
+    "2026-12-23",
+    11750.0
    ]
   ],
   "dostupnost": "skladem",
@@ -121257,7 +121389,7 @@
    "https://data.fitham.cz/photo/product_large/372797/posilovaci-lavice-bench-press-trinfit-bench-fx7.desktop?1787031886"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press TRINFIT Bench FX7",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -121338,6 +121470,10 @@
    [
     "2026-12-22",
     7450.0
+   ],
+   [
+    "2026-12-23",
+    7450.0
    ]
   ],
   "dostupnost": "skladem",
@@ -121352,7 +121488,7 @@
    "https://data.fitham.cz/photo/product_large/317394/posilovaci-lavice-bench-press-trinfit-f5-pro.desktop?1786990860"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press TRINFIT F5 Pro",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -121433,6 +121569,10 @@
    [
     "2026-12-22",
     12950.0
+   ],
+   [
+    "2026-12-23",
+    12950.0
    ]
   ],
   "dostupnost": "skladem",
@@ -121447,7 +121587,7 @@
    "https://data.fitham.cz/photo/product_large/317337/posilovaci-lavice-bench-press-trinfit-f7-pro.desktop?1786990855"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press TRINFIT F7 Pro",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -121528,6 +121668,10 @@
    [
     "2026-12-22",
     6620.0
+   ],
+   [
+    "2026-12-23",
+    6620.0
    ]
   ],
   "dostupnost": "skladem",
@@ -121542,7 +121686,7 @@
    "https://data.fitham.cz/photo/product_large/377694/posilovaci-lavice-bench-press-trinfit-set-rx10.desktop?1787032501"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press TRINFIT Set RX10",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -121623,6 +121767,10 @@
    [
     "2026-12-22",
     6620.0
+   ],
+   [
+    "2026-12-23",
+    6620.0
    ]
   ],
   "dostupnost": "skladem",
@@ -121637,7 +121785,7 @@
    "https://data.fitham.cz/photo/product_large/379828/posilovaci-lavice-bench-press-trinfit-set-rx20.desktop?1787033519"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press TRINFIT Set RX20",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -121740,9 +121888,9 @@
   "nazev": "Posilovací lavice bench press TUNTURI Power Tower PT60",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_catalog/381999/photo.desktop?1787033761",
+  "obrazek": "https://data.fitham.cz/photo/product_detail/381999/photo.desktop?1787033761",
   "puvodni_cena": 13090.0,
-  "vypis": "https://www.fitham.cz/hrazdy-bradla/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/posilovaci-lavice-bench-press-tunturi-wb20-basic-weight-bench_z12936/": {
   "ceny": [
@@ -121817,6 +121965,10 @@
    [
     "2026-12-22",
     4850.0
+   ],
+   [
+    "2026-12-23",
+    4850.0
    ]
   ],
   "dostupnost": "skladem",
@@ -121831,7 +121983,7 @@
    "https://data.fitham.cz/photo/product_large/381909/posilovaci-lavice-bench-press-tunturi-wb20-basic-weight-bench.desktop?1787033752"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press TUNTURI WB20 Basic Weight Bench",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -121912,6 +122064,10 @@
    [
     "2026-12-22",
     7490.0
+   ],
+   [
+    "2026-12-23",
+    7490.0
    ]
   ],
   "dostupnost": "skladem",
@@ -121926,7 +122082,7 @@
    "https://data.fitham.cz/photo/product_large/381900/posilovaci-lavice-bench-press-tunturi-wb40-compact-width-weight-bench.desktop?1787033751"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press TUNTURI WB40 Compact Width Weight Bench",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -122007,6 +122163,10 @@
    [
     "2026-12-22",
     2750.0
+   ],
+   [
+    "2026-12-23",
+    2750.0
    ]
   ],
   "dostupnost": "skladem",
@@ -122021,7 +122181,7 @@
    "https://data.fitham.cz/photo/product_large/272373/posilovaci-lavice-bench-press-vifito-bench-u150.desktop?1786969536"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press VIFITO Bench U150",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -122102,6 +122262,10 @@
    [
     "2026-12-22",
     3980.0
+   ],
+   [
+    "2026-12-23",
+    3980.0
    ]
   ],
   "dostupnost": "skladem",
@@ -122116,7 +122280,7 @@
    "https://data.fitham.cz/photo/product_large/328220/posilovaci-lavice-bench-press-virtufit-weight-bench-compact.desktop?1786992338"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice bench press VIRTUFIT Weight Bench Compact",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -122222,6 +122386,10 @@
    [
     "2026-12-22",
     16690.0
+   ],
+   [
+    "2026-12-23",
+    16690.0
    ]
   ],
   "dostupnost": "skladem",
@@ -122236,7 +122404,7 @@
    "https://data.fitham.cz/photo/product_large/326366/posilovaci-lavice-bh-fitness-l825bb-multi-position-bench-cerna.desktop?1786992144"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice BH FITNESS L825BB Multi-Position Bench černá",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -122317,6 +122485,10 @@
    [
     "2026-12-22",
     3950.0
+   ],
+   [
+    "2026-12-23",
+    3950.0
    ]
   ],
   "dostupnost": "skladem",
@@ -122327,7 +122499,7 @@
    "https://data.fitham.cz/photo/product_large/399126/posilovaci-lavice-bh-fitness-optima.desktop?1787037196"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice BH FITNESS Optima",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -122360,6 +122532,10 @@
    [
     "2026-12-22",
     5240.0
+   ],
+   [
+    "2026-12-23",
+    5240.0
    ]
   ],
   "dostupnost": "skladem",
@@ -122367,7 +122543,7 @@
    "https://www.fitham.cz/photo/product_detail/399669/photo.desktop?1787037264"
   ],
   "fotky_datum": "2026-12-17",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice FINNLO TRICON",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -122448,6 +122624,10 @@
    [
     "2026-12-22",
     13370.0
+   ],
+   [
+    "2026-12-23",
+    13370.0
    ]
   ],
   "dostupnost": "skladem",
@@ -122462,7 +122642,7 @@
    "https://data.fitham.cz/photo/product_large/286772/posilovaci-lavice-flow-fitness-perform-bench.desktop?1786984619"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice FLOW FITNESS Perform Bench",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -122543,6 +122723,10 @@
    [
     "2026-12-22",
     3750.0
+   ],
+   [
+    "2026-12-23",
+    3750.0
    ]
   ],
   "dostupnost": "skladem",
@@ -122557,7 +122741,7 @@
    "https://data.fitham.cz/photo/product_large/363608/posilovaci-lavice-flow-fitness-smb50.desktop?1787030197"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice FLOW FITNESS SMB50",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -122630,6 +122814,10 @@
    [
     "2026-12-22",
     6980.0
+   ],
+   [
+    "2026-12-23",
+    6980.0
    ]
   ],
   "dostupnost": "skladem",
@@ -122644,7 +122832,7 @@
    "https://data.fitham.cz/photo/product_large/350827/posilovaci-lavice-hammer-force-2-0.desktop?1786997554"
   ],
   "fotky_datum": "2026-12-07",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice HAMMER Force 2.0",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -122725,10 +122913,14 @@
    [
     "2026-12-22",
     1614.0
+   ],
+   [
+    "2026-12-23",
+    1614.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice HMS L1211",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -122809,10 +123001,14 @@
    [
     "2026-12-22",
     2374.0
+   ],
+   [
+    "2026-12-23",
+    2374.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice HMS L8021",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -122893,10 +123089,14 @@
    [
     "2026-12-22",
     6364.0
+   ],
+   [
+    "2026-12-23",
+    6364.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice HMS LS 3050",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -122977,10 +123177,14 @@
    [
     "2026-12-22",
     5183.0
+   ],
+   [
+    "2026-12-23",
+    5183.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice MARBO MS-L101",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -123061,10 +123265,14 @@
    [
     "2026-12-22",
     5567.0
+   ],
+   [
+    "2026-12-23",
+    5567.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice MARBO MS-L102 2.0",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -123209,6 +123417,10 @@
    [
     "2026-12-22",
     28690.0
+   ],
+   [
+    "2026-12-23",
+    28690.0
    ]
   ],
   "dostupnost": "skladem",
@@ -123221,7 +123433,7 @@
    "https://data.fitham.cz/photo/product_large/357606/posilovaci-lavice-na-bench-bh-fitness-l815-cerna.desktop?1786998695"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na bench BH FITNESS L815 černá",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -123399,6 +123611,10 @@
    [
     "2026-12-22",
     8950.0
+   ],
+   [
+    "2026-12-23",
+    8950.0
    ]
   ],
   "dostupnost": "skladem",
@@ -123413,7 +123629,7 @@
    "https://data.fitham.cz/photo/product_large/397808/posilovaci-lavice-na-bricho-finnlo-ab-back-trainer.desktop?1787037024"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho FINNLO AB-BACK Trainer",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -123494,10 +123710,14 @@
    [
     "2026-12-22",
     2459.0
+   ],
+   [
+    "2026-12-23",
+    2459.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho MARBO SG-15",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -123578,6 +123798,10 @@
    [
     "2026-12-22",
     990.0
+   ],
+   [
+    "2026-12-23",
+    990.0
    ]
   ],
   "dostupnost": "skladem",
@@ -123590,7 +123814,7 @@
    "https://data.fitham.cz/photo/product_large/381562/posilovaci-lavice-na-bricho-trinfit-ab-roller-skladaci.desktop?1787033707"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho TRINFIT AB ROLLER skládací",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -123671,6 +123895,10 @@
    [
     "2026-12-22",
     6790.0
+   ],
+   [
+    "2026-12-23",
+    6790.0
    ]
   ],
   "dostupnost": "skladem",
@@ -123685,7 +123913,7 @@
    "https://data.fitham.cz/photo/product_large/305406/posilovaci-lavice-na-bricho-trinfit-bench-l5-pro-s-dorazem-na-bricho.desktop?1786988082"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho TRINFIT Bench L5 Pro s dorazem na břicho",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -123788,9 +124016,9 @@
   "nazev": "Posilovací lavice na břicho TRINFIT Power Tower",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_catalog/381163/photo.desktop?1787033666",
+  "obrazek": "https://data.fitham.cz/photo/product_detail/381163/photo.desktop?1787033666",
   "puvodni_cena": 8590.0,
-  "vypis": "https://www.fitham.cz/hrazdy-bradla/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/posilovaci-lavice-na-bricho-trinfit-ultra_z13138/": {
   "ceny": [
@@ -123865,6 +124093,10 @@
    [
     "2026-12-22",
     1750.0
+   ],
+   [
+    "2026-12-23",
+    1750.0
    ]
   ],
   "dostupnost": "skladem",
@@ -123879,7 +124111,7 @@
    "https://data.fitham.cz/photo/product_large/381552/posilovaci-lavice-na-bricho-trinfit-ultra.desktop?1787033705"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho TRINFIT Ultra",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -123960,6 +124192,10 @@
    [
     "2026-12-22",
     3850.0
+   ],
+   [
+    "2026-12-23",
+    3850.0
    ]
   ],
   "dostupnost": "skladem",
@@ -123974,7 +124210,7 @@
    "https://data.fitham.cz/photo/product_large/381529/posilovaci-lavice-na-bricho-trinfit-vario-lx6.desktop?1787033702"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho TRINFIT Vario LX6",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -124079,6 +124315,10 @@
    [
     "2026-12-22",
     2450.0
+   ],
+   [
+    "2026-12-23",
+    2450.0
    ]
   ],
   "dostupnost": "skladem",
@@ -124092,7 +124332,7 @@
    "https://data.fitham.cz/photo/product_large/382183/posilovaci-lavice-na-bricho-tunturi-ab20-abdominal-bench.desktop?1787033781"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho TUNTURI AB20 Abdominal Bench",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -124173,6 +124413,10 @@
    [
     "2026-12-22",
     4150.0
+   ],
+   [
+    "2026-12-23",
+    4150.0
    ]
   ],
   "dostupnost": "skladem",
@@ -124187,7 +124431,7 @@
    "https://data.fitham.cz/photo/product_large/404032/posilovaci-lavice-na-bricho-tunturi-ub20-utility-bench.desktop?1792394219"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho TUNTURI UB20 Utility Bench",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -124268,6 +124512,10 @@
    [
     "2026-12-22",
     950.0
+   ],
+   [
+    "2026-12-23",
+    950.0
    ]
   ],
   "dostupnost": "skladem",
@@ -124282,7 +124530,7 @@
    "https://data.fitham.cz/photo/product_large/319911/posilovaci-lavice-na-bricho-vifito-a20.desktop?1786991127"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho VIFITO A20",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -124363,6 +124611,10 @@
    [
     "2026-12-22",
     1250.0
+   ],
+   [
+    "2026-12-23",
+    1250.0
    ]
   ],
   "dostupnost": "skladem",
@@ -124377,7 +124629,7 @@
    "https://data.fitham.cz/photo/product_large/313249/posilovaci-lavice-na-bricho-vifito-a40.desktop?1786989998"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho VIFITO A40",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -124458,6 +124710,10 @@
    [
     "2026-12-22",
     1350.0
+   ],
+   [
+    "2026-12-23",
+    1350.0
    ]
   ],
   "dostupnost": "skladem",
@@ -124472,7 +124728,7 @@
    "https://data.fitham.cz/photo/product_large/319885/posilovaci-lavice-na-bricho-vifito-a50.desktop?1786991125"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho VIFITO A50",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -124575,9 +124831,9 @@
   "nazev": "Posilovací lavice na břicho VIFITO Tower P300",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_catalog/265439/photo.desktop?1786691509",
+  "obrazek": "https://data.fitham.cz/photo/product_detail/265439/photo.desktop?1786691509",
   "puvodni_cena": 3990.0,
-  "vypis": "https://www.fitham.cz/hrazdy-bradla/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/posilovaci-lavice-na-bricho-vifito-u30_z30936/": {
   "ceny": [
@@ -124652,6 +124908,10 @@
    [
     "2026-12-22",
     1950.0
+   ],
+   [
+    "2026-12-23",
+    1950.0
    ]
   ],
   "dostupnost": "skladem",
@@ -124666,7 +124926,7 @@
    "https://data.fitham.cz/photo/product_large/321665/posilovaci-lavice-na-bricho-vifito-u30.desktop?1786991325"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho VIFITO U30",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -124747,6 +125007,10 @@
    [
     "2026-12-22",
     1090.0
+   ],
+   [
+    "2026-12-23",
+    1090.0
    ]
   ],
   "dostupnost": "skladem",
@@ -124758,7 +125022,7 @@
    "https://data.fitham.cz/photo/product_large/320742/posilovaci-lavice-na-bricho-virtufit-ab-trainer-pro.desktop?1786991236"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho VIRTUFIT AB-Trainer Pro",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -124839,6 +125103,10 @@
    [
     "2026-12-22",
     1590.0
+   ],
+   [
+    "2026-12-23",
+    1590.0
    ]
   ],
   "dostupnost": "skladem",
@@ -124850,7 +125118,7 @@
    "https://data.fitham.cz/photo/product_large/320756/posilovaci-lavice-na-bricho-virtufit-adjustable-ab-bench.desktop?1786991237"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice na břicho VIRTUFIT Adjustable AB Bench",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -124931,10 +125199,14 @@
    [
     "2026-12-22",
     27090.0
+   ],
+   [
+    "2026-12-23",
+    27090.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice NOHrD TriaTrainer",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -125039,7 +125311,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/397850/photo.desktop?1787037029",
   "puvodni_cena": 21590.0,
-  "vypis": "https://www.fitham.cz/kladkove-konstrukce/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/posilovaci-lavice-s-kladkou-trinfit-multi-lat-pro_z31816/": {
   "ceny": [
@@ -125120,7 +125392,7 @@
     9350.0
    ]
   ],
-  "dostupnost": "skladem",
+  "dostupnost": "",
   "fotky": [
    "https://data.fitham.cz/photo/product_large/316831/posilovaci-lavice-s-kladkou-trinfit-multi-lat-pro.desktop?1786990790",
    "https://data.fitham.cz/photo/product_large/316832/posilovaci-lavice-s-kladkou-trinfit-multi-lat-pro.desktop?1786990790",
@@ -125136,9 +125408,9 @@
   "nazev": "Posilovací lavice s kladkou TRINFIT Multi Lat Pro",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_detail/316831/photo.desktop?1786990790",
+  "obrazek": "https://data.fitham.cz/photo/product_catalog/316831/photo.desktop?1786990790",
   "puvodni_cena": 12690.0,
-  "vypis": "https://www.fitham.cz/posilovaci-veze/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/posilovaci-lavice-s-kladkou-trinfit-multi-lat_z13143/": {
   "ceny": [
@@ -125237,7 +125509,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/381425/photo.desktop?1787033691",
   "puvodni_cena": 8990.0,
-  "vypis": "https://www.fitham.cz/posilovaci-veze/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/posilovaci-lavice-s-kladkou-trinfit-set-rx60_z14634/": {
   "ceny": [
@@ -125336,7 +125608,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/378186/photo.desktop?1787033326",
   "puvodni_cena": 19690.0,
-  "vypis": "https://www.fitham.cz/kladkove-konstrukce/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/posilovaci-lavice-trinfit-ab-back-bench-tz5_z31856/": {
   "ceny": [
@@ -125411,6 +125683,10 @@
    [
     "2026-12-22",
     3950.0
+   ],
+   [
+    "2026-12-23",
+    3950.0
    ]
   ],
   "dostupnost": "skladem",
@@ -125425,7 +125701,7 @@
    "https://data.fitham.cz/photo/product_large/316564/posilovaci-lavice-trinfit-ab-back-bench-tz5.desktop?1786990760"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TRINFIT AB/back bench TZ5",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -125506,6 +125782,10 @@
    [
     "2026-12-22",
     9350.0
+   ],
+   [
+    "2026-12-23",
+    9350.0
    ]
   ],
   "dostupnost": "skladem",
@@ -125520,7 +125800,7 @@
    "https://data.fitham.cz/photo/product_large/318651/posilovaci-lavice-trinfit-bench-l10-pro.desktop?1786990992"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TRINFIT Bench L10 Pro",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -125601,6 +125881,10 @@
    [
     "2026-12-22",
     7690.0
+   ],
+   [
+    "2026-12-23",
+    7690.0
    ]
   ],
   "dostupnost": "skladem",
@@ -125615,7 +125899,7 @@
    "https://data.fitham.cz/photo/product_large/305357/posilovaci-lavice-trinfit-bench-l5-pro-s-bicepsovou-operkou.desktop?1786988077"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TRINFIT Bench L5 Pro s bicepsovou opěrkou",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -125696,6 +125980,10 @@
    [
     "2026-12-22",
     9390.0
+   ],
+   [
+    "2026-12-23",
+    9390.0
    ]
   ],
   "dostupnost": "skladem",
@@ -125710,7 +125998,7 @@
    "https://data.fitham.cz/photo/product_large/305133/posilovaci-lavice-trinfit-bench-l5-pro-s-kladkou.desktop?1786988053"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TRINFIT Bench L5 Pro s kladkou",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -125791,6 +126079,10 @@
    [
     "2026-12-22",
     9790.0
+   ],
+   [
+    "2026-12-23",
+    9790.0
    ]
   ],
   "dostupnost": "skladem",
@@ -125805,7 +126097,7 @@
    "https://data.fitham.cz/photo/product_large/305250/posilovaci-lavice-trinfit-bench-l5-pro-s-kopacem-a-bicepsovou-operkou.desktop?1786988066"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TRINFIT Bench L5 Pro s kopačem a bicepsovou opěrkou",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -125886,6 +126178,10 @@
    [
     "2026-12-22",
     13490.0
+   ],
+   [
+    "2026-12-23",
+    13490.0
    ]
   ],
   "dostupnost": "skladem",
@@ -125900,7 +126196,7 @@
    "https://data.fitham.cz/photo/product_large/305178/posilovaci-lavice-trinfit-bench-l5-pro-s-kopacem-bicepsovou-operkou-kladkou.desktop?1786988058"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TRINFIT Bench L5 Pro s kopačem + bicepsovou opěrkou + kladkou",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -125981,6 +126277,10 @@
    [
     "2026-12-22",
     7390.0
+   ],
+   [
+    "2026-12-23",
+    7390.0
    ]
   ],
   "dostupnost": "skladem",
@@ -125995,7 +126295,7 @@
    "https://data.fitham.cz/photo/product_large/305309/posilovaci-lavice-trinfit-bench-l5-pro-s-kopacem.desktop?1786988072"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TRINFIT Bench L5 Pro s kopačem",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -126076,6 +126376,10 @@
    [
     "2026-12-22",
     5850.0
+   ],
+   [
+    "2026-12-23",
+    5850.0
    ]
   ],
   "dostupnost": "skladem",
@@ -126090,7 +126394,7 @@
    "https://data.fitham.cz/photo/product_large/316466/posilovaci-lavice-trinfit-bench-l5-pro.desktop?1786990751"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TRINFIT Bench L5 Pro",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -126171,6 +126475,10 @@
    [
     "2026-12-22",
     6350.0
+   ],
+   [
+    "2026-12-23",
+    6350.0
    ]
   ],
   "dostupnost": "skladem",
@@ -126185,7 +126493,7 @@
    "https://data.fitham.cz/photo/product_large/318621/posilovaci-lavice-trinfit-bench-l8-pro.desktop?1786990990"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TRINFIT Bench L8 Pro",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -126266,6 +126574,10 @@
    [
     "2026-12-22",
     5450.0
+   ],
+   [
+    "2026-12-23",
+    5450.0
    ]
   ],
   "dostupnost": "skladem",
@@ -126280,7 +126592,7 @@
    "https://data.fitham.cz/photo/product_large/316432/posilovaci-lavice-trinfit-bench-l9-pro.desktop?1786990748"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TRINFIT Bench L9 Pro",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -126396,6 +126708,10 @@
    [
     "2026-12-22",
     3850.0
+   ],
+   [
+    "2026-12-23",
+    3850.0
    ]
   ],
   "dostupnost": "skladem",
@@ -126410,7 +126726,7 @@
    "https://data.fitham.cz/photo/product_large/378261/posilovaci-lavice-trinfit-vario-lx4.desktop?1787033333"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TRINFIT Vario LX4",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -126491,6 +126807,10 @@
    [
     "2026-12-22",
     4750.0
+   ],
+   [
+    "2026-12-23",
+    4750.0
    ]
   ],
   "dostupnost": "skladem",
@@ -126505,7 +126825,7 @@
    "https://data.fitham.cz/photo/product_large/381505/posilovaci-lavice-trinfit-vario-lx7.desktop?1787033699"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TRINFIT Vario LX7",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -126586,6 +126906,10 @@
    [
     "2026-12-22",
     6450.0
+   ],
+   [
+    "2026-12-23",
+    6450.0
    ]
   ],
   "dostupnost": "skladem",
@@ -126600,7 +126924,7 @@
    "https://data.fitham.cz/photo/product_large/316618/posilovaci-lavice-tunturi-centuri-ub100.desktop?1786990766"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice Tunturi Centuri UB100",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -126633,6 +126957,10 @@
    [
     "2026-12-22",
     2650.0
+   ],
+   [
+    "2026-12-23",
+    2650.0
    ]
   ],
   "dostupnost": "skladem",
@@ -126647,7 +126975,7 @@
    "https://data.fitham.cz/photo/product_large/382176/posilovaci-lavice-tunturi-ct40-core-trainer.desktop?1787033780"
   ],
   "fotky_datum": "2026-12-17",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TUNTURI CT40 Core trainer",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -126874,6 +127202,10 @@
    [
     "2026-12-22",
     6150.0
+   ],
+   [
+    "2026-12-23",
+    6150.0
    ]
   ],
   "dostupnost": "skladem",
@@ -126888,7 +127220,7 @@
    "https://data.fitham.cz/photo/product_large/381929/posilovaci-lavice-tunturi-ub60-utility-bench.desktop?1787033754"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TUNTURI UB60 Utility Bench",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -126921,6 +127253,10 @@
    [
     "2026-12-22",
     7150.0
+   ],
+   [
+    "2026-12-23",
+    7150.0
    ]
   ],
   "dostupnost": "skladem",
@@ -126935,7 +127271,7 @@
    "https://data.fitham.cz/photo/product_large/288465/posilovaci-lavice-tunturi-ub70-utility-bench.desktop?1786985079"
   ],
   "fotky_datum": "2026-12-17",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice TUNTURI UB70 Utility Bench",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -127016,6 +127352,10 @@
    [
     "2026-12-22",
     1450.0
+   ],
+   [
+    "2026-12-23",
+    1450.0
    ]
   ],
   "dostupnost": "skladem",
@@ -127030,7 +127370,7 @@
    "https://data.fitham.cz/photo/product_large/406175/posilovaci-lavice-vifito-u20.desktop?1795694163"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice VIFITO U20",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -127111,6 +127451,10 @@
    [
     "2026-12-22",
     4870.0
+   ],
+   [
+    "2026-12-23",
+    4870.0
    ]
   ],
   "dostupnost": "skladem",
@@ -127125,7 +127469,7 @@
    "https://data.fitham.cz/photo/product_large/321639/posilovaci-lavice-vifito-u60.desktop?1786991323"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice VIFITO U60",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -127206,6 +127550,10 @@
    [
     "2026-12-22",
     5790.0
+   ],
+   [
+    "2026-12-23",
+    5790.0
    ]
   ],
   "dostupnost": "skladem",
@@ -127220,7 +127568,7 @@
    "https://data.fitham.cz/photo/product_large/307282/posilovaci-lavice-vifito-u70-s-bicepsovou-operkou.desktop?1786989288"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice VIFITO U70 s bicepsovou opěrkou",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -127301,6 +127649,10 @@
    [
     "2026-12-22",
     7590.0
+   ],
+   [
+    "2026-12-23",
+    7590.0
    ]
   ],
   "dostupnost": "skladem",
@@ -127315,7 +127667,7 @@
    "https://data.fitham.cz/photo/product_large/307186/posilovaci-lavice-vifito-u70-s-kopacem-a-bicepsovou-operkou.desktop?1786989280"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice VIFITO U70 s kopačem a bicepsovou opěrkou",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -127396,6 +127748,10 @@
    [
     "2026-12-22",
     9490.0
+   ],
+   [
+    "2026-12-23",
+    9490.0
    ]
   ],
   "dostupnost": "skladem",
@@ -127410,7 +127766,7 @@
    "https://data.fitham.cz/photo/product_large/307113/posilovaci-lavice-vifito-u70-s-kopacem-bicepsovou-operkou-a-kladkou.desktop?1786989274"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice VIFITO U70 s kopačem, bicepsovou opěrkou a kladkou",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -127491,6 +127847,10 @@
    [
     "2026-12-22",
     6390.0
+   ],
+   [
+    "2026-12-23",
+    6390.0
    ]
   ],
   "dostupnost": "skladem",
@@ -127505,7 +127865,7 @@
    "https://data.fitham.cz/photo/product_large/307240/posilovaci-lavice-vifito-u70-s-kopacem.desktop?1786989285"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice VIFITO U70 s kopačem",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -127586,6 +127946,10 @@
    [
     "2026-12-22",
     2490.0
+   ],
+   [
+    "2026-12-23",
+    2490.0
    ]
   ],
   "dostupnost": "skladem",
@@ -127598,7 +127962,7 @@
    "https://data.fitham.cz/photo/product_large/320808/posilovaci-lavice-virtufit-flat-fitness-bench-cerna.desktop?1786991242"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací lavice VIRTUFIT Flat Fitness Bench černá",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -128903,6 +129267,10 @@
    [
     "2026-12-22",
     5750.0
+   ],
+   [
+    "2026-12-23",
+    5750.0
    ]
   ],
   "dostupnost": "skladem",
@@ -128916,7 +129284,7 @@
    "https://data.fitham.cz/photo/product_large/315241/posilovaci-stroj-bh-fitness-squat-machine.desktop?1786990621"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací stroj BH FITNESS Squat Machine",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -130660,7 +131028,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/314363/photo.desktop?1786990163",
   "puvodni_cena": 33990.0,
-  "vypis": "https://www.fitham.cz/posilovaci-veze/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/posilovaci-stroj-na-cinky-virtufit-sm100-smith-machine_z36336/": {
   "ceny": [
@@ -130922,10 +131290,14 @@
    [
     "2026-12-22",
     7020.0
+   ],
+   [
+    "2026-12-23",
+    7020.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací stroj Sissy dřep STRENGTHSYSTEM Sissy squat bench",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -131006,10 +131378,14 @@
    [
     "2026-12-22",
     16490.0
+   ],
+   [
+    "2026-12-23",
+    16490.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací stroj STRENGTHSYSTEM GHD/HIP THRUST",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -138811,10 +139187,14 @@
    [
     "2026-12-22",
     6950.0
+   ],
+   [
+    "2026-12-23",
+    6950.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "REEBOK Step Deck polohovací",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -142912,6 +143292,10 @@
    [
     "2026-12-22",
     6980.0
+   ],
+   [
+    "2026-12-23",
+    6980.0
    ]
   ],
   "dostupnost": "skladem",
@@ -142926,7 +143310,7 @@
    "https://data.fitham.cz/photo/product_large/350811/stojan-na-cinku-hammer-core-2-0.desktop?1786997553"
   ],
   "fotky_datum": "2026-12-16",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojan na činku HAMMER Core 2.0",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -143003,10 +143387,14 @@
    [
     "2026-12-22",
     2101.0
+   ],
+   [
+    "2026-12-23",
+    2101.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojan na činku MARBO MH-S201",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -143087,6 +143475,10 @@
    [
     "2026-12-22",
     8660.0
+   ],
+   [
+    "2026-12-23",
+    8660.0
    ]
   ],
   "dostupnost": "skladem",
@@ -143101,7 +143493,7 @@
    "https://data.fitham.cz/photo/product_large/381280/stojan-na-cinku-trinfit-power-cage-px5.desktop?1787033677"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojan na činku TRINFIT Power Cage PX5",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -143206,7 +143598,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/381238/photo.desktop?1787033673",
   "puvodni_cena": 14890.0,
-  "vypis": "https://www.fitham.cz/kladkove-konstrukce/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/stojan-na-cinku-trinfit-power-cage-px8-pro_z31876/": {
   "ceny": [
@@ -143305,7 +143697,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/316248/photo.desktop?1786990731",
   "puvodni_cena": 18190.0,
-  "vypis": "https://www.fitham.cz/kladkove-konstrukce/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/stojan-na-cinku-trinfit-power-cage-px9-pro_z32024/": {
   "ceny": [
@@ -143479,6 +143871,10 @@
    [
     "2026-12-22",
     3350.0
+   ],
+   [
+    "2026-12-23",
+    3350.0
    ]
   ],
   "dostupnost": "skladem",
@@ -143493,7 +143889,7 @@
    "https://data.fitham.cz/photo/product_large/317296/stojan-na-cinku-trinfit-rack-hx2-1.desktop?1786990851"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojan na činku TRINFIT Rack HX2.1",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -143574,6 +143970,10 @@
    [
     "2026-12-22",
     5950.0
+   ],
+   [
+    "2026-12-23",
+    5950.0
    ]
   ],
   "dostupnost": "skladem",
@@ -143588,7 +143988,7 @@
    "https://data.fitham.cz/photo/product_large/317278/stojan-na-cinku-trinfit-rack-hx4.desktop?1786990849"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojan na činku TRINFIT Rack HX4",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -144096,6 +144496,10 @@
    [
     "2026-12-22",
     11690.0
+   ],
+   [
+    "2026-12-23",
+    11690.0
    ]
   ],
   "dostupnost": "skladem",
@@ -144110,7 +144514,7 @@
    "https://data.fitham.cz/photo/product_large/381857/stojan-na-cinku-tunturi-wt60-cross-fit-rack.desktop?1787033747"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojan na činku TUNTURI WT60 Cross Fit Rack",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -144135,6 +144539,10 @@
    [
     "2026-12-22",
     2190.0
+   ],
+   [
+    "2026-12-23",
+    2190.0
    ]
   ],
   "dostupnost": "skladem",
@@ -144146,7 +144554,7 @@
    "https://data.fitham.cz/photo/product_large/296697/stojan-na-cinku-virtufit-spotter-catchers.desktop?1786986121"
   ],
   "fotky_datum": "2026-12-16",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojan na činku VIRTUFIT Spotter Catchers",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -144227,6 +144635,10 @@
    [
     "2026-12-22",
     7850.0
+   ],
+   [
+    "2026-12-23",
+    7850.0
    ]
   ],
   "dostupnost": "skladem",
@@ -144239,7 +144651,7 @@
    "https://data.fitham.cz/photo/product_large/381872/stojan-na-drepy-tunturi-wt40-squat-rack.desktop?1787033748"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojan na dřepy TUNTURI WT40 Squat Rack",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -144789,9 +145201,9 @@
   "nazev": "Stojanová bradla hrazda TRINFIT Multi Tower",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_catalog/381131/photo.desktop?1787033663",
+  "obrazek": "https://data.fitham.cz/photo/product_detail/381131/photo.desktop?1787033663",
   "puvodni_cena": 7290.0,
-  "vypis": "https://www.fitham.cz/hrazdy-bradla/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/stojanova-bradla-hrazda-virtufit-adjustable-power-tower_z40780/": {
   "ceny": [
@@ -144888,9 +145300,9 @@
   "nazev": "Stojanová bradla hrazda VIRTUFIT Adjustable Power Tower",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
-  "obrazek": "https://data.fitham.cz/photo/product_catalog/277974/photo.desktop?1786970239",
+  "obrazek": "https://data.fitham.cz/photo/product_detail/277974/photo.desktop?1786970239",
   "puvodni_cena": 8990.0,
-  "vypis": "https://www.fitham.cz/hrazdy-bradla/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/stojanova-konstrukce-trinfit-rack-hx3_z13145/": {
   "ceny": [
@@ -144965,6 +145377,10 @@
    [
     "2026-12-22",
     2975.0
+   ],
+   [
+    "2026-12-23",
+    2975.0
    ]
   ],
   "dostupnost": "skladem",
@@ -144979,7 +145395,7 @@
    "https://data.fitham.cz/photo/product_large/381389/stojanova-konstrukce-trinfit-rack-hx3.desktop?1787033687"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojanová konstrukce TRINFIT Rack HX3",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -145060,6 +145476,10 @@
    [
     "2026-12-22",
     3350.0
+   ],
+   [
+    "2026-12-23",
+    3350.0
    ]
   ],
   "dostupnost": "skladem",
@@ -145074,7 +145494,7 @@
    "https://data.fitham.cz/photo/product_large/381372/stojanova-konstrukce-trinfit-rack-hx5.desktop?1787033686"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojanová konstrukce TRINFIT Rack HX5",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -145155,6 +145575,10 @@
    [
     "2026-12-22",
     5950.0
+   ],
+   [
+    "2026-12-23",
+    5950.0
    ]
   ],
   "dostupnost": "skladem",
@@ -145169,7 +145593,7 @@
    "https://data.fitham.cz/photo/product_large/381351/stojanova-konstrukce-trinfit-rack-hx6.desktop?1787033684"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojanová konstrukce TRINFIT Rack HX6",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -145250,6 +145674,10 @@
    [
     "2026-12-22",
     4450.0
+   ],
+   [
+    "2026-12-23",
+    4450.0
    ]
   ],
   "dostupnost": "skladem",
@@ -145264,7 +145692,7 @@
    "https://data.fitham.cz/photo/product_large/381329/stojanova-konstrukce-trinfit-rack-hx7.desktop?1787033682"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojanová konstrukce TRINFIT Rack HX7",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -145345,6 +145773,10 @@
    [
     "2026-12-22",
     9550.0
+   ],
+   [
+    "2026-12-23",
+    9550.0
    ]
   ],
   "dostupnost": "skladem",
@@ -145359,7 +145791,7 @@
    "https://data.fitham.cz/photo/product_large/381304/stojanova-konstrukce-trinfit-rack-hx8.desktop?1787033679"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojanová konstrukce TRINFIT Rack HX8",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -145440,10 +145872,14 @@
    [
     "2026-12-22",
     6100.0
+   ],
+   [
+    "2026-12-23",
+    6100.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojany pod činku Squat Stands STRENGTHSYSTEM",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -145524,10 +145960,14 @@
    [
     "2026-12-22",
     2783.0
+   ],
+   [
+    "2026-12-23",
+    2783.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojany pod velkou činku MARBO MH-S202",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -145608,10 +146048,14 @@
    [
     "2026-12-22",
     4639.0
+   ],
+   [
+    "2026-12-23",
+    4639.0
    ]
   ],
   "dostupnost": "skladem",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Stojany pod velkou činku se zarážkami MARBO MS-S104",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -147614,6 +148058,10 @@
    [
     "2026-12-22",
     18550.0
+   ],
+   [
+    "2026-12-23",
+    18550.0
    ]
   ],
   "dostupnost": "skladem",
@@ -147626,7 +148074,7 @@
    "https://data.fitham.cz/photo/product_large/288797/tunturi-platinum-utility-bench-v-series.desktop?1786985114"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "TUNTURI PLATINUM Utility Bench V-Series",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -148392,7 +148840,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/381954/photo.desktop?1787033757",
   "puvodni_cena": 37990.0,
-  "vypis": "https://www.fitham.cz/kladkove-konstrukce/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/univerzalni-odkladaci-stojan-na-posilovaci-pomucky-tunturi_z15707/": {
   "ceny": [
@@ -150018,7 +150466,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/308839/photo.desktop?1786989504",
   "puvodni_cena": 59990.0,
-  "vypis": "https://www.fitham.cz/posilovaci-veze/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/vifito-stojan-s-multipressem-a-hrazdou-s25_z31395/": {
   "ceny": [
@@ -150216,7 +150664,7 @@
   "obchod_nazev": "FITHAM",
   "obrazek": "https://data.fitham.cz/photo/product_detail/319756/photo.desktop?1786991112",
   "puvodni_cena": 20990.0,
-  "vypis": "https://www.fitham.cz/kladkove-konstrukce/"
+  "vypis": "https://www.fitham.cz/posilovaci-lavice/"
  },
  "https://www.fitham.cz/zavesna-bradla-benchk-db3-bila_z24300/": {
   "ceny": [
@@ -150761,10 +151209,14 @@
    [
     "2026-12-22",
     6480.0
+   ],
+   [
+    "2026-12-23",
+    6480.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Závěsná lavice na ribstole FITHAM LUX čalouněná",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -153983,6 +154435,10 @@
    [
     "2026-12-22",
     62620.0
+   ],
+   [
+    "2026-12-23",
+    62620.0
    ]
   ],
   "dostupnost": "",
@@ -153997,7 +154453,7 @@
    "https://www.fitsport.cz/User_Files/photos/5a61e96d0dbb9finnlo.autark.2600.det.6.jpg"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-22",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací věž FINNLO AUTARK 2600",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -157726,16 +158182,20 @@
    [
     "2026-12-17",
     17999.0
+   ],
+   [
+    "2026-12-23",
+    17999.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
-  "nazev": "Posilovací lavice HMS CYBORG 1",
+  "naposledy": "2026-12-23",
+  "nazev": "Posilovací věž HMS CYBORG 1",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
   "obrazek": "https://www.fitsport.cz/User_Files/photos/thumbs/tm220-180_5c7edd33eadbbhms.cyborg.pohled.5.jpg",
   "puvodni_cena": null,
-  "vypis": "https://www.fitsport.cz/posilovaci-lavice"
+  "vypis": "https://www.fitsport.cz/posilovaci-veze"
  },
  "https://www.fitsport.cz/hms-hg-pro-1-az-70-kg": {
   "ceny": [
@@ -158421,10 +158881,14 @@
    [
     "2026-12-19",
     39689.0
+   ],
+   [
+    "2026-12-23",
+    39689.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-19",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací věž HMS Premium ATOM",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -158760,10 +159224,14 @@
    [
     "2026-12-17",
     17499.0
+   ],
+   [
+    "2026-12-23",
+    17499.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací stroj HMS X1 MULTIPRESS",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -160015,6 +160483,10 @@
    [
     "2026-12-17",
     499.0
+   ],
+   [
+    "2026-12-23",
+    499.0
    ]
   ],
   "dostupnost": "",
@@ -160029,7 +160501,7 @@
    "https://www.fitsport.cz/User_Files/photos/69772869bb3a1hrazda.do.dveri.s.vodovahou.hms.dd301.uchyceni.detail.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Hrazda do dveří s vodováhou HMS DD301",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -160281,10 +160753,14 @@
    [
     "2026-12-17",
     3999.0
+   ],
+   [
+    "2026-12-23",
+    3999.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Hrazda HMS DD16",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -160349,10 +160825,14 @@
    [
     "2026-12-18",
     1799.0
+   ],
+   [
+    "2026-12-23",
+    1799.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-18",
+  "naposledy": "2026-12-23",
   "nazev": "Hrazda HMS Premium DD10",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -168857,10 +169337,14 @@
    [
     "2026-12-17",
     19999.0
+   ],
+   [
+    "2026-12-23",
+    19999.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Multifunkční posilovací stojan s příslušenstvím HMS KLT22 červený",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -169184,10 +169668,14 @@
    [
     "2026-12-17",
     8999.0
+   ],
+   [
+    "2026-12-23",
+    8999.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Multifunkční žebřiny HMS DW2708",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -172408,10 +172896,14 @@
    [
     "2026-12-17",
     329.0
+   ],
+   [
+    "2026-12-23",
+    329.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Ochrana vzpěračské tyče WNK03 HMS",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -174405,10 +174897,14 @@
    [
     "2026-12-17",
     25999.0
+   ],
+   [
+    "2026-12-23",
+    25999.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací klec Power Rack HMS KLT3110",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -174469,10 +174965,14 @@
    [
     "2026-12-17",
     12899.0
+   ],
+   [
+    "2026-12-23",
+    12899.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací klec skládací HMS KLT23 červená",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -179814,10 +180314,14 @@
    [
     "2026-12-17",
     6699.0
+   ],
+   [
+    "2026-12-23",
+    6699.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací stojan Stojan na 8 párů činek HMS STR36",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -182857,10 +183361,14 @@
    [
     "2026-12-17",
     7499.0
+   ],
+   [
+    "2026-12-23",
+    7499.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Stojan na velké činky HMS PREMIUM STR05",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -196313,10 +196821,14 @@
    [
     "2026-12-17",
     5799.0
+   ],
+   [
+    "2026-12-23",
+    5799.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Víceúčelový stojan HMS PWS08",
   "obchod": "fitsport",
   "obchod_nazev": "FitSport",
@@ -230548,7 +231060,7 @@
     647.0
    ]
   ],
-  "dostupnost": "skladem\n                        2 ks",
+  "dostupnost": "skladem\n                        1 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/49/77078/1613644025-693627-big.jpg",
    "https://img.gorillasports.cz/p/49/77078/1613644025-693627-small.jpg"
@@ -233148,7 +233660,7 @@
     335.0
    ]
   ],
-  "dostupnost": "skladem\n                        3 ks",
+  "dostupnost": "skladem\n                        2 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/1618477827-221831-big.jpg"
   ],
@@ -241354,7 +241866,7 @@
     8243.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "fotky": [
    "https://cdn.insportline.eu/product/640x640/ceo200_big.jpg.webp",
    "https://cdn.insportline.eu/product/640x640/ceo200space_big.jpg.webp",
@@ -241449,7 +241961,7 @@
     7595.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Posilovač tricepsů - Hydraulicline CAC700 - černá",
   "obchod": "insportline",
@@ -241537,7 +242049,7 @@
     990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Vodní činka inSPORTline Quabell 8 kg",
   "obchod": "insportline",
@@ -241625,7 +242137,7 @@
     1190.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Posilovací vak s úchopy inSPORTline Fitbag Camu 5 kg",
   "obchod": "insportline",
@@ -241713,7 +242225,7 @@
     1649.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Posilovací vak s úchopy inSPORTline Fitbag Camu 25 kg",
   "obchod": "insportline",
@@ -241801,7 +242313,7 @@
     2970.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Náramkové hodinky inSPORTline Brayley",
   "obchod": "insportline",
@@ -241889,7 +242401,7 @@
     333.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Ocelový přívěsek W-TEC Exorcis",
   "obchod": "insportline",
@@ -241977,7 +242489,7 @@
     290.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Ocelový přívěsek W-TEC Necroman",
   "obchod": "insportline",
@@ -242065,7 +242577,7 @@
     1490.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Pojízdný stojan na 50 mm kotouče inSPORTline Welo",
   "obchod": "insportline",
@@ -242153,7 +242665,7 @@
     1290.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Posilovací lano WaveRope Battle 35 mm - 12 m - černo-žlutá",
   "obchod": "insportline",
@@ -242233,7 +242745,7 @@
     199.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p572422/Bandáž-zápěstí-WTB04-05.jpg",
    "https://cdn.insportline.eu/product/320x320/TH575_bandaz_zapesti.jpg.webp"
@@ -242326,7 +242838,7 @@
     779.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Dámský podprsenkový top inSPORTline Azareta - černá",
   "obchod": "insportline",
@@ -242414,7 +242926,7 @@
     989.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Dámské legíny inSPORTline Highwaist - černá",
   "obchod": "insportline",
@@ -242526,7 +243038,7 @@
     979.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Dámská mikina inSPORTline Overhoodie - černá",
   "obchod": "insportline",
@@ -242614,7 +243126,7 @@
     779.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Pánské teplákové kraťasy inSPORTline Easystrap - khaki",
   "obchod": "insportline",
@@ -242742,7 +243254,7 @@
     690.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Cyklistický dres inSPORTline Pro Team - černo-červeno-bílá",
   "obchod": "insportline",
@@ -242830,7 +243342,7 @@
     684.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Nastavitelná masážní pomůcka inSPORTline Anavi, 6 násadek",
   "obchod": "insportline",
@@ -242918,7 +243430,7 @@
     2490.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Balanční podložka inSPORTline AeroPeanut",
   "obchod": "insportline",
@@ -243006,7 +243518,7 @@
     1090.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Voděodolný tankvak W-TEC Meadowz",
   "obchod": "insportline",
@@ -243082,7 +243594,7 @@
     2890.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Stojan pro příslušenství inSPORTline AR01 • 4+4 háky, 16 pozic",
   "obchod": "insportline",
@@ -243170,7 +243682,7 @@
     1990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Dámské moto boty W-TEC Coregia - černá",
   "obchod": "insportline",
@@ -243286,7 +243798,7 @@
     460.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Triko BLACK HEART Air Fighter - černá",
   "obchod": "insportline",
@@ -243418,7 +243930,7 @@
     52990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Eliptical inSPORTline Velocer ET",
   "obchod": "insportline",
@@ -243602,7 +244114,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - cihlová, vzor oblouk",
   "obchod": "insportline",
@@ -243690,7 +244202,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - šedá, vzor linie",
   "obchod": "insportline",
@@ -243778,7 +244290,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - šedá, vzor oblouk",
   "obchod": "insportline",
@@ -243866,7 +244378,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - zelená, vzor linie",
   "obchod": "insportline",
@@ -243954,7 +244466,7 @@
     469.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Silikonové činky na pilates inSPORTline Silada 2x1 kg",
   "obchod": "insportline",
@@ -244042,7 +244554,7 @@
     719.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Silikonové činky na pilates inSPORTline Silada 2x2 kg",
   "obchod": "insportline",
@@ -244126,7 +244638,7 @@
     1490.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Ergonomická činka na pilates inSPORTline Silathes 91 cm / 6,75 kg",
   "obchod": "insportline",
@@ -244214,7 +244726,7 @@
     549.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Silikonový posilovací kruh na pilates inSPORTline Sirqle 15 cm / 2,25 kg",
   "obchod": "insportline",
@@ -244302,7 +244814,7 @@
     990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Silikonový posilovací kruh na pilates inSPORTline Sirqle 31 cm / 4,5 kg",
   "obchod": "insportline",
@@ -244390,7 +244902,7 @@
     1090.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Silikonový kettlebell na pilates inSPORTline Siltbel 4,5 kg",
   "obchod": "insportline",
@@ -244598,7 +245110,7 @@
     2390.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Comfolder EVO - antracit",
   "obchod": "insportline",
@@ -244686,7 +245198,7 @@
     2390.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Comfolder EVO - béžová",
   "obchod": "insportline",
@@ -244754,7 +245266,7 @@
     1990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p729590/Nastavitelná-bradla-inSPORTline-Alticore.jpg"
   ],
@@ -244790,7 +245302,7 @@
     1390.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Víceúčelová bradla inSPORTline Multixor",
   "obchod": "insportline",
@@ -244838,7 +245350,7 @@
     590.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "fotky": [
    "https://cdn.insportline.eu/product/640x640/32002_Tefabar_2.jpg.webp",
    "https://cdn.insportline.eu/product/640x640/32002_Tefabar.jpg.webp"
@@ -245043,7 +245555,7 @@
     1490.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Multifunkční stativ inSPORTline Vekotris",
   "obchod": "insportline",
@@ -245111,7 +245623,7 @@
     2990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Mini pilates reformer inSPORTline Levanter",
   "obchod": "insportline",
@@ -245175,7 +245687,7 @@
     490.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Rotana inSPORTline Magnetic Play • 36,5 cm - černá",
   "obchod": "insportline",
@@ -245239,7 +245751,7 @@
     490.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Rotana inSPORTline Magnetic Play • 36,5 cm - modrá",
   "obchod": "insportline",
@@ -245303,7 +245815,7 @@
     490.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Rotana inSPORTline Magnetic Play • 36,5 cm - růžová",
   "obchod": "insportline",
@@ -245411,7 +245923,7 @@
     449.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Balanční masážní podložka inSPORTline Balaxor Play - béžová",
   "obchod": "insportline",
@@ -245459,7 +245971,7 @@
     449.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Balanční masážní podložka inSPORTline Balaxor Play - fialová",
   "obchod": "insportline",
@@ -245507,7 +246019,7 @@
     449.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Balanční masážní podložka inSPORTline Balaxor Play - modrá",
   "obchod": "insportline",
@@ -245955,7 +246467,7 @@
     2990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Oquiler - růžová",
   "obchod": "insportline",
@@ -246043,7 +246555,7 @@
     2990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Vyplňující plošina k pilates reformeru inSPORTline Oquiler - zeleno-modrá",
   "obchod": "insportline",
@@ -246131,7 +246643,7 @@
     29990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Pilates reformer inSPORTline Vigeler",
   "obchod": "insportline",
@@ -246203,7 +246715,7 @@
     11990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p728482/Dvouřadý-stojan-na-jednoruční-činky-inSPORTline-Stendor-XL.jpg",
    "https://cdn.insportline.eu/product/320x320/Sada-cinek-inSPORTline-Vin-Bell-Dark-1-20-kg-17.jpg.webp"
@@ -246280,7 +246792,7 @@
     9990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p728480/Dvouřadý-stojan-na-jednoruční-činky-inSPORTline-Stendor.jpg",
    "https://cdn.insportline.eu/product/320x320/Sada-cinek-inSPORTline-Vin-Bell-Dark-1-20-kg-17.jpg.webp"
@@ -246357,7 +246869,7 @@
     9990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Vertikální stojan na jednoruční činky inSPORTline Upsidor • 12 pozic",
   "obchod": "insportline",
@@ -246809,7 +247321,7 @@
     5489.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Žebřiny inSPORTline Dualmar 195x65 cm s hrazdou",
   "obchod": "insportline",
@@ -246897,7 +247409,7 @@
     5789.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Žebřiny inSPORTline Dualmar 220x65 cm s hrazdou",
   "obchod": "insportline",
@@ -247041,7 +247553,7 @@
     6999.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Žebřiny inSPORTline Dualmar 250x90 cm s hrazdou",
   "obchod": "insportline",
@@ -247129,7 +247641,7 @@
     6999.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Žebřiny inSPORTline Shapemar 220x90 cm s hrazdou",
   "obchod": "insportline",
@@ -247217,7 +247729,7 @@
     7489.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Žebřiny inSPORTline Shapemar 240x90 cm s hrazdou",
   "obchod": "insportline",
@@ -247305,7 +247817,7 @@
     7989.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Žebřiny inSPORTline Shapemar 250x90 cm s hrazdou",
   "obchod": "insportline",
@@ -247393,7 +247905,7 @@
     31990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Pilates reformer inSPORTline Comfolder EVO s monitorem a stativem - antracit",
   "obchod": "insportline",
@@ -247481,7 +247993,7 @@
     31990.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Pilates reformer inSPORTline Comfolder EVO s monitorem a stativem - béžová",
   "obchod": "insportline",
@@ -247569,7 +248081,7 @@
     13790.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Pilates reformer inSPORTline Auraler s monitorem a stativem",
   "obchod": "insportline",
@@ -247657,7 +248169,7 @@
     28490.0
    ]
   ],
-  "dostupnost": "skladem – 28.12.  u Vás",
+  "dostupnost": "skladem – 29.12.  u Vás",
   "naposledy": "2026-12-23",
   "nazev": "Pilates reformer inSPORTline Driftaler s monitorem a stativem",
   "obchod": "insportline",
@@ -249209,6 +249721,10 @@
    [
     "2026-12-17",
     16599.0
+   ],
+   [
+    "2026-12-23",
+    16599.0
    ]
   ],
   "dostupnost": "",
@@ -249223,7 +249739,7 @@
    "https://www.posilovaci-stroj.cz/User_Files/photos/68bed542b0e39multifunkcni.posilovaci.stojan.s.prislusenstvim.hms.klt22.cerveny.drep.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Multifunkční posilovací stojan s příslušenstvím HMS KLT22 červený",
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
@@ -249636,10 +250152,14 @@
    [
     "2026-12-17",
     21579.0
+   ],
+   [
+    "2026-12-23",
+    21579.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací klec Power Rack HMS KLT3110",
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
@@ -249700,10 +250220,14 @@
    [
     "2026-12-17",
     10960.0
+   ],
+   [
+    "2026-12-23",
+    10706.0
    ]
   ],
   "dostupnost": "",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Posilovací klec skládací HMS KLT23 červená",
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
@@ -252155,6 +252679,10 @@
    [
     "2026-12-17",
     4813.0
+   ],
+   [
+    "2026-12-23",
+    4813.0
    ]
   ],
   "dostupnost": "",
@@ -252169,7 +252697,7 @@
    "https://www.ribstole.cz/User_Files/photos/62c2c3042ec11img6.jpg"
   ],
   "fotky_datum": "2026-12-05",
-  "naposledy": "2026-12-17",
+  "naposledy": "2026-12-23",
   "nazev": "Víceúčelový stojan HMS PWS08",
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
@@ -275587,7 +276115,7 @@
     33810.0
    ]
   ],
-  "dostupnost": "Už brzy skladem, dorazí k nám 29.12.2026",
+  "dostupnost": "Skladem",
   "naposledy": "2026-12-23",
   "nazev": "Set  TRINFIT ELITE Rack TRIPLE velký  2,5-25 kg",
   "obchod": "trinfit",
@@ -276819,7 +277347,7 @@
     8597.0
    ]
   ],
-  "dostupnost": "Už brzy skladem, dorazí k nám 29.12.2026",
+  "dostupnost": "Skladem",
   "naposledy": "2026-12-23",
   "nazev": "Stojan na jednoručky TRINFIT TRIPLE Rack velký",
   "obchod": "trinfit",
@@ -277347,7 +277875,7 @@
     5290.0
    ]
   ],
-  "dostupnost": "Už brzy skladem, dorazí k nám 29.12.2026",
+  "dostupnost": "Skladem",
   "naposledy": "2026-12-23",
   "nazev": "Stojan na kotouče TRINFIT X-RACK",
   "obchod": "trinfit",
@@ -282891,7 +283419,7 @@
     9990.0
    ]
   ],
-  "dostupnost": "Už brzy skladem, dorazí k nám 23.12.2026",
+  "dostupnost": "Skladem",
   "naposledy": "2026-12-23",
   "nazev": "TRINFIT Pilates Reformer light",
   "obchod": "trinfit",
