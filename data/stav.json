@@ -26,12 +26,12 @@
  },
  "fitham": {
   "nazev": "FITHAM",
-  "produktu": 654,
-  "chyb": 0
+  "produktu": 551,
+  "chyb": 1
  },
  "fitsport": {
   "nazev": "FitSport",
-  "produktu": 545,
+  "produktu": 543,
   "chyb": 0
  },
  "domacifitness": {
