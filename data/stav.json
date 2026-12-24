@@ -21,8 +21,8 @@
  },
  "duvlan": {
   "nazev": "Duvlan",
-  "produktu": 172,
-  "chyb": 1
+  "produktu": 0,
+  "chyb": 6
  },
  "fitham": {
   "nazev": "FITHAM",
@@ -41,8 +41,8 @@
  },
  "truesteel": {
   "nazev": "Truesteel",
-  "produktu": 66,
-  "chyb": 0
+  "produktu": 48,
+  "chyb": 1
  },
  "globalfitness360": {
   "nazev": "360globalfitness",
@@ -51,8 +51,8 @@
  },
  "fubo": {
   "nazev": "FUBO",
-  "produktu": 349,
-  "chyb": 0
+  "produktu": 0,
+  "chyb": 6
  },
  "alfit": {
   "nazev": "Alfit",
