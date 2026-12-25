@@ -6,7 +6,7 @@
  },
  "insportline": {
   "nazev": "inSPORTline",
-  "produktu": 62,
+  "produktu": 61,
   "chyb": 0
  },
  "trinfit": {
@@ -41,8 +41,8 @@
  },
  "truesteel": {
   "nazev": "Truesteel",
-  "produktu": 48,
-  "chyb": 1
+  "produktu": 66,
+  "chyb": 0
  },
  "globalfitness360": {
   "nazev": "360globalfitness",
