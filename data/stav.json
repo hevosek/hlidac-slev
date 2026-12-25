@@ -21,8 +21,8 @@
  },
  "duvlan": {
   "nazev": "Duvlan",
-  "produktu": 0,
-  "chyb": 6
+  "produktu": 172,
+  "chyb": 1
  },
  "fitham": {
   "nazev": "FITHAM",
@@ -51,8 +51,8 @@
  },
  "fubo": {
   "nazev": "FUBO",
-  "produktu": 0,
-  "chyb": 6
+  "produktu": 349,
+  "chyb": 0
  },
  "alfit": {
   "nazev": "Alfit",
