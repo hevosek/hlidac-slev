@@ -6,7 +6,7 @@
  },
  "insportline": {
   "nazev": "inSPORTline",
-  "produktu": 61,
+  "produktu": 60,
   "chyb": 0
  },
  "trinfit": {
@@ -16,7 +16,7 @@
  },
  "hopsport": {
   "nazev": "Hop-Sport",
-  "produktu": 221,
+  "produktu": 218,
   "chyb": 0
  },
  "duvlan": {
@@ -46,8 +46,8 @@
  },
  "globalfitness360": {
   "nazev": "360globalfitness",
-  "produktu": 156,
-  "chyb": 0
+  "produktu": 144,
+  "chyb": 1
  },
  "fubo": {
   "nazev": "FUBO",
