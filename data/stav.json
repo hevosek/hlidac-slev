@@ -16,7 +16,7 @@
  },
  "hopsport": {
   "nazev": "Hop-Sport",
-  "produktu": 216,
+  "produktu": 214,
   "chyb": 0
  },
  "duvlan": {
@@ -46,8 +46,8 @@
  },
  "globalfitness360": {
   "nazev": "360globalfitness",
-  "produktu": 133,
-  "chyb": 1
+  "produktu": 156,
+  "chyb": 0
  },
  "fubo": {
   "nazev": "FUBO",
