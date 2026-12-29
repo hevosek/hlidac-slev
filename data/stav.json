@@ -1,7 +1,7 @@
 {
  "gorillasports": {
   "nazev": "Gorilla Sports",
-  "produktu": 112,
+  "produktu": 111,
   "chyb": 0
  },
  "insportline": {
@@ -26,12 +26,12 @@
  },
  "fitham": {
   "nazev": "FITHAM",
-  "produktu": 652,
+  "produktu": 651,
   "chyb": 0
  },
  "fitsport": {
   "nazev": "FitSport",
-  "produktu": 543,
+  "produktu": 542,
   "chyb": 0
  },
  "domacifitness": {
@@ -51,8 +51,8 @@
  },
  "fubo": {
   "nazev": "FUBO",
-  "produktu": 0,
-  "chyb": 6
+  "produktu": 349,
+  "chyb": 0
  },
  "alfit": {
   "nazev": "Alfit",
