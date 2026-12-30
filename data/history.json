@@ -26894,7 +26894,7 @@
   "obchod_nazev": "360globalfitness",
   "obrazek": "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/b/1/b1833bcdd3a072582daf4913956b2d71-32532-1101284065.jpg",
   "puvodni_cena": 3490.0,
-  "vypis": "https://www.360globalfitness.cz/akce"
+  "vypis": "https://www.360globalfitness.cz/vyprodej"
  },
  "https://www.360globalfitness.cz/p/arsenal-kotouc-chrom-guma-0-5-kg-otvor-25mm": {
   "ceny": [
@@ -31926,7 +31926,7 @@
   "obchod_nazev": "360globalfitness",
   "obrazek": "https://posilovaci-stroje.s24.cdn-upgates.com/_cache/8/3/8315cbe33597a40b8d5ea7ef01b58509-32535-1101228522.jpg",
   "puvodni_cena": 2299.0,
-  "vypis": "https://www.360globalfitness.cz/akce"
+  "vypis": "https://www.360globalfitness.cz/vyprodej"
  },
  "https://www.360globalfitness.cz/p/jordan-bumper-kotouc-pogumovany-25-kg-otvor-50-mm": {
   "ceny": [
@@ -34403,7 +34403,7 @@
     5990.0
    ]
   ],
-  "dostupnost": "3 ks a méně",
+  "dostupnost": "Není skladem",
   "naposledy": "2026-12-30",
   "nazev": "Olympijská osa ATX LINE Training Bar 2200/50 mm, 20 kg - BLACK OXID",
   "obchod": "globalfitness360",
@@ -79421,7 +79421,7 @@
    ],
    [
     "2026-12-30",
-    6043.0
+    5726.0
    ]
   ],
   "dostupnost": "",
@@ -84406,7 +84406,7 @@
    ],
    [
     "2026-12-30",
-    4599.0
+    3690.0
    ]
   ],
   "dostupnost": "",
@@ -84415,7 +84415,7 @@
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
   "obrazek": "https://www.domaci-fitness.cz/User_Files/photos/thumbs/tm220-180_63205369be838stojany.pod.velkou.cinku.se.zarazkami.jpg",
-  "puvodni_cena": null,
+  "puvodni_cena": 4179.0,
   "vypis": "https://www.domaci-fitness.cz/stojany-na-cinky"
  },
  "https://www.domaci-fitness.cz/medicinbal-gala-cerny": {
@@ -88455,7 +88455,7 @@
    ],
    [
     "2026-12-30",
-    5968.0
+    5643.0
    ]
   ],
   "dostupnost": "",
@@ -91031,7 +91031,7 @@
    ],
    [
     "2026-12-30",
-    390.0
+    264.0
    ]
   ],
   "dostupnost": "",
@@ -92234,7 +92234,7 @@
    ],
    [
     "2026-12-30",
-    3678.0
+    3485.0
    ]
   ],
   "dostupnost": "",
@@ -92254,7 +92254,7 @@
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
   "obrazek": "https://www.domaci-fitness.cz/User_Files/photos/thumbs/tm220-180_5b964e0eb7616zatezova.vesta.dbx.bushido.130.kg.1.jpg",
-  "puvodni_cena": null,
+  "puvodni_cena": 3499.0,
   "vypis": "https://www.domaci-fitness.cz/zateze-male-cinky"
  },
  "https://www.domaci-fitness.cz/zatezova-vesta-dbx-bushido-1-36-kg": {
@@ -92361,7 +92361,7 @@
    ],
    [
     "2026-12-30",
-    3817.0
+    3618.0
    ]
   ],
   "dostupnost": "",
@@ -92370,7 +92370,7 @@
   "obchod": "domacifitness",
   "obchod_nazev": "Domácí Fitness",
   "obrazek": "https://www.domaci-fitness.cz/User_Files/photos/thumbs/tm220-180_5ba13fd54b4a9zatezova.vesta.dbx.bushido.136.kg.jpg",
-  "puvodni_cena": null,
+  "puvodni_cena": 3790.0,
   "vypis": "https://www.domaci-fitness.cz/zateze-male-cinky"
  },
  "https://www.domaci-fitness.cz/zatezova-vesta-dbx-bushido-1-40-kg": {
@@ -92477,7 +92477,7 @@
    ],
    [
     "2026-12-30",
-    4641.0
+    4398.0
    ]
   ],
   "dostupnost": "",
@@ -93730,7 +93730,7 @@
    ],
    [
     "2026-12-30",
-    1751.0
+    1659.0
    ]
   ],
   "dostupnost": "",
@@ -119356,6 +119356,10 @@
    [
     "2026-12-29",
     5570.0
+   ],
+   [
+    "2026-12-30",
+    5570.0
    ]
   ],
   "dostupnost": "skladem",
@@ -119363,7 +119367,7 @@
    "https://data.fitham.cz/photo/product_large/384982/cinkovy-set-premium-kovovy-100-kg.desktop?1787034114"
   ],
   "fotky_datum": "2026-12-22",
-  "naposledy": "2026-12-29",
+  "naposledy": "2026-12-30",
   "nazev": "Činkový set PREMIUM kovový 100 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -119404,6 +119408,10 @@
    [
     "2026-12-29",
     6900.0
+   ],
+   [
+    "2026-12-30",
+    6900.0
    ]
   ],
   "dostupnost": "skladem",
@@ -119411,7 +119419,7 @@
    "https://data.fitham.cz/photo/product_large/384981/cinkovy-set-premium-kovovy-130-kg.desktop?1787034114"
   ],
   "fotky_datum": "2026-12-22",
-  "naposledy": "2026-12-29",
+  "naposledy": "2026-12-30",
   "nazev": "Činkový set PREMIUM kovový 130 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -119452,6 +119460,10 @@
    [
     "2026-12-29",
     3480.0
+   ],
+   [
+    "2026-12-30",
+    3480.0
    ]
   ],
   "dostupnost": "skladem",
@@ -119459,7 +119471,7 @@
    "https://data.fitham.cz/photo/product_large/384984/cinkovy-set-premium-kovovy-60-kg.desktop?1787034114"
   ],
   "fotky_datum": "2026-12-22",
-  "naposledy": "2026-12-29",
+  "naposledy": "2026-12-30",
   "nazev": "Činkový set PREMIUM kovový 60 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -119500,6 +119512,10 @@
    [
     "2026-12-29",
     4530.0
+   ],
+   [
+    "2026-12-30",
+    4530.0
    ]
   ],
   "dostupnost": "skladem",
@@ -119507,7 +119523,7 @@
    "https://data.fitham.cz/photo/product_large/384983/cinkovy-set-premium-kovovy-80-kg.desktop?1787034114"
   ],
   "fotky_datum": "2026-12-22",
-  "naposledy": "2026-12-29",
+  "naposledy": "2026-12-30",
   "nazev": "Činkový set PREMIUM kovový 80 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -125659,7 +125675,7 @@
    ],
    [
     "2026-12-30",
-    4816.0
+    4564.0
    ]
   ],
   "dostupnost": "BackOrder",
@@ -158416,6 +158432,10 @@
    [
     "2026-12-29",
     4430.0
+   ],
+   [
+    "2026-12-30",
+    4420.0
    ]
   ],
   "dostupnost": "skladem",
@@ -158430,7 +158450,7 @@
    "https://data.fitham.cz/photo/product_large/267530/posilovaci-lavice-bench-press-posilovaci-set-vifito-u150-set-cinek-50-kg.desktop?1786691954"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-29",
+  "naposledy": "2026-12-30",
   "nazev": "Posilovací lavice bench press Posilovací set VIFITO U150 + set činek 50 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -165892,6 +165912,10 @@
    [
     "2026-12-28",
     6450.0
+   ],
+   [
+    "2026-12-30",
+    6450.0
    ]
   ],
   "dostupnost": "skladem",
@@ -165906,7 +165930,7 @@
    "https://data.fitham.cz/photo/product_large/316618/posilovaci-lavice-tunturi-centuri-ub100.desktop?1786990766"
   ],
   "fotky_datum": "2026-12-06",
-  "naposledy": "2026-12-28",
+  "naposledy": "2026-12-30",
   "nazev": "Posilovací lavice Tunturi Centuri UB100",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -182630,7 +182654,7 @@
    ],
    [
     "2026-12-30",
-    16740.0
+    15190.0
    ]
   ],
   "dostupnost": "skladem",
@@ -182757,7 +182781,7 @@
    ],
    [
     "2026-12-30",
-    23190.0
+    20940.0
    ]
   ],
   "dostupnost": "skladem",
@@ -182884,7 +182908,7 @@
    ],
    [
     "2026-12-30",
-    28560.0
+    25530.0
    ]
   ],
   "dostupnost": "skladem",
@@ -183138,7 +183162,7 @@
    ],
    [
     "2026-12-30",
-    3220.0
+    2880.0
    ]
   ],
   "dostupnost": "skladem",
@@ -183265,7 +183289,7 @@
    ],
    [
     "2026-12-30",
-    15400.0
+    14820.0
    ]
   ],
   "dostupnost": "skladem",
@@ -183392,7 +183416,7 @@
    ],
    [
     "2026-12-30",
-    21930.0
+    21350.0
    ]
   ],
   "dostupnost": "skladem",
@@ -183519,7 +183543,7 @@
    ],
    [
     "2026-12-30",
-    27320.0
+    26740.0
    ]
   ],
   "dostupnost": "skladem",
@@ -183696,6 +183720,10 @@
    [
     "2026-12-29",
     2910.0
+   ],
+   [
+    "2026-12-30",
+    2910.0
    ]
   ],
   "dostupnost": "skladem",
@@ -183703,7 +183731,7 @@
    "https://data.fitham.cz/photo/product_large/384985/set-cinek-premium-kovovy-50-kg.desktop?1787034114"
   ],
   "fotky_datum": "2026-12-22",
-  "naposledy": "2026-12-29",
+  "naposledy": "2026-12-30",
   "nazev": "Set činek PREMIUM kovový 50 kg",
   "obchod": "fitham",
   "obchod_nazev": "FITHAM",
@@ -188168,7 +188196,7 @@
    ],
    [
     "2026-12-30",
-    26720.0
+    26630.0
    ]
   ],
   "dostupnost": "skladem",
@@ -229343,7 +229371,7 @@
    ],
    [
     "2026-12-30",
-    4430.0
+    4420.0
    ]
   ],
   "dostupnost": "",
@@ -313072,7 +313100,7 @@
     1455.0
    ]
   ],
-  "dostupnost": "skladem\n                        3 ks",
+  "dostupnost": "skladem\n                        2 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/48/91793/1664976766-518623-big.jpg",
    "https://img.gorillasports.cz/p/48/91793/1664976765-119456-big.jpg",
@@ -313453,7 +313481,7 @@
     3208.0
    ]
   ],
-  "dostupnost": "skladem\n                        2 ks",
+  "dostupnost": "skladem\n                        1 ks",
   "fotky": [
    "https://img.gorillasports.cz/p/48/86916/1641999350-373228-big.jpg",
    "https://img.gorillasports.cz/p/48/86916/1641999350-217214-big.jpg",
@@ -316269,7 +316297,7 @@
     8243.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "fotky": [
    "https://cdn.insportline.eu/product/640x640/ceo200_big.jpg.webp",
    "https://cdn.insportline.eu/product/640x640/ceo200space_big.jpg.webp",
@@ -316392,7 +316420,7 @@
     7595.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Posilovač tricepsů - Hydraulicline CAC700 - černá",
   "obchod": "insportline",
@@ -316508,7 +316536,7 @@
     990.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Vodní činka inSPORTline Quabell 8 kg",
   "obchod": "insportline",
@@ -316624,7 +316652,7 @@
     1190.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Posilovací vak s úchopy inSPORTline Fitbag Camu 5 kg",
   "obchod": "insportline",
@@ -316740,7 +316768,7 @@
     1649.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Posilovací vak s úchopy inSPORTline Fitbag Camu 25 kg",
   "obchod": "insportline",
@@ -316856,7 +316884,7 @@
     2970.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Náramkové hodinky inSPORTline Brayley",
   "obchod": "insportline",
@@ -316972,7 +317000,7 @@
     333.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Ocelový přívěsek W-TEC Exorcis",
   "obchod": "insportline",
@@ -317088,7 +317116,7 @@
     290.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Ocelový přívěsek W-TEC Necroman",
   "obchod": "insportline",
@@ -317204,7 +317232,7 @@
     1490.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Pojízdný stojan na 50 mm kotouče inSPORTline Welo",
   "obchod": "insportline",
@@ -317320,7 +317348,7 @@
     1290.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Posilovací lano WaveRope Battle 35 mm - 12 m - černo-žlutá",
   "obchod": "insportline",
@@ -317428,7 +317456,7 @@
     199.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p572422/Bandáž-zápěstí-WTB04-05.jpg",
    "https://cdn.insportline.eu/product/320x320/TH575_bandaz_zapesti.jpg.webp"
@@ -317549,7 +317577,7 @@
     779.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Dámský podprsenkový top inSPORTline Azareta - černá",
   "obchod": "insportline",
@@ -317665,7 +317693,7 @@
     989.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Dámské legíny inSPORTline Highwaist - černá",
   "obchod": "insportline",
@@ -317805,7 +317833,7 @@
     979.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Dámská mikina inSPORTline Overhoodie - černá",
   "obchod": "insportline",
@@ -317921,7 +317949,7 @@
     779.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Pánské teplákové kraťasy inSPORTline Easystrap - khaki",
   "obchod": "insportline",
@@ -318077,7 +318105,7 @@
     690.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Cyklistický dres inSPORTline Pro Team - černo-červeno-bílá",
   "obchod": "insportline",
@@ -318193,7 +318221,7 @@
     684.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Nastavitelná masážní pomůcka inSPORTline Anavi, 6 násadek",
   "obchod": "insportline",
@@ -318221,7 +318249,7 @@
     169.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Doplněk stravy s vitaminy B inSPORTline B-Komplex, 90 kapslí",
   "obchod": "insportline",
@@ -318337,7 +318365,7 @@
     2490.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Balanční podložka inSPORTline AeroPeanut",
   "obchod": "insportline",
@@ -318453,7 +318481,7 @@
     1090.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Voděodolný tankvak W-TEC Meadowz",
   "obchod": "insportline",
@@ -318581,7 +318609,7 @@
     2890.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Stojan pro příslušenství inSPORTline AR01 • 4+4 háky, 16 pozic",
   "obchod": "insportline",
@@ -318697,7 +318725,7 @@
     1990.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Dámské moto boty W-TEC Coregia - černá",
   "obchod": "insportline",
@@ -318841,7 +318869,7 @@
     460.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Triko BLACK HEART Air Fighter - černá",
   "obchod": "insportline",
@@ -318901,7 +318929,7 @@
     2444.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "fotky": [
    "https://cdn.insportline.eu/product/640x640/GFB350_Hero02.jpg.webp",
    "https://cdn.insportline.eu/product/640x640/GFB350.jpg.webp",
@@ -319025,7 +319053,7 @@
     52990.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Eliptical inSPORTline Velocer ET",
   "obchod": "insportline",
@@ -319237,7 +319265,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - cihlová, vzor oblouk",
   "obchod": "insportline",
@@ -319353,7 +319381,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - šedá, vzor linie",
   "obchod": "insportline",
@@ -319469,7 +319497,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - šedá, vzor oblouk",
   "obchod": "insportline",
@@ -319585,7 +319613,7 @@
     489.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Podložka na pilates reformer inSPORTline Suelder - zelená, vzor linie",
   "obchod": "insportline",
@@ -319701,7 +319729,7 @@
     469.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Silikonové činky na pilates inSPORTline Silada 2x1 kg",
   "obchod": "insportline",
@@ -319817,7 +319845,7 @@
     719.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Silikonové činky na pilates inSPORTline Silada 2x2 kg",
   "obchod": "insportline",
@@ -319929,7 +319957,7 @@
     1490.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Ergonomická činka na pilates inSPORTline Silathes 91 cm / 6,75 kg",
   "obchod": "insportline",
@@ -320045,7 +320073,7 @@
     549.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Silikonový posilovací kruh na pilates inSPORTline Sirqle 15 cm / 2,25 kg",
   "obchod": "insportline",
@@ -320161,7 +320189,7 @@
     990.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Silikonový posilovací kruh na pilates inSPORTline Sirqle 31 cm / 4,5 kg",
   "obchod": "insportline",
@@ -320277,7 +320305,7 @@
     1090.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Silikonový kettlebell na pilates inSPORTline Siltbel 4,5 kg",
   "obchod": "insportline",
@@ -320685,7 +320713,7 @@
     1990.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p729590/Nastavitelná-bradla-inSPORTline-Alticore.jpg"
   ],
@@ -320749,7 +320777,7 @@
     1390.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Víceúčelová bradla inSPORTline Multixor",
   "obchod": "insportline",
@@ -320825,7 +320853,7 @@
     590.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "fotky": [
    "https://cdn.insportline.eu/product/640x640/32002_Tefabar_2.jpg.webp",
    "https://cdn.insportline.eu/product/640x640/32002_Tefabar.jpg.webp"
@@ -321058,7 +321086,7 @@
     1490.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Multifunkční stativ inSPORTline Vekotris",
   "obchod": "insportline",
@@ -321154,7 +321182,7 @@
     2990.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Mini pilates reformer inSPORTline Levanter",
   "obchod": "insportline",
@@ -321566,7 +321594,7 @@
     449.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Balanční masážní podložka inSPORTline Balaxor Play - béžová",
   "obchod": "insportline",
@@ -321642,7 +321670,7 @@
     449.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Balanční masážní podložka inSPORTline Balaxor Play - fialová",
   "obchod": "insportline",
@@ -321718,7 +321746,7 @@
     449.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Balanční masážní podložka inSPORTline Balaxor Play - modrá",
   "obchod": "insportline",
@@ -322470,7 +322498,7 @@
     11990.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p728482/Dvouřadý-stojan-na-jednoruční-činky-inSPORTline-Stendor-XL.jpg",
    "https://cdn.insportline.eu/product/320x320/Sada-cinek-inSPORTline-Vin-Bell-Dark-1-20-kg-17.jpg.webp"
@@ -322575,7 +322603,7 @@
     9990.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "fotky": [
    "https://www.insportline.cz/p728480/Dvouřadý-stojan-na-jednoruční-činky-inSPORTline-Stendor.jpg",
    "https://cdn.insportline.eu/product/320x320/Sada-cinek-inSPORTline-Vin-Bell-Dark-1-20-kg-17.jpg.webp"
@@ -322680,7 +322708,7 @@
     9990.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Vertikální stojan na jednoruční činky inSPORTline Upsidor • 12 pozic",
   "obchod": "insportline",
@@ -323160,7 +323188,7 @@
     5489.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Žebřiny inSPORTline Dualmar 195x65 cm s hrazdou",
   "obchod": "insportline",
@@ -323276,7 +323304,7 @@
     5789.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Žebřiny inSPORTline Dualmar 220x65 cm s hrazdou",
   "obchod": "insportline",
@@ -323448,7 +323476,7 @@
     6999.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Žebřiny inSPORTline Dualmar 250x90 cm s hrazdou",
   "obchod": "insportline",
@@ -323564,7 +323592,7 @@
     6999.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Žebřiny inSPORTline Shapemar 220x90 cm s hrazdou",
   "obchod": "insportline",
@@ -323680,7 +323708,7 @@
     7489.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Žebřiny inSPORTline Shapemar 240x90 cm s hrazdou",
   "obchod": "insportline",
@@ -323796,7 +323824,7 @@
     7989.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Žebřiny inSPORTline Shapemar 250x90 cm s hrazdou",
   "obchod": "insportline",
@@ -323912,7 +323940,7 @@
     31990.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Pilates reformer inSPORTline Comfolder EVO s monitorem a stativem - antracit",
   "obchod": "insportline",
@@ -324028,7 +324056,7 @@
     31990.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Pilates reformer inSPORTline Comfolder EVO s monitorem a stativem - béžová",
   "obchod": "insportline",
@@ -324144,7 +324172,7 @@
     13790.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Pilates reformer inSPORTline Auraler s monitorem a stativem",
   "obchod": "insportline",
@@ -324260,7 +324288,7 @@
     28490.0
    ]
   ],
-  "dostupnost": "skladem – 4.1.  u Vás",
+  "dostupnost": "skladem – 5.1.  u Vás",
   "naposledy": "2026-12-30",
   "nazev": "Pilates reformer inSPORTline Driftaler s monitorem a stativem",
   "obchod": "insportline",
@@ -324393,7 +324421,7 @@
    ],
    [
     "2026-12-30",
-    7883.0
+    7469.0
    ]
   ],
   "dostupnost": "",
@@ -326271,7 +326299,7 @@
    ],
    [
     "2026-12-30",
-    17999.0
+    16599.0
    ]
   ],
   "dostupnost": "",
@@ -326746,7 +326774,7 @@
    ],
    [
     "2026-12-30",
-    9990.0
+    9717.0
    ]
   ],
   "dostupnost": "",
@@ -326838,7 +326866,7 @@
    ],
    [
     "2026-12-30",
-    23399.0
+    21579.0
    ]
   ],
   "dostupnost": "",
@@ -326930,7 +326958,7 @@
    ],
    [
     "2026-12-30",
-    11609.0
+    10706.0
    ]
   ],
   "dostupnost": "",
@@ -330120,7 +330148,7 @@
    ],
    [
     "2026-12-30",
-    4999.0
+    4813.0
    ]
   ],
   "dostupnost": "",
@@ -358854,10 +358882,21 @@
    ],
    [
     "2026-12-30",
-    15400.0
+    14820.0
    ]
   ],
   "dostupnost": "Skladem",
+  "fotky": [
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t440-m470_69dddc54affadsada.olympijskych.kotoucu.trinfit.premium.110.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_69dddc54affadsada.olympijskych.kotoucu.trinfit.premium.110.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tm500-600_69dddc54affadsada.olympijskych.kotoucu.trinfit.premium.110.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_69dddc54affadsada.olympijskych.kotoucu.trinfit.premium.110.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_69dddc74d8bd3olympijsky.kotouc.trinfit.ocelovy.premium.varianty.detail.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_69dddc74d8bd3olympijsky.kotouc.trinfit.ocelovy.premium.varianty.detail.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_69dddc74d817colympijsky.kotouc.trinfit.ocelovy.premium.na.ose.4.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_69dddc74d817colympijsky.kotouc.trinfit.ocelovy.premium.na.ose.4.jpg"
+  ],
+  "fotky_datum": "2026-12-30",
   "naposledy": "2026-12-30",
   "nazev": "Sada olympijských kotoučů TRINFIT ocelové PREMIUM 110 kg",
   "obchod": "trinfit",
@@ -358970,10 +359009,21 @@
    ],
    [
     "2026-12-30",
-    21930.0
+    21350.0
    ]
   ],
   "dostupnost": "Skladem",
+  "fotky": [
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t440-m470_69dddc4ff2777sada.olympijskych.kotoucu.trinfit.premium.160.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_69dddc4ff2777sada.olympijskych.kotoucu.trinfit.premium.160.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tm500-600_69dddc4ff2777sada.olympijskych.kotoucu.trinfit.premium.160.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_69dddc4ff2777sada.olympijskych.kotoucu.trinfit.premium.160.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_69dddc79ae9f6olympijsky.kotouc.trinfit.ocelovy.premium.varianty.detail.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_69dddc79ae9f6olympijsky.kotouc.trinfit.ocelovy.premium.varianty.detail.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_69dddc79ad9d7olympijsky.kotouc.trinfit.ocelovy.premium.na.ose.5.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_69dddc79ad9d7olympijsky.kotouc.trinfit.ocelovy.premium.na.ose.5.jpg"
+  ],
+  "fotky_datum": "2026-12-30",
   "naposledy": "2026-12-30",
   "nazev": "Sada olympijských kotoučů TRINFIT ocelové PREMIUM 160 kg",
   "obchod": "trinfit",
@@ -359086,10 +359136,21 @@
    ],
    [
     "2026-12-30",
-    27320.0
+    26740.0
    ]
   ],
   "dostupnost": "Skladem",
+  "fotky": [
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t440-m470_69dddc4ca7ae9sada.olympijskych.kotoucu.trinfit.premium.200.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_69dddc4ca7ae9sada.olympijskych.kotoucu.trinfit.premium.200.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tm500-600_69dddc4ca7ae9sada.olympijskych.kotoucu.trinfit.premium.200.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_69dddc4ca7ae9sada.olympijskych.kotoucu.trinfit.premium.200.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_69dddc7aede37olympijsky.kotouc.trinfit.ocelovy.premium.varianty.detail.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_69dddc7aede37olympijsky.kotouc.trinfit.ocelovy.premium.varianty.detail.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_69dddc7aecc28olympijsky.kotouc.trinfit.ocelovy.premium.na.ose.5.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_69dddc7aecc28olympijsky.kotouc.trinfit.ocelovy.premium.na.ose.5.jpg"
+  ],
+  "fotky_datum": "2026-12-30",
   "naposledy": "2026-12-30",
   "nazev": "Sada olympijských kotoučů TRINFIT ocelové PREMIUM 200 kg",
   "obchod": "trinfit",
@@ -360710,10 +360771,21 @@
    ],
    [
     "2026-12-30",
-    99980.0
+    96980.0
    ]
   ],
   "dostupnost": "Skladem",
+  "fotky": [
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t440-m470_6a01df5193af9stojan.na.jednorucky.trinfit.rack.duo.twin.elite.50.kg.2.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_6a01df5193af9stojan.na.jednorucky.trinfit.rack.duo.twin.elite.50.kg.2.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tm500-600_6a01df5193af9stojan.na.jednorucky.trinfit.rack.duo.twin.elite.50.kg.2.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_6a01df5193af9stojan.na.jednorucky.trinfit.rack.duo.twin.elite.50.kg.2.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_6a01df519621cstojan.na.jednorucky.trinfit.rack.duo.twin.elite.celne.50.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_6a01df519621cstojan.na.jednorucky.trinfit.rack.duo.twin.elite.celne.50.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_6a01df5195c8astojan.na.jednorucky.trinfit.rack.duo.twin.elite.50.kg.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_6a01df5195c8astojan.na.jednorucky.trinfit.rack.duo.twin.elite.50.kg.jpg"
+  ],
+  "fotky_datum": "2026-12-30",
   "naposledy": "2026-12-30",
   "nazev": "Set TRINFIT ELITE Rack Duo Twin 2,5–50 kg – Single Rack",
   "obchod": "trinfit",
@@ -360826,10 +360898,21 @@
    ],
    [
     "2026-12-30",
-    108210.0
+    105200.0
    ]
   ],
   "dostupnost": "Skladem",
+  "fotky": [
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t440-m470_6a02d64e6e781set.trinfit.elite.rack.duo.twin.2555.kg.double.rack.komplet.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_6a02d64e6e781set.trinfit.elite.rack.duo.twin.2555.kg.double.rack.komplet.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tm500-600_6a02d64e6e781set.trinfit.elite.rack.duo.twin.2555.kg.double.rack.komplet.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_6a02d64e6e781set.trinfit.elite.rack.duo.twin.2555.kg.double.rack.komplet.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_6a02d64e6a5a5set.trinfit.elite.rack.duo.twin.2555.kg.double.rack.1.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_6a02d64e6a5a5set.trinfit.elite.rack.duo.twin.2555.kg.double.rack.1.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_6a02d64e6d63fset.trinfit.elite.rack.duo.twin.2555.kg.double.rack.2.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_6a02d64e6d63fset.trinfit.elite.rack.duo.twin.2555.kg.double.rack.2.jpg"
+  ],
+  "fotky_datum": "2026-12-30",
   "naposledy": "2026-12-30",
   "nazev": "Set TRINFIT ELITE Rack Duo Twin 2,5–55 kg – Double Rack",
   "obchod": "trinfit",
@@ -360942,10 +361025,21 @@
    ],
    [
     "2026-12-30",
-    33810.0
+    31930.0
    ]
   ],
   "dostupnost": "Skladem",
+  "fotky": [
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t440-m470_6a01de6a61aa0stojan.na.jednorucky.trinfit.triple.rack.velky.nalozena.z.uhlu.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_6a01de6a61aa0stojan.na.jednorucky.trinfit.triple.rack.velky.nalozena.z.uhlu.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tm500-600_6a01de6a61aa0stojan.na.jednorucky.trinfit.triple.rack.velky.nalozena.z.uhlu.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_6a01de6a61aa0stojan.na.jednorucky.trinfit.triple.rack.velky.nalozena.z.uhlu.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_6a01de6a6b5dastojan.na.jednorucky.trinfit.triple.rack.velky.nalozena.celne.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_6a01de6a6b5dastojan.na.jednorucky.trinfit.triple.rack.velky.nalozena.celne.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/t500-m600_6a01de6a6bae8stojan.na.jednorucky.trinfit.triple.rack.velky.nalozena.detail.jpg",
+   "https://www.trinfit.cz/User_Files/photos/thumbs/tf88-f90_6a01de6a6bae8stojan.na.jednorucky.trinfit.triple.rack.velky.nalozena.detail.jpg"
+  ],
+  "fotky_datum": "2026-12-30",
   "naposledy": "2026-12-30",
   "nazev": "Set  TRINFIT ELITE Rack TRIPLE velký  2,5-25 kg",
   "obchod": "trinfit",
@@ -377986,6 +378080,22 @@
   "puvodni_cena": 11900.0,
   "vypis": "https://www.truesteel.cz/akce"
  },
+ "https://www.truesteel.cz/p/drevena-lezecka-stena-pegboard-2-jakost": {
+  "ceny": [
+   [
+    "2026-12-30",
+    3472.0
+   ]
+  ],
+  "dostupnost": "",
+  "naposledy": "2026-12-30",
+  "nazev": "Dřevěná lezecká stěna PegBoard 240 cm - 2. JAKOST",
+  "obchod": "truesteel",
+  "obchod_nazev": "Truesteel",
+  "obrazek": "https://getstronger.s8.cdn-upgates.com/_cache/d/0/d0610af0793e71bbcf2c638123fd1587-pegboard-truesteel-posileni-horni-casti-tela.webp",
+  "puvodni_cena": 4340.0,
+  "vypis": "https://www.truesteel.cz/akce"
+ },
  "https://www.truesteel.cz/p/drzak-na-osy-9-tiers-gun-bar": {
   "ceny": [
    [
@@ -380952,6 +381062,26 @@
   "obchod_nazev": "Truesteel",
   "obrazek": "https://getstronger.s8.cdn-upgates.com/_cache/8/1/8102443e195f66369f53b2ad70daf6f6-posilovaci-stroj-legpress-a-hacken-squat-beast.webp",
   "puvodni_cena": 34880.0,
+  "vypis": "https://www.truesteel.cz/akce"
+ },
+ "https://www.truesteel.cz/p/rovna-fitness-lavice-na-cviceni-2-jakost": {
+  "ceny": [
+   [
+    "2026-12-30",
+    3494.0
+   ]
+  ],
+  "dostupnost": "",
+  "fotky": [
+   "https://getstronger.s8.cdn-upgates.com/_cache/b/0/b0422491c3b9411aad0fc10e201728d6-flat-bench-stronggear-2-jakost.webp"
+  ],
+  "fotky_datum": "2026-12-30",
+  "naposledy": "2026-12-30",
+  "nazev": "Rovná fitness lavice na cvičení - 2. JAKOST",
+  "obchod": "truesteel",
+  "obchod_nazev": "Truesteel",
+  "obrazek": "https://getstronger.s8.cdn-upgates.com/_cache/c/a/ca702718e223517fa394d6081ad058cd-flat-bench-stronggear-2-jakost.webp",
+  "puvodni_cena": 4480.0,
   "vypis": "https://www.truesteel.cz/akce"
  },
  "https://www.truesteel.cz/p/sada-kovovych-plyoboxu": {
